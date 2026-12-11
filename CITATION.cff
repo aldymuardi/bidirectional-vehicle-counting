@@ -6,9 +6,10 @@ authors:
   - given-names: Aldy
     family-names: Muardi
 version: 1.0.0rc1
+repository-code: "https://github.com/aldymuardi/bidirectional-vehicle-counting"
 license: AGPL-3.0-only
 abstract: >-
-  Unpublished course and research software candidate. Existing Ultralytics YOLO26
+  Course and research software pre-release. Existing Ultralytics YOLO26
   and tracking implementations are combined with project counting, replay and
   presentation layers. Archived results cover three short traffic clips and do
   not establish independent detector, tracker or mask accuracy.

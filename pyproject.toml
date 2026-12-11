@@ -17,6 +17,11 @@ dependencies = []
 render = ["numpy>=1.23", "opencv-python>=4.7", "Pillow>=10.1"]
 analysis = ["numpy>=1.23", "matplotlib>=3.3"]
 
+[project.urls]
+Repository = "https://github.com/aldymuardi/bidirectional-vehicle-counting"
+Documentation = "https://github.com/aldymuardi/bidirectional-vehicle-counting/blob/main/README.md"
+Releases = "https://github.com/aldymuardi/bidirectional-vehicle-counting/releases"
+
 [project.scripts]
 vehicle-counting = "vehicle_counting.cli:main"
 

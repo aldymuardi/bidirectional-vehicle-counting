@@ -1,39 +1,27 @@
 # Environment support and observed checks
 
-This table separates observed runs from metadata promises. Python >=3.10 is the declared
-syntax/package minimum. It does not mean every compatible version or operating system
-has been exercised. No compatibility badge should imply a hosted CI pass before one exists.
+Python >=3.10 is the declared package minimum, not a claim that every compatible
+version or platform has been tested. Historical checks and current hosted CI have
+different evidence locations.
 
 | Route / environment | Evidence | Status / limit |
 |---|---|---|
-| Base replay, Windows, Python 3.12.16 | GH.05 clean ZIP extraction, isolated installation; 8 conditions / 7,200 rows and 15 counter tests | Observed locally; no optional libraries or GPU required. GH.06 repeats current-version package and notebook checks. |
-| Base replay, Windows, Python 3.13.0 | GH.05 separate clean installation; same 8 replay conditions and 15 tests | Observed locally for the preceding source; GH.06 changes release metadata/version only. |
-| Saved-result rendering, Windows, Python 3.13.0 | GH.05 fresh render-only environment: NumPy 2.4.6, OpenCV 4.14.0.94, Pillow 11.3.0; six cases including decoded MP4 | Observed locally; no Torch or Ultralytics in that render environment. Rendering code unchanged in GH.06. |
-| Quick-start notebook cells, local Windows Python | GH.03/GH.05 cell execution; GH.06 executes the current notebook's 11 default cells against the release candidate | Local execution of actual cells; not a hosted Colab session. |
-| Hosted CPU CI: Ubuntu 24.04 / Windows 2025, Python 3.12 / 3.13 | Workflow YAML and pinned official action definitions inspected in GH.05 | Four planned jobs; not yet run on GitHub. |
-| Historical research execution: Linux/CUDA, Tesla T4, Ultralytics 8.4.227, Torch 2.14.1+cu130, FP32 | Authoritative archived session: three CAL01 checks and 24 TEST runs | Archived execution evidence; no fresh GPU restoration in GH.03–GH.06. |
-| New arbitrary-video inference | No general arbitrary-video inference command in the prepared CLI | Outside the current interface; a new source/gate setting needs a new experiment. |
-| Python 3.10 / 3.11, macOS, fresh Linux installation | No completed local execution recorded | Untested, despite declared Python compatibility. |
-| Fresh hosted Colab setup / GPU availability | Notebook provided; no hosted current-candidate run recorded | Untested; resource availability and platform packages can change. |
-| Public assets / anonymous release downloads | Internal Drive delivery read back through the connected account | Public/anonymous access still requires GH.07 verification. |
+| Base replay, Windows Python 3.12.16 | GH.05 and GH.06 fresh installations: 8 conditions, 7,200 saved rows, 15 regressions | Observed locally; no optional libraries/GPU. |
+| Base replay, Windows Python 3.13.0 | GH.05 clean installation: same replay/regression scope | Observed locally; all GH.06 Python sources are unchanged in this release. |
+| Saved-result rendering, Windows Python 3.13.0 | GH.05 fresh NumPy 2.4.6 / OpenCV 4.14.0.94 / Pillow 11.3.0 environment; six cases and decoded MP4 | Observed locally; no Torch/Ultralytics there; renderer unchanged. |
+| Hosted base CPU matrix: Ubuntu 24.04 / Windows 2025, Python 3.12 / 3.13 | [Per-commit workflow runs](https://github.com/aldymuardi/bidirectional-vehicle-counting/actions/workflows/cpu-checks.yml) | Four configured jobs; actual run conclusions are linked, not inferred from configuration. No model/render/GPU job. |
+| Quick-start notebook cells, local Windows Python | GH.06 ran all 11 replay-mode cells against the verified ZIP and fresh-installed wheel | Local execution only; notebook installation disabled for that wheel-based check. |
+| Historical research: Linux/CUDA, Tesla T4, Ultralytics 8.4.227, Torch 2.14.1+cu130, FP32 | Three CAL01 checks plus the authoritative 24 TEST runs | Archived GPU execution; not a fresh publication-stage restoration. |
+| Python 3.10 / 3.11, macOS, non-CI Linux render setup | No completed execution recorded | Untested; Linux base CI does not establish Linux rendering/GPU support. |
+| Fresh hosted Colab / new GPU experiment | Notebook and strict research route provided | Not established by local notebook execution or CPU CI. |
+| Public source/assets | [Canonical pre-release](https://github.com/aldymuardi/bidirectional-vehicle-counting/releases/tag/v1.0.0rc1) and external publication receipts | Public downloads are checked separately from authenticated internal Drive delivery. |
+| Arbitrary-video live inference | No general arbitrary-video inference command in the prepared CLI | A different input/gate configuration needs a separately defined experiment. |
 
-## Installation boundaries
+The base package has no runtime dependencies. Optional `render` adds NumPy/OpenCV/Pillow;
+`analysis` adds NumPy/Matplotlib. Open ranges are convenience declarations, not exhaustive
+compatibility promises. Frozen research requirements belong to a separate route.
 
-The base package has zero runtime dependencies. The optional `render` extra adds
-NumPy/OpenCV/Pillow; `analysis` adds NumPy/Matplotlib. Their open version ranges are
-convenience declarations, not an exhaustive compatibility guarantee. The frozen research
-requirements belong to a different route and must not be treated as the base install.
-
-GH.05's first unconstrained online render-dependency installation timed out. A separate
-fresh installation from three cached wheels whose hashes matched official PyPI metadata
-then passed `pip check` and the six render checks. Both observations are retained; the
-timeout is not counted as a passing network install.
-
-On Windows, extract into a short folder. Frozen run-ID paths are intentionally retained
-and can exceed path limits when nested beneath a long directory. FFmpeg is external and
-needed only for MP4 rendering; no executable or system font is redistributed. A compatible
-installed font or fallback is used. The reviewed FFmpeg output is presentation evidence,
-not an inference-speed measurement.
-
-See [verification](verification.md), [release candidate](release_candidate.md),
-[research reproduction](research_reproduction.md), and [troubleshooting](troubleshooting.md).
+GH.05's first unrestricted render installation timed out. A different fresh environment
+then passed using three cached wheels verified against official PyPI hashes. Both
+observations remain recorded. FFmpeg is external; no binary or system font is copied.
+On Windows, extract into a short directory to preserve long frozen resource paths.

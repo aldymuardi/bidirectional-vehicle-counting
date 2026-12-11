@@ -6,15 +6,15 @@ enough for replay and saved-result rendering; no model inference is launched her
 
 ## Files to have ready
 
-Download the standalone notebook and `GH06_Source_1.0.0rc1.zip` from the
-supplied current review folder. The notebook is an `.ipynb`; the source ZIP contains the
+Download the standalone notebook and `GH07_Source_1.0.0rc1.zip` from the
+[GitHub pre-release](https://github.com/aldymuardi/bidirectional-vehicle-counting/releases/tag/v1.0.0rc1). The notebook is an `.ipynb`; the source ZIP contains the
 `.py` modules, configuration, replay data and documentation. Import the notebook into
 Colab first, rather than trying to import a `.py` as a notebook.
 
 The source ZIP is sufficient for the default cells. Optional rendering additionally
-needs exact prepared videos from the approved historical runtime ZIP, and optional
-segmentation needs `GH03_Segmentation_Mask_Logs.zip`. No weights are required for these
-saved-result operations. Their delivery details are in the internal retrieval note.
+needs exact prepared videos, and optional segmentation needs the saved polygon logs,
+all supplied in `GH06_Render_Assets_1.0.0rc1.zip`. No weights are required for these
+saved-result operations. See [the asset guide](assets.md) for the public bundle, exact bytes and credits.
 
 ## Default replay workflow
 
@@ -22,7 +22,7 @@ saved-result operations. Their delivery details are in the internal retrieval no
 2. Read the configuration cell. Keep render/comparison/video switches false for the
    first run. Leave Drive mounting off unless you want to use files in your Drive.
 3. Run setup. With no source path entered, its upload widget asks for one source ZIP.
-   Select `GH06_Source_1.0.0rc1.zip`; wait for upload to finish. While it is
+   Select `GH07_Source_1.0.0rc1.zip`; wait for upload to finish. While it is
    waiting for your selection, the cell is intentionally waiting for input.
 4. Source extraction verifies the 30 current release-candidate Python source hashes. Installation
    uses the notebook's current Python. The base package has no runtime dependencies.
@@ -44,7 +44,7 @@ normal account interaction in your own Colab session. Enter your paths in the pr
 configuration fields; there are no personal directories embedded in the notebook.
 
 For rendering, choose an existing `ASSET_DIRECTORY`, or provide `RUNTIME_ARCHIVE` and
-`MASK_ARCHIVE` paths. The helper imports only known assets with matching sizes/hashes.
+`MASK_ARCHIVE` paths. The same combined render-bundle path may be used for both archive fields. The helper imports only known assets with matching sizes/hashes.
 Enable `RUN_OPTIONAL_RENDER=True`. The default TEST03/frame 360 preview should display
 15 IN / 12 OUT from the saved source prefix. Missing rendering dependencies are installed
 through the project's render extra only when that optional route is requested.

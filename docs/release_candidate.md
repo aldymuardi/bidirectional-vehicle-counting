@@ -1,56 +1,59 @@
 # Release candidate 1.0.0rc1
 
-Prepared on 2026-12-12, Europe/Istanbul. This date records preparation, not publication.
-The intended later tag is `v1.0.0rc1`; no tag or public GitHub release has been created.
-The full source is reviewable before repository creation.
+Prepared on 2026-12-12, Europe/Istanbul. Preparation and publication are different
+events; the GitHub release records its actual publication time.
 
-## Contents and identity
+- [Repository](https://github.com/aldymuardi/bidirectional-vehicle-counting)
+- [Pre-release and downloads](https://github.com/aldymuardi/bidirectional-vehicle-counting/releases/tag/v1.0.0rc1)
+- [Live CPU workflow status](https://github.com/aldymuardi/bidirectional-vehicle-counting/actions/workflows/cpu-checks.yml)
 
-The source ZIP and instructor program ZIP contain the same exact Git-tracked source
-tree under `bidirectional-vehicle-counting/`. An outer `RELEASE_IDENTITY.json` records
-the real local source commit and tree IDs. Commit metadata uses a clearly identified
-automated packaging account; it does not infer the author's email or GitHub identity.
-The instructor archive additionally has a Turkish delivery note outside that source tree.
-No `.git` directory, environment, installed library, checkpoint or full input video is
-inside either source ZIP. The outer filename alone is not a source identity.
+## Exact source and files
 
-An external `SHA256SUMS.txt` lists complete archive digests. Internal file hashes in
-[public_file_manifest.json](../provenance/public_file_manifest.json) exclude that manifest
-itself. [release_code_hashes.json](../provenance/release_code_hashes.json) covers the
-current 30 Python sources. Historical GH.02–GH.05 code/source maps remain historical
-records; the only GH.06 Python change is the package version constant.
+`GH07_Source_1.0.0rc1.zip` contains the exact tagged source under
+`bidirectional-vehicle-counting/`. Its outer `RELEASE_IDENTITY.json` records the
+real source commit and tree IDs. The instructor program ZIP is prepared from that
+same source tree, with the student's private delivery note outside the public tree;
+it is distributed separately to the instructor, not attached to the public release.
 
-The separately prepared render-asset ZIP contains exact TEST01/02/03 videos and the
-two R1 mask logs, with an asset manifest and per-source credits. It contains no model
-weights. [The asset guide](assets.md) explains controlled import. Private delivery URLs
-are supplied outside the public source; real public URLs will be added only after
-publication and access checks.
+The public source has no `.git` directory, environment, checkpoint, full input video,
+font file or FFmpeg executable. `SHA256SUMS.txt` records complete downloadable
+artifact digests, excluding itself. [The file manifest](../provenance/public_file_manifest.json)
+excludes its own self-reference. [Current code hashes](../provenance/release_code_hashes.json)
+cover all 30 Python sources, unchanged from GH.06. Historical preparation records
+remain historical records rather than being rewritten as publication evidence.
 
-## License and attribution
+The separate `GH06_Render_Assets_1.0.0rc1.zip` contains exact TEST01/02/03 videos
+and two saved R1 mask logs, a manifest and credits. Its GH.06 prefix identifies the
+unchanged verified asset bundle, not a different source-code version. See
+[the asset guide](assets.md) for controlled import. It contains no model weights.
 
-- Software/project-authored diagrams: [AGPL-3.0-only](../LICENSE), subject to the scope
-  in [NOTICE](../NOTICE) and existing third-party notices.
-- Generated records and factual outputs: [DATA_NOTICE.md](../DATA_NOTICE.md).
-- Third-party libraries, original tracking papers and pinned upstream source:
-  [THIRD_PARTY_NOTICES.md](../THIRD_PARTY_NOTICES.md).
-- Original footage and adaptations: [MEDIA_ATTRIBUTION.md](../MEDIA_ATTRIBUTION.md)
-  and [visual credits](visuals/VISUAL_CREDITS.md). Source-specific CC BY / CC BY-SA
-  obligations continue to apply; the software license does not replace them.
-- Software citation metadata: [CITATION.cff](../CITATION.cff). No project DOI,
-  repository address, publication date or personal identifier has been invented.
+## License and citation
 
-## Reviewed boundaries
+Software and project-authored diagrams use [AGPL-3.0-only](../LICENSE), with scope
+in [NOTICE](../NOTICE), [third-party notices](../THIRD_PARTY_NOTICES.md) and
+[generated-data terms](../DATA_NOTICE.md). Original footage and adaptations retain
+their [source-specific terms](../MEDIA_ATTRIBUTION.md) and [visual credits](visuals/VISUAL_CREDITS.md).
+These terms are not replaced by the software license.
 
-The default route replays saved tracks and checks archived counts. Optional rendering
-reconstructs their presentation. Neither is a new model execution. The detection route
-remains the main application and segmentation remains an optional comparison. All
-counting uses box centers, including segmentation runs. No new accuracy or FPS result
-is introduced by release packaging.
+[CITATION.cff](../CITATION.cff) names Aldy Muardi and the original upstream references.
+The actual repository address is included; no project DOI, ORCID, personal email or
+unverified publication date is invented. Automated packaging commits use an explicitly
+non-personal account. Publishing under the repository owner's account does not change
+upstream detector/tracker authorship or make an algorithm-novelty claim.
 
-The instructor code ZIP is one required component of the final assignment. The Turkish
-report (DOCX/PDF) and narrated MP4 of at most 10 minutes are separate deliverables. The
-gallery demo has no narration and does not replace the final submission video.
+## Verification boundaries
 
-See [CHANGELOG.md](../CHANGELOG.md) and [the support matrix](support_matrix.md).
-GH.07 still needs the intended owner/name, publication, hosted CPU CI, public download
-checks and final URL recording. Do not label those as complete in this candidate.
+The release preserves the finite-gate counter and archived experiment. Default replay
+checks saved observations; optional rendering reconstructs their presentation.
+Detection remains the main route. Segmentation is an optional comparison and also
+counts box centers. Neither route creates an independent annotation benchmark.
+
+[Hosted CPU checks](https://github.com/aldymuardi/bidirectional-vehicle-counting/actions/workflows/cpu-checks.yml) are reported per source commit across four
+Windows/Linux and Python 3.12/3.13 jobs. Actual publication/download receipts and CI
+run IDs are maintained separately from the immutable source payload. A workflow
+definition, badge or historical local pass alone is not a completed hosted run.
+See [the support matrix](support_matrix.md) and [verification](verification.md).
+
+The instructor's required DOCX/PDF report and narrated MP4 of at most 10 minutes
+remain separate deliverables. The credited gallery preview is not that submission
+video. Publication does not rerun the historical T4 experiment or imply PyPI release.

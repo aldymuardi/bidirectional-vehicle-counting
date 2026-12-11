@@ -2,9 +2,8 @@
   "version": "GH03_ASSETS_V1",
   "prepared_on": "2026-12-11",
   "scope": "Exact historical inputs and saved R1 mask observations; replay resources ship with the package.",
-  "public_release_assets_available": false,
-  "project_release_download_url": null,
-  "distribution_note": "Prepared code and mask archives are supplied for internal review. Public release URLs and anonymous-access checks remain pending. No signed/session URLs are stored here.",
+  "project_release_download_url": "https://github.com/aldymuardi/bidirectional-vehicle-counting/releases/tag/v1.0.0rc1",
+  "distribution_note": "Prepared TEST videos and R1 masks are supplied inside the canonical credited render bundle. Verify archive and individual member hashes. Actual anonymous-access receipts are recorded outside the source payload.",
   "assets": [
     {
       "id": "CAL01",
@@ -48,7 +47,7 @@
       "sha256": "7d78efb73be6bd7208da2b681e07dfa35ffcb17bee0d497c7cfd02228e969044",
       "download_url": null,
       "canonical_source_url": "https://commons.wikimedia.org/wiki/File:Sendling_Albert_Rosshaupter_Strasse_Harras_01.webmhd.webm",
-      "creator": "J.-H. Janßen",
+      "creator": "J.-H. JanÃŸen",
       "license": "CC-BY-SA-3.0",
       "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
       "copyright_notice": null,
@@ -81,7 +80,7 @@
       "creator": "Tomasz Sienicki (tsca)",
       "license": "CC-BY-3.0",
       "license_url": "https://creativecommons.org/licenses/by/3.0/",
-      "copyright_notice": "© 2009 Tomasz Sienicki",
+      "copyright_notice": "Â© 2009 Tomasz Sienicki",
       "source_title": "File:Changing lanes in Gothenburg ubt.ogv",
       "original_source_sha256": "55186644070ef8685332660374104acfa678ef258e9833c0f3920905bd68c919",
       "changes": "Temporal extraction; CFR 30 FPS conversion; audio removal; H264 encoding.",
@@ -326,5 +325,22 @@
       }
     },
     "license_status": "Generated records: see DATA_NOTICE.md; source provenance and third-party media terms remain in force."
+  },
+  "prepared_asset_archive": {
+    "name": "GH06_Render_Assets_1.0.0rc1.zip",
+    "url": "https://github.com/aldymuardi/bidirectional-vehicle-counting/releases/download/v1.0.0rc1/GH06_Render_Assets_1.0.0rc1.zip",
+    "bytes": 52110290,
+    "sha256": "5a6c26b38057d92355392e4bf6621123288af9247d91cd3c08d460c959a12539",
+    "contains": [
+      "TEST01",
+      "TEST02",
+      "TEST03",
+      "TEST01_masks",
+      "TEST03_masks"
+    ],
+    "does_not_contain": [
+      "CAL01",
+      "checkpoints"
+    ]
   }
 }

@@ -59,6 +59,13 @@ tested package combination in an isolated environment, not successful completion
 every unconstrained network installation. The pinned list is
 [render-tested-windows.txt](../requirements/render-tested-windows.txt).
 
+## Current publication checks
+
+[Live hosted CPU runs](https://github.com/aldymuardi/bidirectional-vehicle-counting/actions/workflows/cpu-checks.yml) report actual conclusions per source commit.
+Publication receipts record the run ID, four matrix jobs, tag/source identity and
+anonymous artifact downloads separately from the historical GH.05 snapshot below.
+No current CI pass is inferred merely from YAML inspection.
+
 ## Workflow definition
 
 [cpu-checks.yml](../.github/workflows/cpu-checks.yml) configures Ubuntu 24.04 and Windows
@@ -102,7 +109,9 @@ Replay needs no external assets. Exact archived runtime and mask ZIPs are availa
 through the approved internal Drive delivery. The source manifest records their
 logical roles and asset hashes; the internal retrieval note provides real Drive links.
 Authenticated connector downloads and checksum verification do not prove anonymous
-access. Public release links are intentionally unset until publication.
+access. Canonical [public release links](https://github.com/aldymuardi/bidirectional-vehicle-counting/releases/tag/v1.0.0rc1) and the credited render bundle
+are now documented in the [asset guide](assets.md). Historical Drive checks do not
+substitute for the publication-stage anonymous download receipts.
 
 The official weight retrieval route checks exact final bytes against the manifest and
 does not load a model. A website returning an error, challenge or sign-in page must not

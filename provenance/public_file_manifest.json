@@ -1,7 +1,7 @@
 {
-  "version": "GH06_FILE_INTEGRITY_V1",
+  "version": "GH07_FILE_INTEGRITY_V1",
   "date": "2026-12-12",
-  "scope": "Exact source bytes; excludes this file to avoid self-reference. No independent annotation claim.",
+  "scope": "Exact source bytes; self excluded. All 30 GH.06 Python files unchanged; publication metadata adapted.",
   "files": {
     ".gitattributes": {
       "bytes": 160,
@@ -16,16 +16,16 @@
       "sha256": "a806789fa60e29ca05bf3571ea164e09ab35ed874a994b855c520bcd7e841e7c"
     },
     "assets/manifest.json": {
-      "bytes": 15625,
-      "sha256": "e412b67967fb47f548724b04809683d3e397200393d59e69bd6cbfa139d52c1c"
+      "bytes": 16228,
+      "sha256": "775c4609f5137770f44fd9d85b56094afc4a36d63fb06f846885e88a517d3258"
     },
     "CHANGELOG.md": {
-      "bytes": 1743,
-      "sha256": "d620d7e6460a8ff8bfc7b17f809f1d0031ed2078a445fd966bd261bb57699fdc"
+      "bytes": 1948,
+      "sha256": "0c3acdeab676083914164bfc2ccf4f37fd7c33c458a1f058cfe368041fbb7f7f"
     },
     "CITATION.cff": {
-      "bytes": 2069,
-      "sha256": "1e2b792eabb210956bd5c5c1ba442ba4ebb88a32b65d86bda7d4bc81876e3474"
+      "bytes": 2140,
+      "sha256": "f4f44551a2e87b1593a07622797519bd2b1f4bea5c13789e0fe840ae0c0c3fb9"
     },
     "DATA_NOTICE.md": {
       "bytes": 1883,
@@ -36,16 +36,16 @@
       "sha256": "8f2dac65584a41c884ae7d484bc5285077a4482370477857aaaef20a8cda85eb"
     },
     "docs/assets.md": {
-      "bytes": 6290,
-      "sha256": "8349eaa7aba89be549249683c1a17fe659289bef7f367c35aad8c8c0fda08b6e"
+      "bytes": 4182,
+      "sha256": "111553c2e6a907a437d9a8380849941413759fb15c75df450da153471f275ff6"
     },
     "docs/code_walkthrough.md": {
       "bytes": 9107,
       "sha256": "48684c7fb568a4818915f8c9e4725a6fd9c349e6db6f71b97c940ec01537052a"
     },
     "docs/colab.md": {
-      "bytes": 4832,
-      "sha256": "05fc03b1114ee9602b50109a7d106eaefbfbe3de60504cdb05c482993aa00db1"
+      "bytes": 5002,
+      "sha256": "8b84bd89fb783946065fa844c1e0b2fb111dd0f10a2f04fd3223f93427d4e3c4"
     },
     "docs/data/evaluation_snapshot.json": {
       "bytes": 15018,
@@ -72,8 +72,8 @@
       "sha256": "faac23853bc911d8655386ca39f1352d56901543289bd87eca149660d7e0c851"
     },
     "docs/release_candidate.md": {
-      "bytes": 3438,
-      "sha256": "1017d92adef2e3e24335cc07e58d44fc72c3bc2efe2250571b2bad55996d54e2"
+      "bytes": 3756,
+      "sha256": "7f4e2643cb64f6ed77a1c583ba01ba8cc290b8aa33505320a5a38858d7888754"
     },
     "docs/rendering.md": {
       "bytes": 5817,
@@ -88,16 +88,16 @@
       "sha256": "9a2c7f59bc0dbb21d0ef3b25d7937d9d119e29a01e048698209ef4e16983fff4"
     },
     "docs/support_matrix.md": {
-      "bytes": 3757,
-      "sha256": "cb88b5601bf633e6e0ed039aaa1a6c08b4ffbe8b6a371caac1449d075d1e2417"
+      "bytes": 3004,
+      "sha256": "92f1571118dfcac573535f667e9532f94bc9b8714a06d3c4d1b01b2ca58d95b6"
     },
     "docs/troubleshooting.md": {
       "bytes": 3587,
       "sha256": "3288ae5f6c67cedd6d7f649a11e1dc038b8889fab410f3c75023c378176e5695"
     },
     "docs/verification.md": {
-      "bytes": 7542,
-      "sha256": "a05f83e71be4bee62126b769f7194743ed3352cfbc4c5009c04edcc11d7eedf9"
+      "bytes": 8204,
+      "sha256": "297e42f24632d8bb29f17d229b1c8405e6455a9e4262a469a3aa8cbe459cb075"
     },
     "docs/visual_catalog.html": {
       "bytes": 6091,
@@ -248,16 +248,16 @@
       "sha256": "f0904c69d13f568662402c688626f224642f537c2dd49322e2f520bfb41d0025"
     },
     "notebooks/vehicle_counting_quickstart.ipynb": {
-      "bytes": 19409,
-      "sha256": "d97ad6063f13e467801f557a1d1c95c26db03b305e2e599034c1008b08e85aa6"
+      "bytes": 19507,
+      "sha256": "72db5b596ea3d6ac917682350570e8598180a12900d3e3a42cd1c9cbaaa772fb"
     },
     "NOTICE": {
-      "bytes": 1630,
-      "sha256": "65a7ec37500e1358114c8e66bdec086a5abea62c89cbd862debee365cba874b0"
+      "bytes": 1764,
+      "sha256": "81b726d958b4f1591403c650046a931ede175713fbdab20e7ce000fa97b02175"
     },
     "PREPARATION_NOTICE.md": {
-      "bytes": 1352,
-      "sha256": "e7ff35745f68f0dc22cf6ff56099bfc6b8e448b856b94b1853daeb0688731cce"
+      "bytes": 1427,
+      "sha256": "12814d4ce81a9a8e6e90cc2a4dcb29288ba142c29db752a58b34ffdf74436b0e"
     },
     "provenance/gh02_code_hashes.json": {
       "bytes": 3241,
@@ -304,12 +304,12 @@
       "sha256": "9fa1bbce79c78bcc80d074d22f64769b67a3a554f2735a6772d72204c1d04448"
     },
     "pyproject.toml": {
-      "bytes": 996,
-      "sha256": "505096285adeafbf48479857b541effa98abf687f9eedb3a18d62ba54b7c51c4"
+      "bytes": 1303,
+      "sha256": "94cfef7ede49a5731abeb608494f81e1b78e2a0d78ff1e926c934fb31ff67118"
     },
     "README.md": {
-      "bytes": 7934,
-      "sha256": "eeb521062d329c101120c154596bcb5ae02a401fb69ab07f0920f4fc3595f96d"
+      "bytes": 8800,
+      "sha256": "554dc36d4d88135c5816c2a7e8278c952f0fd94f7d73129a722bf4237f7687f7"
     },
     "requirements/render-tested-windows.txt": {
       "bytes": 197,

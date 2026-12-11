@@ -9,8 +9,8 @@ observations and an offline video interface.
 Both modes count **bounding-box centers**; segmentation masks are used for inspection
 and presentation. The project does not introduce a new detector or tracker.
 
-This is the **GH.06 release candidate**, version `1.0.0rc1`, prepared on 2026-12-12. A GitHub repository
-and public release have not been created. The course report is complete; the final
+This is release candidate **1.0.0rc1**, prepared on 2026-12-12.
+The [pre-release page](https://github.com/aldymuardi/bidirectional-vehicle-counting/releases/tag/v1.0.0rc1) records downloadable artifacts and the source identity. The course report is complete; the final
 narrated submission video is still a separate task. Development used assistant support.
 
 
@@ -18,9 +18,13 @@ narrated submission video is still a separate task. Development used assistant s
 
 TEST01: Urban daylight; saved detection/ByteTrack R1 at zero-based frame 570 (19.00 s), 0 IN / 2 OUT accumulated from the source prefix. [Three-scene gallery, diagrams and charts](docs/visual_gallery.md) · [12-second recorded preview](docs/visuals/demo_preview.mp4) · [Media credits](docs/visuals/VISUAL_CREDITS.md)
 
+[![CPU consistency checks](https://github.com/aldymuardi/bidirectional-vehicle-counting/actions/workflows/cpu-checks.yml/badge.svg)](https://github.com/aldymuardi/bidirectional-vehicle-counting/actions/workflows/cpu-checks.yml)
+[Open the notebook in Colab](https://colab.research.google.com/github/aldymuardi/bidirectional-vehicle-counting/blob/main/notebooks/vehicle_counting_quickstart.ipynb)
+
 ## Start with replay
 
-Extract the supplied source ZIP and open a terminal in the directory containing
+Download `GH07_Source_1.0.0rc1.zip` from the [release page](https://github.com/aldymuardi/bidirectional-vehicle-counting/releases/tag/v1.0.0rc1).
+Alternatively clone this repository. Extract the ZIP and open a terminal in the directory containing
 `pyproject.toml`. Use Python 3.10 or newer; Python 3.12 Windows was used for the
 isolated base-package checks. A virtual environment keeps the installation separate.
 
@@ -134,4 +138,6 @@ Media credits remain per source in [MEDIA_ATTRIBUTION.md](MEDIA_ATTRIBUTION.md).
 See [the release candidate](docs/release_candidate.md), [support matrix](docs/support_matrix.md),
 [changelog](CHANGELOG.md) and [citation metadata](CITATION.cff). The prepared source and
 instructor ZIP share one local Git commit recorded in their outer identity files.
-No public GitHub/PyPI release, fresh GPU restoration or untested platform support is implied.
+The [live CPU workflow](https://github.com/aldymuardi/bidirectional-vehicle-counting/actions/workflows/cpu-checks.yml) reports per-commit status.
+Public release availability is checked separately from historical local checks; no PyPI
+publication, fresh GPU restoration or untested platform support is implied.

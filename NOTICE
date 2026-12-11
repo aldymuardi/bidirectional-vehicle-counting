@@ -23,5 +23,6 @@ The project counter is preserved byte for byte. The original strict research
 runtime retains its frozen hashes and dependency requirements. Packaging,
 path/import adaptations and additions are mapped under provenance/.
 
-This is an unpublished candidate. A local packaging snapshot is not a GitHub
-release, tag, verified personal Git identity, hosted CI result or fresh GPU run.
+Source and publication identities are recorded in the release artifacts. The automated
+packaging commit identity is not a verified personal Git identity. A public release,
+CPU replay or offline render does not establish fresh GPU execution or annotation accuracy.

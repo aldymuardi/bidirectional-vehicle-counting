@@ -10,7 +10,8 @@ replay, analysis and offline visualization. The archived counter is copied byte 
 Source-to-public mapping and public-summary preparation are recorded in provenance/.
 Project development used assistant support.
 
-This is a private/local preparation candidate, not a released repository. The integrated
+This source originated in reviewed private preparation snapshots. The current
+repository and pre-release metadata identify its publication version. The integrated
 software candidate uses AGPL-3.0-only. LICENSE, NOTICE, THIRD_PARTY_NOTICES.md and
 DATA_NOTICE.md establish software/data scope; media retain their source-specific terms.
 No model weights, original/full prepared input footage, Windows fonts, FFmpeg binaries,

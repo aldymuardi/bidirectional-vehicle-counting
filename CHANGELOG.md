@@ -1,9 +1,11 @@
 # Changelog
 
-## 1.0.0rc1 — prepared 2026-12-12; unpublished
+## 1.0.0rc1 — prepared 2026-12-12
 
 This is the first assembled release candidate. Preparation dates are not publication
-dates. No GitHub repository, public release or tag exists at this stage.
+dates; the [GitHub pre-release](https://github.com/aldymuardi/bidirectional-vehicle-counting/releases/tag/v1.0.0rc1) records the actual publication timestamp.
+GH.07 adds canonical repository/release links and publication documentation while
+preserving all 30 GH.06 Python sources exactly.
 
 - Package the finite-gate counter, saved-observation replay, explicit asset handling,
   offline light UI, frozen-runner interface and English documentation.
