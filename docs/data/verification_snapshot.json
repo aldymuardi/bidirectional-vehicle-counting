@@ -1,0 +1,64 @@
+{
+  "date": "2026-12-12",
+  "base_cases": [
+    {
+      "case": "windows_python312",
+      "passed": true,
+      "python": "3.12.16",
+      "platform": "win32",
+      "fresh_environment": true,
+      "clean_ZIP_extraction": true,
+      "install_from_outside_source": true,
+      "no_source_PYTHONPATH": true,
+      "candidate_declared_files": 138,
+      "counter_regression_tests": 15,
+      "replay_conditions": 8,
+      "replay_frames": 7200,
+      "optional_packages_absent": true,
+      "console_entrypoint_verified": true,
+      "new_inference": false
+    },
+    {
+      "case": "windows_python313",
+      "passed": true,
+      "python": "3.13.0",
+      "platform": "win32",
+      "fresh_environment": true,
+      "clean_ZIP_extraction": true,
+      "install_from_outside_source": true,
+      "no_source_PYTHONPATH": true,
+      "candidate_declared_files": 138,
+      "counter_regression_tests": 15,
+      "replay_conditions": 8,
+      "replay_frames": 7200,
+      "optional_packages_absent": true,
+      "console_entrypoint_verified": true,
+      "new_inference": false
+    }
+  ],
+  "new_model_execution": false,
+  "Linux_hosted_CI_run": false,
+  "GitHub_hosted_run": false,
+  "course_progress_changed": false,
+  "fresh_render": {
+    "python": "3.13.0",
+    "versions": {
+      "numpy": "2.4.6",
+      "opencv-python": "4.14.0.94",
+      "Pillow": "11.3.0",
+      "matplotlib": null,
+      "torch": null,
+      "ultralytics": null
+    },
+    "exact_assets_verified": 8,
+    "official_weight_network_download_passed": true,
+    "weights_loaded": false,
+    "display_counts_match_archived_prefix": true,
+    "MP4_decoded_frames": 16,
+    "MP4_playback_FPS": 30,
+    "new_inference": false,
+    "render_dependency_acquisition": "Offline installation of three intact cached wheel archives after official PyPI hash verification.",
+    "generic_render_extra_network_install_passed": false,
+    "generic_render_extra_network_install_limit": "Initial resolver/install exceeded 300 seconds; no broad compatibility claim."
+  }
+}

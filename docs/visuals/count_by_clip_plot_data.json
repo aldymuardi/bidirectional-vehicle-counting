@@ -1,0 +1,56 @@
+[
+  {
+    "clip_id": "TEST01",
+    "series": "Reference",
+    "IN": 4,
+    "OUT": 4
+  },
+  {
+    "clip_id": "TEST01",
+    "series": "ByteTrack",
+    "IN": 4,
+    "OUT": 4
+  },
+  {
+    "clip_id": "TEST01",
+    "series": "BoT-SORT",
+    "IN": 4,
+    "OUT": 4
+  },
+  {
+    "clip_id": "TEST02",
+    "series": "Reference",
+    "IN": 23,
+    "OUT": 17
+  },
+  {
+    "clip_id": "TEST02",
+    "series": "ByteTrack",
+    "IN": 23,
+    "OUT": 16
+  },
+  {
+    "clip_id": "TEST02",
+    "series": "BoT-SORT",
+    "IN": 23,
+    "OUT": 16
+  },
+  {
+    "clip_id": "TEST03",
+    "series": "Reference",
+    "IN": 45,
+    "OUT": 46
+  },
+  {
+    "clip_id": "TEST03",
+    "series": "ByteTrack",
+    "IN": 45,
+    "OUT": 40
+  },
+  {
+    "clip_id": "TEST03",
+    "series": "BoT-SORT",
+    "IN": 44,
+    "OUT": 41
+  }
+]

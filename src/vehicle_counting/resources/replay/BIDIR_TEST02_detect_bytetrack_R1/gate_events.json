@@ -1,0 +1,668 @@
+{
+  "events": [
+    {
+      "frame_before": 29,
+      "frame_after": 30,
+      "time_s": 1.0,
+      "gate_id": "HIGHWAY_SHARED",
+      "track_id": 5,
+      "direction": "IN",
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.6781479716300964,
+      "crossing_point": [
+        243.04234185317995,
+        200.0
+      ],
+      "observation_gap_frames": 1,
+      "on_line_contact_frames": 0
+    },
+    {
+      "frame_before": 37,
+      "frame_after": 38,
+      "time_s": 1.2666666666666666,
+      "gate_id": "HIGHWAY_SHARED",
+      "track_id": 6,
+      "direction": "IN",
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.7596853375434875,
+      "crossing_point": [
+        187.53766559463565,
+        200.0
+      ],
+      "observation_gap_frames": 1,
+      "on_line_contact_frames": 0
+    },
+    {
+      "frame_before": 40,
+      "frame_after": 41,
+      "time_s": 1.3666666666666667,
+      "gate_id": "HIGHWAY_SHARED",
+      "track_id": 3,
+      "direction": "IN",
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.6192032694816589,
+      "crossing_point": [
+        105.1653689011108,
+        200.0
+      ],
+      "observation_gap_frames": 1,
+      "on_line_contact_frames": 0
+    },
+    {
+      "frame_before": 53,
+      "frame_after": 54,
+      "time_s": 1.8,
+      "gate_id": "HIGHWAY_SHARED",
+      "track_id": 37,
+      "direction": "IN",
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.6928019523620605,
+      "crossing_point": [
+        227.3474494040678,
+        200.0
+      ],
+      "observation_gap_frames": 1,
+      "on_line_contact_frames": 0
+    },
+    {
+      "frame_before": 56,
+      "frame_after": 57,
+      "time_s": 1.9,
+      "gate_id": "HIGHWAY_SHARED",
+      "track_id": 43,
+      "direction": "IN",
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.5040956735610962,
+      "crossing_point": [
+        162.1382215950735,
+        200.0
+      ],
+      "observation_gap_frames": 1,
+      "on_line_contact_frames": 0
+    },
+    {
+      "frame_before": 74,
+      "frame_after": 75,
+      "time_s": 2.5,
+      "gate_id": "HIGHWAY_SHARED",
+      "track_id": 12,
+      "direction": "IN",
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.6832401752471924,
+      "crossing_point": [
+        168.24690558274867,
+        200.0
+      ],
+      "observation_gap_frames": 1,
+      "on_line_contact_frames": 0
+    },
+    {
+      "frame_before": 76,
+      "frame_after": 77,
+      "time_s": 2.566666666666667,
+      "gate_id": "HIGHWAY_SHARED",
+      "track_id": 2,
+      "direction": "IN",
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.7444846034049988,
+      "crossing_point": [
+        246.40452534830396,
+        200.0
+      ],
+      "observation_gap_frames": 1,
+      "on_line_contact_frames": 0
+    },
+    {
+      "frame_before": 114,
+      "frame_after": 115,
+      "time_s": 3.8333333333333335,
+      "gate_id": "HIGHWAY_SHARED",
+      "track_id": 45,
+      "direction": "IN",
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.7067335247993469,
+      "crossing_point": [
+        162.40440419006316,
+        200.0
+      ],
+      "observation_gap_frames": 1,
+      "on_line_contact_frames": 0
+    },
+    {
+      "frame_before": 129,
+      "frame_after": 130,
+      "time_s": 4.333333333333333,
+      "gate_id": "HIGHWAY_SHARED",
+      "track_id": 71,
+      "direction": "OUT",
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.7125259041786194,
+      "crossing_point": [
+        415.5411547244214,
+        200.0
+      ],
+      "observation_gap_frames": 1,
+      "on_line_contact_frames": 0
+    },
+    {
+      "frame_before": 148,
+      "frame_after": 149,
+      "time_s": 4.966666666666667,
+      "gate_id": "HIGHWAY_SHARED",
+      "track_id": 8,
+      "direction": "IN",
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.6885690689086914,
+      "crossing_point": [
+        148.92755947598118,
+        200.0
+      ],
+      "observation_gap_frames": 1,
+      "on_line_contact_frames": 0
+    },
+    {
+      "frame_before": 182,
+      "frame_after": 183,
+      "time_s": 6.1,
+      "gate_id": "HIGHWAY_SHARED",
+      "track_id": 90,
+      "direction": "IN",
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.7578673362731934,
+      "crossing_point": [
+        162.02159453484467,
+        200.0
+      ],
+      "observation_gap_frames": 1,
+      "on_line_contact_frames": 0
+    },
+    {
+      "frame_before": 183,
+      "frame_after": 184,
+      "time_s": 6.133333333333334,
+      "gate_id": "HIGHWAY_SHARED",
+      "track_id": 92,
+      "direction": "OUT",
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.7645211219787598,
+      "crossing_point": [
+        421.5648067595761,
+        200.0
+      ],
+      "observation_gap_frames": 1,
+      "on_line_contact_frames": 0
+    },
+    {
+      "frame_before": 202,
+      "frame_after": 203,
+      "time_s": 6.766666666666667,
+      "gate_id": "HIGHWAY_SHARED",
+      "track_id": 96,
+      "direction": "OUT",
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.7406153678894043,
+      "crossing_point": [
+        449.6695386095521,
+        200.0
+      ],
+      "observation_gap_frames": 1,
+      "on_line_contact_frames": 0
+    },
+    {
+      "frame_before": 243,
+      "frame_after": 244,
+      "time_s": 8.133333333333333,
+      "gate_id": "HIGHWAY_SHARED",
+      "track_id": 86,
+      "direction": "IN",
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.727190375328064,
+      "crossing_point": [
+        159.4724372637246,
+        200.0
+      ],
+      "observation_gap_frames": 1,
+      "on_line_contact_frames": 0
+    },
+    {
+      "frame_before": 273,
+      "frame_after": 274,
+      "time_s": 9.133333333333333,
+      "gate_id": "HIGHWAY_SHARED",
+      "track_id": 116,
+      "direction": "OUT",
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.7254258990287781,
+      "crossing_point": [
+        405.51688492074044,
+        200.0
+      ],
+      "observation_gap_frames": 1,
+      "on_line_contact_frames": 0
+    },
+    {
+      "frame_before": 298,
+      "frame_after": 299,
+      "time_s": 9.966666666666667,
+      "gate_id": "HIGHWAY_SHARED",
+      "track_id": 119,
+      "direction": "OUT",
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.6996513605117798,
+      "crossing_point": [
+        451.0228078912494,
+        200.0
+      ],
+      "observation_gap_frames": 1,
+      "on_line_contact_frames": 0
+    },
+    {
+      "frame_before": 310,
+      "frame_after": 311,
+      "time_s": 10.366666666666667,
+      "gate_id": "HIGHWAY_SHARED",
+      "track_id": 121,
+      "direction": "OUT",
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.6673890352249146,
+      "crossing_point": [
+        374.58113383979213,
+        200.0
+      ],
+      "observation_gap_frames": 1,
+      "on_line_contact_frames": 0
+    },
+    {
+      "frame_before": 330,
+      "frame_after": 331,
+      "time_s": 11.033333333333333,
+      "gate_id": "HIGHWAY_SHARED",
+      "track_id": 125,
+      "direction": "OUT",
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.5781746506690979,
+      "crossing_point": [
+        472.8984586686706,
+        200.0
+      ],
+      "observation_gap_frames": 1,
+      "on_line_contact_frames": 0
+    },
+    {
+      "frame_before": 354,
+      "frame_after": 355,
+      "time_s": 11.833333333333334,
+      "gate_id": "HIGHWAY_SHARED",
+      "track_id": 131,
+      "direction": "OUT",
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.7445047497749329,
+      "crossing_point": [
+        448.66365459401595,
+        200.0
+      ],
+      "observation_gap_frames": 1,
+      "on_line_contact_frames": 0
+    },
+    {
+      "frame_before": 393,
+      "frame_after": 394,
+      "time_s": 13.133333333333333,
+      "gate_id": "HIGHWAY_SHARED",
+      "track_id": 137,
+      "direction": "OUT",
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.7244727611541748,
+      "crossing_point": [
+        458.5352040990836,
+        200.0
+      ],
+      "observation_gap_frames": 1,
+      "on_line_contact_frames": 0
+    },
+    {
+      "frame_before": 414,
+      "frame_after": 415,
+      "time_s": 13.833333333333334,
+      "gate_id": "HIGHWAY_SHARED",
+      "track_id": 163,
+      "direction": "OUT",
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.7226824164390564,
+      "crossing_point": [
+        408.909765088106,
+        200.0
+      ],
+      "observation_gap_frames": 1,
+      "on_line_contact_frames": 0
+    },
+    {
+      "frame_before": 420,
+      "frame_after": 421,
+      "time_s": 14.033333333333333,
+      "gate_id": "HIGHWAY_SHARED",
+      "track_id": 164,
+      "direction": "IN",
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.692043125629425,
+      "crossing_point": [
+        123.4512836881698,
+        200.0
+      ],
+      "observation_gap_frames": 1,
+      "on_line_contact_frames": 0
+    },
+    {
+      "frame_before": 506,
+      "frame_after": 507,
+      "time_s": 16.9,
+      "gate_id": "HIGHWAY_SHARED",
+      "track_id": 198,
+      "direction": "IN",
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.7500531673431396,
+      "crossing_point": [
+        248.54764283728568,
+        200.0
+      ],
+      "observation_gap_frames": 1,
+      "on_line_contact_frames": 0
+    },
+    {
+      "frame_before": 541,
+      "frame_after": 542,
+      "time_s": 18.066666666666666,
+      "gate_id": "HIGHWAY_SHARED",
+      "track_id": 214,
+      "direction": "IN",
+      "class_id": 5,
+      "class_name": "bus",
+      "confidence": 0.8371116518974304,
+      "crossing_point": [
+        101.68137095154952,
+        200.0
+      ],
+      "observation_gap_frames": 1,
+      "on_line_contact_frames": 0
+    },
+    {
+      "frame_before": 564,
+      "frame_after": 565,
+      "time_s": 18.833333333333332,
+      "gate_id": "HIGHWAY_SHARED",
+      "track_id": 211,
+      "direction": "IN",
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.749086320400238,
+      "crossing_point": [
+        210.87331143235835,
+        200.0
+      ],
+      "observation_gap_frames": 1,
+      "on_line_contact_frames": 0
+    },
+    {
+      "frame_before": 599,
+      "frame_after": 600,
+      "time_s": 20.0,
+      "gate_id": "HIGHWAY_SHARED",
+      "track_id": 243,
+      "direction": "OUT",
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.7396417856216431,
+      "crossing_point": [
+        417.6988051132679,
+        200.0
+      ],
+      "observation_gap_frames": 1,
+      "on_line_contact_frames": 0
+    },
+    {
+      "frame_before": 601,
+      "frame_after": 602,
+      "time_s": 20.066666666666666,
+      "gate_id": "HIGHWAY_SHARED",
+      "track_id": 232,
+      "direction": "IN",
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.7389309406280518,
+      "crossing_point": [
+        187.40008686704445,
+        200.0
+      ],
+      "observation_gap_frames": 1,
+      "on_line_contact_frames": 0
+    },
+    {
+      "frame_before": 648,
+      "frame_after": 649,
+      "time_s": 21.633333333333333,
+      "gate_id": "HIGHWAY_SHARED",
+      "track_id": 239,
+      "direction": "IN",
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.7128816246986389,
+      "crossing_point": [
+        158.1079867433755,
+        200.0
+      ],
+      "observation_gap_frames": 1,
+      "on_line_contact_frames": 0
+    },
+    {
+      "frame_before": 695,
+      "frame_after": 696,
+      "time_s": 23.2,
+      "gate_id": "HIGHWAY_SHARED",
+      "track_id": 283,
+      "direction": "OUT",
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.6759987473487854,
+      "crossing_point": [
+        480.14098244976867,
+        200.0
+      ],
+      "observation_gap_frames": 1,
+      "on_line_contact_frames": 0
+    },
+    {
+      "frame_before": 698,
+      "frame_after": 699,
+      "time_s": 23.3,
+      "gate_id": "HIGHWAY_SHARED",
+      "track_id": 287,
+      "direction": "OUT",
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.7105641961097717,
+      "crossing_point": [
+        422.6966405018486,
+        200.0
+      ],
+      "observation_gap_frames": 1,
+      "on_line_contact_frames": 0
+    },
+    {
+      "frame_before": 776,
+      "frame_after": 777,
+      "time_s": 25.9,
+      "gate_id": "HIGHWAY_SHARED",
+      "track_id": 315,
+      "direction": "IN",
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.7016302347183228,
+      "crossing_point": [
+        158.31136377220514,
+        200.0
+      ],
+      "observation_gap_frames": 1,
+      "on_line_contact_frames": 0
+    },
+    {
+      "frame_before": 780,
+      "frame_after": 781,
+      "time_s": 26.033333333333335,
+      "gate_id": "HIGHWAY_SHARED",
+      "track_id": 309,
+      "direction": "IN",
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.7154935002326965,
+      "crossing_point": [
+        205.65957180268074,
+        200.0
+      ],
+      "observation_gap_frames": 1,
+      "on_line_contact_frames": 0
+    },
+    {
+      "frame_before": 788,
+      "frame_after": 789,
+      "time_s": 26.3,
+      "gate_id": "HIGHWAY_SHARED",
+      "track_id": 318,
+      "direction": "OUT",
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.6707950830459595,
+      "crossing_point": [
+        422.31694122357277,
+        200.0
+      ],
+      "observation_gap_frames": 1,
+      "on_line_contact_frames": 0
+    },
+    {
+      "frame_before": 792,
+      "frame_after": 793,
+      "time_s": 26.433333333333334,
+      "gate_id": "HIGHWAY_SHARED",
+      "track_id": 329,
+      "direction": "OUT",
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.6927163004875183,
+      "crossing_point": [
+        464.4100491234952,
+        200.0
+      ],
+      "observation_gap_frames": 1,
+      "on_line_contact_frames": 0
+    },
+    {
+      "frame_before": 815,
+      "frame_after": 816,
+      "time_s": 27.2,
+      "gate_id": "HIGHWAY_SHARED",
+      "track_id": 292,
+      "direction": "IN",
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.6910844445228577,
+      "crossing_point": [
+        205.51963079121998,
+        200.0
+      ],
+      "observation_gap_frames": 1,
+      "on_line_contact_frames": 0
+    },
+    {
+      "frame_before": 822,
+      "frame_after": 823,
+      "time_s": 27.433333333333334,
+      "gate_id": "HIGHWAY_SHARED",
+      "track_id": 337,
+      "direction": "IN",
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.6843149065971375,
+      "crossing_point": [
+        154.18288829974054,
+        200.0
+      ],
+      "observation_gap_frames": 1,
+      "on_line_contact_frames": 0
+    },
+    {
+      "frame_before": 854,
+      "frame_after": 855,
+      "time_s": 28.5,
+      "gate_id": "HIGHWAY_SHARED",
+      "track_id": 380,
+      "direction": "OUT",
+      "class_id": 7,
+      "class_name": "truck",
+      "confidence": 0.35738134384155273,
+      "crossing_point": [
+        480.0213927359961,
+        200.0
+      ],
+      "observation_gap_frames": 1,
+      "on_line_contact_frames": 0
+    },
+    {
+      "frame_before": 865,
+      "frame_after": 866,
+      "time_s": 28.866666666666667,
+      "gate_id": "HIGHWAY_SHARED",
+      "track_id": 355,
+      "direction": "IN",
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.6948875188827515,
+      "crossing_point": [
+        157.56383895725307,
+        200.0
+      ],
+      "observation_gap_frames": 1,
+      "on_line_contact_frames": 0
+    },
+    {
+      "frame_before": 884,
+      "frame_after": 885,
+      "time_s": 29.5,
+      "gate_id": "HIGHWAY_SHARED",
+      "track_id": 349,
+      "direction": "IN",
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.6384175419807434,
+      "crossing_point": [
+        162.90770910181922,
+        200.0
+      ],
+      "observation_gap_frames": 1,
+      "on_line_contact_frames": 0
+    }
+  ],
+  "rejected_candidates": []
+}

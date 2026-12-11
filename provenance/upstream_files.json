@@ -1,0 +1,156 @@
+{
+  "commit": "f0974362ffa732a7e4fe705a4e5f82cc95887157",
+  "previous_live_byte_verification": "GH.01, 2026-12-11",
+  "files": [
+    {
+      "package_path": "ultralytics/cfg/default.yaml",
+      "url": "https://raw.githubusercontent.com/ultralytics/ultralytics/f0974362ffa732a7e4fe705a4e5f82cc95887157/ultralytics/cfg/default.yaml",
+      "sha256": "f0f0ae81e4b3f4b6f4b8074fc99f830504859fd033171cae567bc278c3f03f8f",
+      "bytes_identical_to_pinned_source": true
+    },
+    {
+      "package_path": "ultralytics/cfg/models/26/yolo26.yaml",
+      "url": "https://raw.githubusercontent.com/ultralytics/ultralytics/f0974362ffa732a7e4fe705a4e5f82cc95887157/ultralytics/cfg/models/26/yolo26.yaml",
+      "sha256": "b1d1fa0c69eced64f9939536038bd8d697c32e72200b34187a767de431af7ef0",
+      "bytes_identical_to_pinned_source": true
+    },
+    {
+      "package_path": "ultralytics/cfg/trackers/botsort.yaml",
+      "url": "https://raw.githubusercontent.com/ultralytics/ultralytics/f0974362ffa732a7e4fe705a4e5f82cc95887157/ultralytics/cfg/trackers/botsort.yaml",
+      "sha256": "8cd88930d3be5557be0777f384eecff0a36a7011850fe613fc0a68178bfd5b01",
+      "bytes_identical_to_pinned_source": true
+    },
+    {
+      "package_path": "ultralytics/cfg/trackers/bytetrack.yaml",
+      "url": "https://raw.githubusercontent.com/ultralytics/ultralytics/f0974362ffa732a7e4fe705a4e5f82cc95887157/ultralytics/cfg/trackers/bytetrack.yaml",
+      "sha256": "395701d947a749179dee3e327b1181b730c4ca98e7cac5a2ab05280aae573b8b",
+      "bytes_identical_to_pinned_source": true
+    },
+    {
+      "package_path": "ultralytics/data/augment.py",
+      "url": "https://raw.githubusercontent.com/ultralytics/ultralytics/f0974362ffa732a7e4fe705a4e5f82cc95887157/ultralytics/data/augment.py",
+      "sha256": "ad325b87e24210ad1b6582f77d2355f95bf8a232b8dc29a1cd9bb1cf85f33fad",
+      "bytes_identical_to_pinned_source": true
+    },
+    {
+      "package_path": "ultralytics/engine/model.py",
+      "url": "https://raw.githubusercontent.com/ultralytics/ultralytics/f0974362ffa732a7e4fe705a4e5f82cc95887157/ultralytics/engine/model.py",
+      "sha256": "5afdbb5c0cc98659d57029f4e010fd03d46a45273e3789b5f2c3355b12ec11e2",
+      "bytes_identical_to_pinned_source": true
+    },
+    {
+      "package_path": "ultralytics/engine/predictor.py",
+      "url": "https://raw.githubusercontent.com/ultralytics/ultralytics/f0974362ffa732a7e4fe705a4e5f82cc95887157/ultralytics/engine/predictor.py",
+      "sha256": "785cf80479eb966c8ebbd6b3e6f958102d61318023fc1cad3506fbba819a9439",
+      "bytes_identical_to_pinned_source": true
+    },
+    {
+      "package_path": "ultralytics/engine/results.py",
+      "url": "https://raw.githubusercontent.com/ultralytics/ultralytics/f0974362ffa732a7e4fe705a4e5f82cc95887157/ultralytics/engine/results.py",
+      "sha256": "9bff42aad8f662da3913e93850fdc658234eb62382400da086623394b0be7284",
+      "bytes_identical_to_pinned_source": true
+    },
+    {
+      "package_path": "ultralytics/models/yolo/detect/predict.py",
+      "url": "https://raw.githubusercontent.com/ultralytics/ultralytics/f0974362ffa732a7e4fe705a4e5f82cc95887157/ultralytics/models/yolo/detect/predict.py",
+      "sha256": "8a8339bc68f8a8f2b00983afc0b7829e1ed03ee37d9ce46a1397a2e00bb38e11",
+      "bytes_identical_to_pinned_source": true
+    },
+    {
+      "package_path": "ultralytics/models/yolo/segment/predict.py",
+      "url": "https://raw.githubusercontent.com/ultralytics/ultralytics/f0974362ffa732a7e4fe705a4e5f82cc95887157/ultralytics/models/yolo/segment/predict.py",
+      "sha256": "093dad5fd376b6fa58b5a2b14eff5ff1c1117aa56de16b406f2c3351a98cb3fe",
+      "bytes_identical_to_pinned_source": true
+    },
+    {
+      "package_path": "ultralytics/nn/autobackend.py",
+      "url": "https://raw.githubusercontent.com/ultralytics/ultralytics/f0974362ffa732a7e4fe705a4e5f82cc95887157/ultralytics/nn/autobackend.py",
+      "sha256": "1db19ac47756a9798313fe3bac671047892d1b5416f53fcd55854dc3517a6cf8",
+      "bytes_identical_to_pinned_source": true
+    },
+    {
+      "package_path": "ultralytics/nn/modules/head.py",
+      "url": "https://raw.githubusercontent.com/ultralytics/ultralytics/f0974362ffa732a7e4fe705a4e5f82cc95887157/ultralytics/nn/modules/head.py",
+      "sha256": "dbeff7d91243637adb85517fa1b842d3a15e14ad96756730b68ac681cefbd3d1",
+      "bytes_identical_to_pinned_source": true
+    },
+    {
+      "package_path": "ultralytics/nn/tasks.py",
+      "url": "https://raw.githubusercontent.com/ultralytics/ultralytics/f0974362ffa732a7e4fe705a4e5f82cc95887157/ultralytics/nn/tasks.py",
+      "sha256": "1a634f261db04eb2c7a999fa6f181d02fd3b5a12d2a0af49ce8262c727b8cb15",
+      "bytes_identical_to_pinned_source": true
+    },
+    {
+      "package_path": "ultralytics/solutions/object_counter.py",
+      "url": "https://raw.githubusercontent.com/ultralytics/ultralytics/f0974362ffa732a7e4fe705a4e5f82cc95887157/ultralytics/solutions/object_counter.py",
+      "sha256": "a23d91405093238d916b10c2522a5c93c70de977373cfb7d72afa2ad302d610d",
+      "bytes_identical_to_pinned_source": true
+    },
+    {
+      "package_path": "ultralytics/solutions/solutions.py",
+      "url": "https://raw.githubusercontent.com/ultralytics/ultralytics/f0974362ffa732a7e4fe705a4e5f82cc95887157/ultralytics/solutions/solutions.py",
+      "sha256": "8b751f435dcac528fbf54c7ae1f199aac71ab0c786476b240d910b7511c6158d",
+      "bytes_identical_to_pinned_source": true
+    },
+    {
+      "package_path": "ultralytics/trackers/basetrack.py",
+      "url": "https://raw.githubusercontent.com/ultralytics/ultralytics/f0974362ffa732a7e4fe705a4e5f82cc95887157/ultralytics/trackers/basetrack.py",
+      "sha256": "9ef094b9a54ff2f52c9118b5bd1a2f84ba331aa557277f54186de11728c2f7e8",
+      "bytes_identical_to_pinned_source": true
+    },
+    {
+      "package_path": "ultralytics/trackers/bot_sort.py",
+      "url": "https://raw.githubusercontent.com/ultralytics/ultralytics/f0974362ffa732a7e4fe705a4e5f82cc95887157/ultralytics/trackers/bot_sort.py",
+      "sha256": "b157cbc33f75f1132df530f04361824bc39a30d4051ce6df1cd5c388e49b3117",
+      "bytes_identical_to_pinned_source": true
+    },
+    {
+      "package_path": "ultralytics/trackers/byte_tracker.py",
+      "url": "https://raw.githubusercontent.com/ultralytics/ultralytics/f0974362ffa732a7e4fe705a4e5f82cc95887157/ultralytics/trackers/byte_tracker.py",
+      "sha256": "7d4a16b926e43c2c9c5a65e250839c6c3eb0c2c81c82f7febb3cbc995dc7d32d",
+      "bytes_identical_to_pinned_source": true
+    },
+    {
+      "package_path": "ultralytics/trackers/track.py",
+      "url": "https://raw.githubusercontent.com/ultralytics/ultralytics/f0974362ffa732a7e4fe705a4e5f82cc95887157/ultralytics/trackers/track.py",
+      "sha256": "7f3268a1202a3fdb6d7c30b5ba8aae3f6b6372317f370d4ff060beceb2d523ca",
+      "bytes_identical_to_pinned_source": true
+    },
+    {
+      "package_path": "ultralytics/trackers/utils/gmc.py",
+      "url": "https://raw.githubusercontent.com/ultralytics/ultralytics/f0974362ffa732a7e4fe705a4e5f82cc95887157/ultralytics/trackers/utils/gmc.py",
+      "sha256": "277f4dafdfd1bced1a26b0cefec186132ebc7180ad9b5eef22d5200765e74af4",
+      "bytes_identical_to_pinned_source": true
+    },
+    {
+      "package_path": "ultralytics/trackers/utils/kalman_filter.py",
+      "url": "https://raw.githubusercontent.com/ultralytics/ultralytics/f0974362ffa732a7e4fe705a4e5f82cc95887157/ultralytics/trackers/utils/kalman_filter.py",
+      "sha256": "162c612980d35c34de2acbcc44983f9a253c8da9496577f21c283e6778d00409",
+      "bytes_identical_to_pinned_source": true
+    },
+    {
+      "package_path": "ultralytics/trackers/utils/matching.py",
+      "url": "https://raw.githubusercontent.com/ultralytics/ultralytics/f0974362ffa732a7e4fe705a4e5f82cc95887157/ultralytics/trackers/utils/matching.py",
+      "sha256": "b253e58d9967d993b5cd9f634a86749d4868a0056adeb2c86177442ea29678a1",
+      "bytes_identical_to_pinned_source": true
+    },
+    {
+      "package_path": "ultralytics/trackers/utils/reid.py",
+      "url": "https://raw.githubusercontent.com/ultralytics/ultralytics/f0974362ffa732a7e4fe705a4e5f82cc95887157/ultralytics/trackers/utils/reid.py",
+      "sha256": "91c9cf904d6922061f007bb2ca96a21acfc9019e5462e37dbbd600838eb4b351",
+      "bytes_identical_to_pinned_source": true
+    },
+    {
+      "package_path": "ultralytics/utils/nms.py",
+      "url": "https://raw.githubusercontent.com/ultralytics/ultralytics/f0974362ffa732a7e4fe705a4e5f82cc95887157/ultralytics/utils/nms.py",
+      "sha256": "3688c84f918da5811f1e3fa26c933a38750f6f0da0d07a95ea54e865ed3b7d0a",
+      "bytes_identical_to_pinned_source": true
+    },
+    {
+      "package_path": "LICENSE",
+      "url": "https://raw.githubusercontent.com/ultralytics/ultralytics/f0974362ffa732a7e4fe705a4e5f82cc95887157/LICENSE",
+      "sha256": "0d96a4ff68ad6d4b6f1f30f713b18d5184912ba8dd389f86aa7710db079abcb0",
+      "bytes_identical_to_pinned_source": true
+    }
+  ]
+}

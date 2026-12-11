@@ -1,0 +1,378 @@
+{
+  "version": "GH04_VISUAL_ASSETS_V1",
+  "date": "2026-12-12",
+  "source_execution": "20261210_153541_178be1",
+  "counting_anchor": "bbox center in both model tasks",
+  "new_inference": false,
+  "published": false,
+  "assets": [
+    {
+      "id": "VIS02",
+      "file": "test01_saved_ui.png",
+      "bytes": 1537142,
+      "sha256": "442449b337007110f0397df25104e4791089f2181e1798b89dbdedc59c2cb0ed",
+      "caption_EN": "TEST01: Urban daylight; saved detection/ByteTrack R1 at zero-based frame 570 (19.00 s), 0 IN / 2 OUT accumulated from the source prefix.",
+      "alt_text_EN": "Light application UI showing urban daylight, consistent class-colored boxes, active IN/OUT gate geometry and prefix counters 0 IN, 2 OUT. This is a re-render of saved observations, not live inference.",
+      "sources": [
+        "packaged R1 tracks/events",
+        "inputs/TEST01.mp4"
+      ],
+      "media_source_ids": [
+        "HARRAS"
+      ],
+      "publication_status": "prepared_not_published",
+      "new_inference": false,
+      "media_license_policy": "Retain per-source attribution and applicable adaptation terms in VISUAL_CREDITS.md.",
+      "clip_id": "TEST01",
+      "source_frame": 570,
+      "source_time_s": 19.0,
+      "counts_at_frame": {
+        "IN": 0,
+        "OUT": 2
+      }
+    },
+    {
+      "id": "VIS02",
+      "file": "test01_scene_card.png",
+      "bytes": 385404,
+      "sha256": "568d5d3ac1a61f507d784c9dc8ef99cd47436b2502031e5282494fb8ae4d4af3",
+      "caption_EN": "TEST01: Urban daylight; saved detection/ByteTrack R1 at zero-based frame 570 (19.00 s), 0 IN / 2 OUT accumulated from the source prefix. Mobile card crops the existing video viewport and restates its verified counters.",
+      "alt_text_EN": "Light application UI showing urban daylight, consistent class-colored boxes, active IN/OUT gate geometry and prefix counters 0 IN, 2 OUT. This is a re-render of saved observations, not live inference.",
+      "sources": [
+        "test01_saved_ui.png",
+        "test01_saved_ui.png.json"
+      ],
+      "media_source_ids": [
+        "HARRAS"
+      ],
+      "publication_status": "prepared_not_published",
+      "new_inference": false,
+      "media_license_policy": "Retain per-source attribution and applicable adaptation terms in VISUAL_CREDITS.md.",
+      "mobile_summary": true,
+      "counts_at_frame": {
+        "IN": 0,
+        "OUT": 2
+      }
+    },
+    {
+      "id": "VIS01",
+      "file": "readme_hero.png",
+      "bytes": 1537142,
+      "sha256": "442449b337007110f0397df25104e4791089f2181e1798b89dbdedc59c2cb0ed",
+      "caption_EN": "TEST01: Urban daylight; saved detection/ByteTrack R1 at zero-based frame 570 (19.00 s), 0 IN / 2 OUT accumulated from the source prefix.",
+      "alt_text_EN": "Light application UI showing urban daylight, consistent class-colored boxes, active IN/OUT gate geometry and prefix counters 0 IN, 2 OUT. This is a re-render of saved observations, not live inference.",
+      "sources": [
+        "test01_saved_ui.png"
+      ],
+      "media_source_ids": [
+        "HARRAS"
+      ],
+      "publication_status": "prepared_not_published",
+      "new_inference": false,
+      "media_license_policy": "Retain per-source attribution and applicable adaptation terms in VISUAL_CREDITS.md.",
+      "source_frame": 570,
+      "counts_at_frame": {
+        "IN": 0,
+        "OUT": 2
+      }
+    },
+    {
+      "id": "VIS02",
+      "file": "test02_saved_ui.png",
+      "bytes": 1164973,
+      "sha256": "76f9d4ca1f07952ff1a0726ecf17d091e64108f4858541033c1203aeab557baf",
+      "caption_EN": "TEST02: Daylight divided road; saved detection/ByteTrack R1 at zero-based frame 270 (9.00 s), 11 IN / 3 OUT accumulated from the source prefix.",
+      "alt_text_EN": "Light application UI showing daylight divided road, consistent class-colored boxes, active IN/OUT gate geometry and prefix counters 11 IN, 3 OUT. This is a re-render of saved observations, not live inference.",
+      "sources": [
+        "packaged R1 tracks/events",
+        "inputs/TEST02.mp4"
+      ],
+      "media_source_ids": [
+        "GOTHENBURG"
+      ],
+      "publication_status": "prepared_not_published",
+      "new_inference": false,
+      "media_license_policy": "Retain per-source attribution and applicable adaptation terms in VISUAL_CREDITS.md.",
+      "clip_id": "TEST02",
+      "source_frame": 270,
+      "source_time_s": 9.0,
+      "counts_at_frame": {
+        "IN": 11,
+        "OUT": 3
+      }
+    },
+    {
+      "id": "VIS02",
+      "file": "test02_scene_card.png",
+      "bytes": 311574,
+      "sha256": "f5d24f3c72e694d1ba8cbced437264f8b430470867cbb3968a3fe408bfb2bcbc",
+      "caption_EN": "TEST02: Daylight divided road; saved detection/ByteTrack R1 at zero-based frame 270 (9.00 s), 11 IN / 3 OUT accumulated from the source prefix. Mobile card crops the existing video viewport and restates its verified counters.",
+      "alt_text_EN": "Light application UI showing daylight divided road, consistent class-colored boxes, active IN/OUT gate geometry and prefix counters 11 IN, 3 OUT. This is a re-render of saved observations, not live inference.",
+      "sources": [
+        "test02_saved_ui.png",
+        "test02_saved_ui.png.json"
+      ],
+      "media_source_ids": [
+        "GOTHENBURG"
+      ],
+      "publication_status": "prepared_not_published",
+      "new_inference": false,
+      "media_license_policy": "Retain per-source attribution and applicable adaptation terms in VISUAL_CREDITS.md.",
+      "mobile_summary": true,
+      "counts_at_frame": {
+        "IN": 11,
+        "OUT": 3
+      }
+    },
+    {
+      "id": "VIS02",
+      "file": "test03_saved_ui.png",
+      "bytes": 1165954,
+      "sha256": "afa8a3216a4fcd6b3371853049c6db7399ef0917585d61abb89dd13ea7001dd0",
+      "caption_EN": "TEST03: Night divided road; saved detection/ByteTrack R1 at zero-based frame 360 (12.00 s), 15 IN / 12 OUT accumulated from the source prefix.",
+      "alt_text_EN": "Light application UI showing night divided road, consistent class-colored boxes, active IN/OUT gate geometry and prefix counters 15 IN, 12 OUT. This is a re-render of saved observations, not live inference.",
+      "sources": [
+        "packaged R1 tracks/events",
+        "inputs/TEST03.mp4"
+      ],
+      "media_source_ids": [
+        "NIGHT"
+      ],
+      "publication_status": "prepared_not_published",
+      "new_inference": false,
+      "media_license_policy": "Retain per-source attribution and applicable adaptation terms in VISUAL_CREDITS.md.",
+      "clip_id": "TEST03",
+      "source_frame": 360,
+      "source_time_s": 12.0,
+      "counts_at_frame": {
+        "IN": 15,
+        "OUT": 12
+      }
+    },
+    {
+      "id": "VIS02",
+      "file": "test03_scene_card.png",
+      "bytes": 318443,
+      "sha256": "7a9ca39a95cc38cb50ff1eff33aa6a5d7117035dc3247a1329eab14d51c72628",
+      "caption_EN": "TEST03: Night divided road; saved detection/ByteTrack R1 at zero-based frame 360 (12.00 s), 15 IN / 12 OUT accumulated from the source prefix. Mobile card crops the existing video viewport and restates its verified counters.",
+      "alt_text_EN": "Light application UI showing night divided road, consistent class-colored boxes, active IN/OUT gate geometry and prefix counters 15 IN, 12 OUT. This is a re-render of saved observations, not live inference.",
+      "sources": [
+        "test03_saved_ui.png",
+        "test03_saved_ui.png.json"
+      ],
+      "media_source_ids": [
+        "NIGHT"
+      ],
+      "publication_status": "prepared_not_published",
+      "new_inference": false,
+      "media_license_policy": "Retain per-source attribution and applicable adaptation terms in VISUAL_CREDITS.md.",
+      "mobile_summary": true,
+      "counts_at_frame": {
+        "IN": 15,
+        "OUT": 12
+      }
+    },
+    {
+      "id": "VIS03",
+      "file": "demo_preview.mp4",
+      "bytes": 4985929,
+      "sha256": "76f95a17e70838763feb004dc929cbc771cf917ed83f14141280baff7cc18468",
+      "caption_EN": "Twelve-second saved-result montage: four seconds each of TEST01, TEST02 and TEST03, with source-prefix counters and 30 FPS playback. No new inference or throughput measurement.",
+      "alt_text_EN": "A silent three-scene montage with hard cuts at 4 and 8 seconds. Each light UI identifies its source clip, source time, active IN/OUT gates, vehicle boxes and saved count state. Counts belong to each scene and must not be added across the cut.",
+      "sources": [
+        "demo_preview_timeline.json",
+        "packaged R1 tracks/events"
+      ],
+      "media_source_ids": [
+        "HARRAS",
+        "GOTHENBURG",
+        "NIGHT"
+      ],
+      "publication_status": "prepared_not_published",
+      "new_inference": false,
+      "media_license_policy": "Retain per-source attribution and applicable adaptation terms in VISUAL_CREDITS.md.",
+      "duration_s": 12,
+      "frames": 360,
+      "playback_fps": 30,
+      "audio": false,
+      "adaptation_license": "CC-BY-SA-3.0; retain all component credits."
+    },
+    {
+      "id": "VIS04",
+      "file": "architecture.png",
+      "bytes": 240915,
+      "sha256": "cbc39c32bff6892caef9aa863be7b6db9e493db7eb1267014ce0c5a55ca1d97b",
+      "caption_EN": "From source frame to reproducible saved-result inspection.",
+      "alt_text_EN": "A vertical six-stage flow: exact video, upstream YOLO/tracker, project Results adapter, finite-gate box-center counter, saved observations/events, replay or offline UI. A dashed mask path bypasses the counter.",
+      "sources": [
+        "src/vehicle_counting/adapter.py",
+        "src/vehicle_counting/counter.py",
+        "src/vehicle_counting/replay.py"
+      ],
+      "media_source_ids": [],
+      "publication_status": "prepared_not_published",
+      "new_inference": false,
+      "license_status": "Project-authored figure: AGPL-3.0-only; factual values are subject to DATA_NOTICE.md. No third-party footage in this diagram/chart."
+    },
+    {
+      "id": "VIS04",
+      "file": "architecture.svg",
+      "bytes": 10221,
+      "sha256": "7f799af792b8e19101bad7d1b2c485d94141a8d3d6d3fa46c548ea36fa9d8dff",
+      "caption_EN": "From source frame to reproducible saved-result inspection.",
+      "alt_text_EN": "A vertical six-stage flow: exact video, upstream YOLO/tracker, project Results adapter, finite-gate box-center counter, saved observations/events, replay or offline UI. A dashed mask path bypasses the counter.",
+      "sources": [
+        "src/vehicle_counting/adapter.py",
+        "src/vehicle_counting/counter.py",
+        "src/vehicle_counting/replay.py"
+      ],
+      "media_source_ids": [],
+      "publication_status": "prepared_not_published",
+      "new_inference": false,
+      "license_status": "Project-authored figure: AGPL-3.0-only; factual values are subject to DATA_NOTICE.md. No third-party footage in this diagram/chart."
+    },
+    {
+      "id": "VIS05",
+      "file": "counting_rule.png",
+      "bytes": 198676,
+      "sha256": "2156324c10eefabd2ebab71ae0517176be6e24499b2b841144259c5043b63fb8",
+      "caption_EN": "Four finite-gate decisions verified using the unchanged counter.",
+      "alt_text_EN": "Four schematic trajectories: accepted directed crossing, rejected crossing beyond the gate endpoints, rejected line contact without side change, and rejected reverse direction. Eligibility band and t0/t1 centers are visible.",
+      "sources": [
+        "src/vehicle_counting/counter.py",
+        "counting_rule_checks.json"
+      ],
+      "media_source_ids": [],
+      "publication_status": "prepared_not_published",
+      "new_inference": false,
+      "license_status": "Project-authored figure: AGPL-3.0-only; factual values are subject to DATA_NOTICE.md. No third-party footage in this diagram/chart."
+    },
+    {
+      "id": "VIS05",
+      "file": "counting_rule.svg",
+      "bytes": 14102,
+      "sha256": "a9c4b60f6cc80fe0d7e72e274954525283ea3cb75db1d3c0023994e662c0166b",
+      "caption_EN": "Four finite-gate decisions verified using the unchanged counter.",
+      "alt_text_EN": "Four schematic trajectories: accepted directed crossing, rejected crossing beyond the gate endpoints, rejected line contact without side change, and rejected reverse direction. Eligibility band and t0/t1 centers are visible.",
+      "sources": [
+        "src/vehicle_counting/counter.py",
+        "counting_rule_checks.json"
+      ],
+      "media_source_ids": [],
+      "publication_status": "prepared_not_published",
+      "new_inference": false,
+      "license_status": "Project-authored figure: AGPL-3.0-only; factual values are subject to DATA_NOTICE.md. No third-party footage in this diagram/chart."
+    },
+    {
+      "id": "VIS06",
+      "file": "count_by_clip.png",
+      "bytes": 144647,
+      "sha256": "30a919ae59ae8ae2b3efe04fcbcaf04d474c845a9426f33edc101df4fd744689",
+      "caption_EN": "Detection-only counts by clip and direction, compared with the confirmed reference.",
+      "alt_text_EN": "Three clip panels show reference, ByteTrack and BoT-SORT counts. TEST01: all 4 IN/4 OUT. TEST02: reference 23/17, both predictions 23/16. TEST03: reference 45/46, ByteTrack 45/40, BoT-SORT 44/41.",
+      "sources": [
+        "data/T01_Count_By_Clip.csv",
+        "count_by_clip_plot_data.json"
+      ],
+      "media_source_ids": [],
+      "publication_status": "prepared_not_published",
+      "new_inference": false,
+      "license_status": "Project-authored figure: AGPL-3.0-only; factual values are subject to DATA_NOTICE.md. No third-party footage in this diagram/chart."
+    },
+    {
+      "id": "VIS06",
+      "file": "count_by_clip.svg",
+      "bytes": 21440,
+      "sha256": "0d647a34d1678e5da3b51a0e7044f07dd0ac514e9af8dbfcfa45dde5c4f22aa0",
+      "caption_EN": "Detection-only counts by clip and direction, compared with the confirmed reference.",
+      "alt_text_EN": "Three clip panels show reference, ByteTrack and BoT-SORT counts. TEST01: all 4 IN/4 OUT. TEST02: reference 23/17, both predictions 23/16. TEST03: reference 45/46, ByteTrack 45/40, BoT-SORT 44/41.",
+      "sources": [
+        "data/T01_Count_By_Clip.csv",
+        "count_by_clip_plot_data.json"
+      ],
+      "media_source_ids": [],
+      "publication_status": "prepared_not_published",
+      "new_inference": false,
+      "license_status": "Project-authored figure: AGPL-3.0-only; factual values are subject to DATA_NOTICE.md. No third-party footage in this diagram/chart."
+    },
+    {
+      "id": "VIS07",
+      "file": "matched_segmentation.png",
+      "bytes": 128348,
+      "sha256": "1cd095d4d8086c9d24fa7a04f5953becc793219fd19389506cf4728a02f0e35a",
+      "caption_EN": "Matched two-clip WAPE under confirmed-only and K3-included references.",
+      "alt_text_EN": "For TEST01 and TEST03 with ByteTrack, detection WAPE is 6.06% against 99 confirmed vehicles and 7.00% when K3 raises the reference to 100. Segmentation is 13.13% and 14.00%, respectively. Both use box centers and different weights.",
+      "sources": [
+        "data/T03_Matched_Segmentation.csv"
+      ],
+      "media_source_ids": [],
+      "publication_status": "prepared_not_published",
+      "new_inference": false,
+      "license_status": "Project-authored figure: AGPL-3.0-only; factual values are subject to DATA_NOTICE.md. No third-party footage in this diagram/chart."
+    },
+    {
+      "id": "VIS07",
+      "file": "matched_segmentation.svg",
+      "bytes": 8906,
+      "sha256": "ca2fd5b445b3ef999c0c916ab89faebee9a70d9aa58942f0bf17597f0fc76d0d",
+      "caption_EN": "Matched two-clip WAPE under confirmed-only and K3-included references.",
+      "alt_text_EN": "For TEST01 and TEST03 with ByteTrack, detection WAPE is 6.06% against 99 confirmed vehicles and 7.00% when K3 raises the reference to 100. Segmentation is 13.13% and 14.00%, respectively. Both use box centers and different weights.",
+      "sources": [
+        "data/T03_Matched_Segmentation.csv"
+      ],
+      "media_source_ids": [],
+      "publication_status": "prepared_not_published",
+      "new_inference": false,
+      "license_status": "Project-authored figure: AGPL-3.0-only; factual values are subject to DATA_NOTICE.md. No third-party footage in this diagram/chart."
+    },
+    {
+      "id": "VIS08",
+      "file": "runtime_boundaries.png",
+      "bytes": 341200,
+      "sha256": "b4ceb4772e7b5700a1956ceb5038b8a53bac19c15f2c6736ca05cf548eaf8ea6",
+      "caption_EN": "Three timer boundaries for the same eight frozen conditions.",
+      "alt_text_EN": "Three horizontal-bar panels show mean pipeline, loop and delivered-output FPS with sample-SD error bars across three repeats in one T4 session. Different clip resolutions and actual tensor shapes are retained. Delivery includes H.264 encoding; later polished UI and 30 FPS playback are separate.",
+      "sources": [
+        "data/T04_Runtime.csv"
+      ],
+      "media_source_ids": [],
+      "publication_status": "prepared_not_published",
+      "new_inference": false,
+      "license_status": "Project-authored figure: AGPL-3.0-only; factual values are subject to DATA_NOTICE.md. No third-party footage in this diagram/chart."
+    },
+    {
+      "id": "VIS08",
+      "file": "runtime_boundaries.svg",
+      "bytes": 39413,
+      "sha256": "2c8f8119ed0e9efadf2c26667b21b2b671faca7767f82c7ced8d943273fed0ed",
+      "caption_EN": "Three timer boundaries for the same eight frozen conditions.",
+      "alt_text_EN": "Three horizontal-bar panels show mean pipeline, loop and delivered-output FPS with sample-SD error bars across three repeats in one T4 session. Different clip resolutions and actual tensor shapes are retained. Delivery includes H.264 encoding; later polished UI and 30 FPS playback are separate.",
+      "sources": [
+        "data/T04_Runtime.csv"
+      ],
+      "media_source_ids": [],
+      "publication_status": "prepared_not_published",
+      "new_inference": false,
+      "license_status": "Project-authored figure: AGPL-3.0-only; factual values are subject to DATA_NOTICE.md. No third-party footage in this diagram/chart."
+    },
+    {
+      "id": "VIS09",
+      "file": "night_failure_n05.png",
+      "bytes": 1099790,
+      "sha256": "38d4f553c2fc120919764fcc96c71422214a30db9eee603475caf1c162064279",
+      "caption_EN": "N05: detection ID 8 crosses at f44 (1.47 s); segmentation ID 28 first appears at f49 (1.63 s), already beyond the IN gate. These are different source frames.",
+      "alt_text_EN": "Two vertically stacked crops from the same night-camera region. Top: detection box/ID 8 at its frame-44 IN event. Bottom: segmentation ID 28 first observed at frame 49 with center y 795.75 beyond gate y 760. Polygons do not change box-center counting. Visual association is not independent identity truth.",
+      "sources": [
+        "packaged TEST03 R1 tracks/events",
+        "masks/TEST03_mask_geometry.jsonl.gz",
+        "night_failure_n05_evidence.json"
+      ],
+      "media_source_ids": [
+        "NIGHT"
+      ],
+      "publication_status": "prepared_not_published",
+      "new_inference": false,
+      "media_license_policy": "Retain per-source attribution and applicable adaptation terms in VISUAL_CREDITS.md."
+    }
+  ]
+}

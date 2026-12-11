@@ -1,0 +1,499 @@
+{
+  "version": "BIDIR_TEST_PROTOCOL_V1",
+  "status": "frozen_before_TEST_inference",
+  "prepared_at_utc": "2026-12-10T14:08:12.549234+00:00",
+  "scope": "Exploratory post hoc bidirectional coverage revision; separately versioned from P4_FORMAL_V1.",
+  "reference_version": "BIDIR_COUNT_REFERENCE_V1",
+  "reference_manifest_sha256": "6a4623c72807a6a01f02cc41eb334efd7c5ce34a7d0a0b7ef895c185317cb9b6",
+  "geometry_version": "BIDIR_GEOMETRY_V2",
+  "geometry_sha256": "0c8a5f18fa1aec870ed5b1cff6de6b708bb46a34adb760084f24a11205c4f0df",
+  "prediction": {
+    "imgsz": 640,
+    "classes": [
+      2,
+      3,
+      5,
+      7
+    ],
+    "conf": 0.1,
+    "iou": 0.5,
+    "max_det": 300,
+    "rect": true,
+    "half": false,
+    "batch": 1,
+    "retina_masks": false,
+    "nms": true
+  },
+  "models": {
+    "detect": {
+      "name": "yolo26n.pt",
+      "sha256": "9b09cc8bf347f0fc8a5f7657480587f25db09b34bf33b0652110fb03a8ad4fef"
+    },
+    "segment": {
+      "name": "yolo26n-seg.pt",
+      "source_url": "https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26n-seg.pt",
+      "acquired_on": "2026-12-10",
+      "sha256": "361fbfabab285c3237700b6bb91d7ecfa602cd945fffda8dbe1242829b71e73f",
+      "bytes": 6719965
+    }
+  },
+  "CAL01_geometry": {
+    "width": 1280,
+    "height": 720,
+    "fps": 30,
+    "frames": 300,
+    "one_stream_per_track": true,
+    "gates": [
+      {
+        "gate_id": "CAL01_SHARED",
+        "line_points": [
+          [
+            64,
+            431
+          ],
+          [
+            1215,
+            431
+          ]
+        ],
+        "direction_map": {
+          "negative_to_positive": "IN",
+          "positive_to_negative": "OUT"
+        },
+        "eligibility_polygons": {
+          "IN": [
+            [
+              [
+                0,
+                0
+              ],
+              [
+                1279,
+                0
+              ],
+              [
+                1279,
+                719
+              ],
+              [
+                0,
+                719
+              ]
+            ]
+          ],
+          "OUT": [
+            [
+              [
+                0,
+                0
+              ],
+              [
+                1279,
+                0
+              ],
+              [
+                1279,
+                719
+              ],
+              [
+                0,
+                719
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  "clips": {
+    "TEST01": {
+      "width": 1920,
+      "height": 1080,
+      "fps": 30.0,
+      "frames": 900,
+      "sha256": "7d78efb73be6bd7208da2b681e07dfa35ffcb17bee0d497c7cfd02228e969044"
+    },
+    "TEST02": {
+      "width": 640,
+      "height": 480,
+      "fps": 30.0,
+      "frames": 900,
+      "sha256": "3306dd8caae45a5091280673a95e96c2cbe99be4520fab5f50424fe087cdf04f"
+    },
+    "TEST03": {
+      "width": 1920,
+      "height": 1080,
+      "fps": 30.0,
+      "frames": 900,
+      "sha256": "75200995969bfcd0ed4cd98f50ec2122c42e38ce49f5a2bc746686882866c186"
+    },
+    "CAL01": {
+      "width": 1280,
+      "height": 720,
+      "fps": 30,
+      "frames": 300,
+      "sha256": "ef3ca4fc751a81a18816bdce12fdf4c03790df13f56607be7954820f7e229db6"
+    }
+  },
+  "calibration_run_order": [
+    {
+      "run_id": "VALIDATE_CAL01_detect_bytetrack",
+      "clip_id": "CAL01",
+      "model_task": "detect",
+      "tracker": "bytetrack",
+      "repetition": 0,
+      "expected_frames": 300
+    },
+    {
+      "run_id": "VALIDATE_CAL01_detect_botsort",
+      "clip_id": "CAL01",
+      "model_task": "detect",
+      "tracker": "botsort",
+      "repetition": 0,
+      "expected_frames": 300
+    },
+    {
+      "run_id": "VALIDATE_CAL01_segment_bytetrack",
+      "clip_id": "CAL01",
+      "model_task": "segment",
+      "tracker": "bytetrack",
+      "repetition": 0,
+      "expected_frames": 300
+    }
+  ],
+  "test_run_order": [
+    {
+      "sequence": 1,
+      "run_id": "BIDIR_TEST01_detect_bytetrack_R1",
+      "clip_id": "TEST01",
+      "model_task": "detect",
+      "model": "yolo26n.pt",
+      "tracker": "bytetrack",
+      "repetition": 1,
+      "expected_frames": 900
+    },
+    {
+      "sequence": 2,
+      "run_id": "BIDIR_TEST01_detect_botsort_R1",
+      "clip_id": "TEST01",
+      "model_task": "detect",
+      "model": "yolo26n.pt",
+      "tracker": "botsort",
+      "repetition": 1,
+      "expected_frames": 900
+    },
+    {
+      "sequence": 3,
+      "run_id": "BIDIR_TEST01_segment_bytetrack_R1",
+      "clip_id": "TEST01",
+      "model_task": "segment",
+      "model": "yolo26n-seg.pt",
+      "tracker": "bytetrack",
+      "repetition": 1,
+      "expected_frames": 900
+    },
+    {
+      "sequence": 4,
+      "run_id": "BIDIR_TEST02_detect_botsort_R1",
+      "clip_id": "TEST02",
+      "model_task": "detect",
+      "model": "yolo26n.pt",
+      "tracker": "botsort",
+      "repetition": 1,
+      "expected_frames": 900
+    },
+    {
+      "sequence": 5,
+      "run_id": "BIDIR_TEST02_detect_bytetrack_R1",
+      "clip_id": "TEST02",
+      "model_task": "detect",
+      "model": "yolo26n.pt",
+      "tracker": "bytetrack",
+      "repetition": 1,
+      "expected_frames": 900
+    },
+    {
+      "sequence": 6,
+      "run_id": "BIDIR_TEST03_segment_bytetrack_R1",
+      "clip_id": "TEST03",
+      "model_task": "segment",
+      "model": "yolo26n-seg.pt",
+      "tracker": "bytetrack",
+      "repetition": 1,
+      "expected_frames": 900
+    },
+    {
+      "sequence": 7,
+      "run_id": "BIDIR_TEST03_detect_bytetrack_R1",
+      "clip_id": "TEST03",
+      "model_task": "detect",
+      "model": "yolo26n.pt",
+      "tracker": "bytetrack",
+      "repetition": 1,
+      "expected_frames": 900
+    },
+    {
+      "sequence": 8,
+      "run_id": "BIDIR_TEST03_detect_botsort_R1",
+      "clip_id": "TEST03",
+      "model_task": "detect",
+      "model": "yolo26n.pt",
+      "tracker": "botsort",
+      "repetition": 1,
+      "expected_frames": 900
+    },
+    {
+      "sequence": 9,
+      "run_id": "BIDIR_TEST02_detect_botsort_R2",
+      "clip_id": "TEST02",
+      "model_task": "detect",
+      "model": "yolo26n.pt",
+      "tracker": "botsort",
+      "repetition": 2,
+      "expected_frames": 900
+    },
+    {
+      "sequence": 10,
+      "run_id": "BIDIR_TEST02_detect_bytetrack_R2",
+      "clip_id": "TEST02",
+      "model_task": "detect",
+      "model": "yolo26n.pt",
+      "tracker": "bytetrack",
+      "repetition": 2,
+      "expected_frames": 900
+    },
+    {
+      "sequence": 11,
+      "run_id": "BIDIR_TEST03_segment_bytetrack_R2",
+      "clip_id": "TEST03",
+      "model_task": "segment",
+      "model": "yolo26n-seg.pt",
+      "tracker": "bytetrack",
+      "repetition": 2,
+      "expected_frames": 900
+    },
+    {
+      "sequence": 12,
+      "run_id": "BIDIR_TEST03_detect_bytetrack_R2",
+      "clip_id": "TEST03",
+      "model_task": "detect",
+      "model": "yolo26n.pt",
+      "tracker": "bytetrack",
+      "repetition": 2,
+      "expected_frames": 900
+    },
+    {
+      "sequence": 13,
+      "run_id": "BIDIR_TEST03_detect_botsort_R2",
+      "clip_id": "TEST03",
+      "model_task": "detect",
+      "model": "yolo26n.pt",
+      "tracker": "botsort",
+      "repetition": 2,
+      "expected_frames": 900
+    },
+    {
+      "sequence": 14,
+      "run_id": "BIDIR_TEST01_detect_bytetrack_R2",
+      "clip_id": "TEST01",
+      "model_task": "detect",
+      "model": "yolo26n.pt",
+      "tracker": "bytetrack",
+      "repetition": 2,
+      "expected_frames": 900
+    },
+    {
+      "sequence": 15,
+      "run_id": "BIDIR_TEST01_detect_botsort_R2",
+      "clip_id": "TEST01",
+      "model_task": "detect",
+      "model": "yolo26n.pt",
+      "tracker": "botsort",
+      "repetition": 2,
+      "expected_frames": 900
+    },
+    {
+      "sequence": 16,
+      "run_id": "BIDIR_TEST01_segment_bytetrack_R2",
+      "clip_id": "TEST01",
+      "model_task": "segment",
+      "model": "yolo26n-seg.pt",
+      "tracker": "bytetrack",
+      "repetition": 2,
+      "expected_frames": 900
+    },
+    {
+      "sequence": 17,
+      "run_id": "BIDIR_TEST03_segment_bytetrack_R3",
+      "clip_id": "TEST03",
+      "model_task": "segment",
+      "model": "yolo26n-seg.pt",
+      "tracker": "bytetrack",
+      "repetition": 3,
+      "expected_frames": 900
+    },
+    {
+      "sequence": 18,
+      "run_id": "BIDIR_TEST03_detect_bytetrack_R3",
+      "clip_id": "TEST03",
+      "model_task": "detect",
+      "model": "yolo26n.pt",
+      "tracker": "bytetrack",
+      "repetition": 3,
+      "expected_frames": 900
+    },
+    {
+      "sequence": 19,
+      "run_id": "BIDIR_TEST03_detect_botsort_R3",
+      "clip_id": "TEST03",
+      "model_task": "detect",
+      "model": "yolo26n.pt",
+      "tracker": "botsort",
+      "repetition": 3,
+      "expected_frames": 900
+    },
+    {
+      "sequence": 20,
+      "run_id": "BIDIR_TEST01_detect_bytetrack_R3",
+      "clip_id": "TEST01",
+      "model_task": "detect",
+      "model": "yolo26n.pt",
+      "tracker": "bytetrack",
+      "repetition": 3,
+      "expected_frames": 900
+    },
+    {
+      "sequence": 21,
+      "run_id": "BIDIR_TEST01_detect_botsort_R3",
+      "clip_id": "TEST01",
+      "model_task": "detect",
+      "model": "yolo26n.pt",
+      "tracker": "botsort",
+      "repetition": 3,
+      "expected_frames": 900
+    },
+    {
+      "sequence": 22,
+      "run_id": "BIDIR_TEST01_segment_bytetrack_R3",
+      "clip_id": "TEST01",
+      "model_task": "segment",
+      "model": "yolo26n-seg.pt",
+      "tracker": "bytetrack",
+      "repetition": 3,
+      "expected_frames": 900
+    },
+    {
+      "sequence": 23,
+      "run_id": "BIDIR_TEST02_detect_bytetrack_R3",
+      "clip_id": "TEST02",
+      "model_task": "detect",
+      "model": "yolo26n.pt",
+      "tracker": "bytetrack",
+      "repetition": 3,
+      "expected_frames": 900
+    },
+    {
+      "sequence": 24,
+      "run_id": "BIDIR_TEST02_detect_botsort_R3",
+      "clip_id": "TEST02",
+      "model_task": "detect",
+      "model": "yolo26n.pt",
+      "tracker": "botsort",
+      "repetition": 3,
+      "expected_frames": 900
+    }
+  ],
+  "order_policy": "Retain the predeclared BIDIR_SEG_PLAN_V10 24-run order. Clip and condition order rotate; not a fully counterbalanced design.",
+  "execution_policy": {
+    "GPU": "Tesla T4; identical GPU UUID and VM boot for all 24 runs",
+    "repetitions": "Runtime repeats of the same three scenes, not independent traffic observations",
+    "state": "Fresh child process/model/tracker/counter for each run",
+    "warmup": "Five predict-only calls; empty counter and tracker state; reopen from source frame zero",
+    "calibration_gate": "Three new-runner CAL01 conditions must each process 300 frames and reproduce 10 IN / 7 OUT before TEST inference",
+    "seed": 0,
+    "torch_threads": 2,
+    "torch_interop_threads": 1,
+    "opencv_threads": 2,
+    "cudnn_benchmark": false,
+    "tf32": false
+  },
+  "count_rule": "BIDIR_CENTER_STRICT_V1; same source-pixel bbox centers, finite gates, flow eligibility and per-track stream lock for both model tasks.",
+  "timing_definitions": {
+    "pipeline_s": "Sum of wall intervals around exactly one model.track call, common Results extraction, multi-gate update and identical basic box/count renderer. CUDA synchronization immediately before and after. Includes tracker creation on the first tracked frame and native segmentation decoding.",
+    "loop_wall_s": "First source frame read through EOF, log closing, gzip mask closing, capture release and basic intermediate video release. Includes compact mask export, sample creation, logging and disk writes outside the pipeline interval.",
+    "h264_conversion_s": "Separate local ffmpeg libx264 conversion; medium preset, CRF 23, two threads, yuv420p, no audio.",
+    "delivered_output_wall_s": "Start of source loop through final H264 encoding. Excludes subsequent video decode verification and Drive copies.",
+    "FPS": "Processed frames divided by corresponding total elapsed seconds; do not average reciprocal frame times.",
+    "GPU_memory": "Reset peak counters before the I/O loop; report allocated and reserved peak bytes across the loop, including mask processing/export.",
+    "preparation": "Imports, immutable-file hashing, environment checks, model construction, warmup, GPU snapshot and empty-sync timer probe are outside measured loop time.",
+    "first_frame_shape_probe": "The actual tracking predictor tensor shape is checked after the first pipeline timer ends; the extra preprocessing is included in the I/O loop. Track mode may replace the predict-only warmup predictor.",
+    "presentation": "Later mask/fancy UI rendering is separate. Source-rate MP4 playback does not establish processing FPS.",
+    "historical": "New pipeline boundary differs from P4. Compare the newly matched conditions only; retain original P4 timing and counts separately."
+  },
+  "mask_policy": "Use the same tracked Results order for box and mask rows. Export Masks.xy outside the controlled pipeline timer. Unassigned IDs remain null. Source coordinates, no invented pixel metrics.",
+  "mask_setting_reason": "retina_masks=False fixed before CAL01 pilot; use returned Masks.xy for source-coordinate polygons. No test-based setting selection.",
+  "per_run_evidence": [
+    "summary.json",
+    "frame_observations.csv",
+    "tracked_boxes.jsonl",
+    "predicted_events.json",
+    "output.mp4",
+    "run.log",
+    "checksums.json",
+    "COMPLETED.json",
+    "gate_events.json"
+  ],
+  "installed_source_sha256": {
+    "solutions/object_counter.py": "a23d91405093238d916b10c2522a5c93c70de977373cfb7d72afa2ad302d610d",
+    "solutions/solutions.py": "8b751f435dcac528fbf54c7ae1f199aac71ab0c786476b240d910b7511c6158d",
+    "trackers/byte_tracker.py": "7d4a16b926e43c2c9c5a65e250839c6c3eb0c2c81c82f7febb3cbc995dc7d32d",
+    "trackers/bot_sort.py": "b157cbc33f75f1132df530f04361824bc39a30d4051ce6df1cd5c388e49b3117",
+    "trackers/track.py": "7f3268a1202a3fdb6d7c30b5ba8aae3f6b6372317f370d4ff060beceb2d523ca",
+    "trackers/basetrack.py": "9ef094b9a54ff2f52c9118b5bd1a2f84ba331aa557277f54186de11728c2f7e8",
+    "trackers/utils/matching.py": "b253e58d9967d993b5cd9f634a86749d4868a0056adeb2c86177442ea29678a1",
+    "trackers/utils/gmc.py": "277f4dafdfd1bced1a26b0cefec186132ebc7180ad9b5eef22d5200765e74af4",
+    "trackers/utils/kalman_filter.py": "162c612980d35c34de2acbcc44983f9a253c8da9496577f21c283e6778d00409",
+    "trackers/utils/reid.py": "91c9cf904d6922061f007bb2ca96a21acfc9019e5462e37dbbd600838eb4b351",
+    "engine/model.py": "5afdbb5c0cc98659d57029f4e010fd03d46a45273e3789b5f2c3355b12ec11e2",
+    "engine/predictor.py": "785cf80479eb966c8ebbd6b3e6f958102d61318023fc1cad3506fbba819a9439",
+    "models/yolo/detect/predict.py": "8a8339bc68f8a8f2b00983afc0b7829e1ed03ee37d9ce46a1397a2e00bb38e11",
+    "nn/autobackend.py": "1db19ac47756a9798313fe3bac671047892d1b5416f53fcd55854dc3517a6cf8",
+    "nn/tasks.py": "1a634f261db04eb2c7a999fa6f181d02fd3b5a12d2a0af49ce8262c727b8cb15",
+    "nn/modules/head.py": "dbeff7d91243637adb85517fa1b842d3a15e14ad96756730b68ac681cefbd3d1",
+    "cfg/models/26/yolo26.yaml": "b1d1fa0c69eced64f9939536038bd8d697c32e72200b34187a767de431af7ef0",
+    "cfg/default.yaml": "f0f0ae81e4b3f4b6f4b8074fc99f830504859fd033171cae567bc278c3f03f8f",
+    "cfg/trackers/bytetrack.yaml": "395701d947a749179dee3e327b1181b730c4ca98e7cac5a2ab05280aae573b8b",
+    "cfg/trackers/botsort.yaml": "8cd88930d3be5557be0777f384eecff0a36a7011850fe613fc0a68178bfd5b01",
+    "utils/nms.py": "3688c84f918da5811f1e3fa26c933a38750f6f0da0d07a95ea54e865ed3b7d0a",
+    "data/augment.py": "ad325b87e24210ad1b6582f77d2355f95bf8a232b8dc29a1cd9bb1cf85f33fad",
+    "models/yolo/segment/predict.py": "093dad5fd376b6fa58b5a2b14eff5ff1c1117aa56de16b406f2c3351a98cb3fe",
+    "engine/results.py": "9bff42aad8f662da3913e93850fdc658234eb62382400da086623394b0be7284"
+  },
+  "tracker_yaml_sha256": {
+    "bytetrack": "750ac5895f53bea814a5dc3a215ba3d754f026e8bb78890bdcf8563b1193477d",
+    "botsort": "9c7e34a8e1914e6524d3d12ef421e795c5e3db53a71316a5cdeb6576fcda866a"
+  },
+  "code_sha256": {
+    "run_controlled.py": "b46df063c420da69ec2e45a3295b6c9c923a1cc7d9b58b3d8d5bed9de1a3342a",
+    "bootstrap_execution.py": "c66333a9c035d83ceef4452265f15fdb6da2fd8d703c3ad917c245d68b7ef0f9",
+    "live_gate_adapter.py": "a000d62cd72dbe9335b528cf692cf4e9f6ffa1e82d5b75f57fb6a03ed9cfca05",
+    "bidirectional_counter.py": "b5967149d89fbcff91bdb3fda5e83f6a450ffa037daee5bea5811a7e15afe0cb"
+  },
+  "metric_limits": [
+    "mask mAP",
+    "mask IoU accuracy",
+    "box mAP",
+    "MOTA",
+    "IDF1",
+    "HOTA"
+  ],
+  "reference_policy": "Confirmed-only and K3-included count scenarios are evaluated after execution; broad source windows cannot automatically establish event TP/FP/FN. No TEST reference counts or annotations are included in this runtime.",
+  "pause_policy": "Resume only with the same VM boot, GPU UUID and protocol; record interruptions. Separate or repeat intact timing blocks if session comparability is lost.",
+  "no_TEST_inference_started_at_preparation": true,
+  "frozen_at_utc": "2026-12-10T14:08:12.794082+00:00",
+  "candidate_CPU_validation": {
+    "candidate_protocol_sha256": "2d34ef776faea07c003b6bc19b46d309ce3be9ef76977b0ff343574313f676dc",
+    "summary_sha256": "a2aeab1b893c7295715ea1e2e62d2c4780acbe06cc2b57f202ababb2e449df81",
+    "scope": "CAL01 control-flow diagnostic only; full final-protocol GPU calibration gate remains required."
+  }
+}

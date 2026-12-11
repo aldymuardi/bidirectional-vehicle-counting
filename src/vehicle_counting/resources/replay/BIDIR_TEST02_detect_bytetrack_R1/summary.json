@@ -1,0 +1,38 @@
+{
+  "status": "completed",
+  "run_id": "BIDIR_TEST02_detect_bytetrack_R1",
+  "clip_id": "TEST02",
+  "model_task": "detect",
+  "tracker": "bytetrack",
+  "repetition": 1,
+  "frames_processed": 900,
+  "counts": {
+    "IN": 23,
+    "OUT": 16
+  },
+  "classwise": {
+    "car": {
+      "IN": 22,
+      "OUT": 15
+    },
+    "bus": {
+      "IN": 1,
+      "OUT": 0
+    },
+    "truck": {
+      "IN": 0,
+      "OUT": 1
+    }
+  },
+  "per_gate": {
+    "HIGHWAY_SHARED": {
+      "IN": 23,
+      "OUT": 16
+    }
+  },
+  "events": 39,
+  "mask_rows_exported": 0,
+  "input_sha256": "3306dd8caae45a5091280673a95e96c2cbe99be4520fab5f50424fe087cdf04f",
+  "geometry_sha256": "0c8a5f18fa1aec870ed5b1cff6de6b708bb46a34adb760084f24a11205c4f0df",
+  "weights_sha256": "9b09cc8bf347f0fc8a5f7657480587f25db09b34bf33b0652110fb03a8ad4fef"
+}

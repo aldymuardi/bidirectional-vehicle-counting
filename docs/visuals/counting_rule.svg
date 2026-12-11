@@ -1,0 +1,221 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:ns2="http://creativecommons.org/ns#" xmlns:ns4="http://www.w3.org/1999/xlink" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" width="518.4pt" height="1022.4pt" viewBox="0 0 518.4 1022.4" version="1.1" role="img" aria-labelledby="counting_rule-title counting_rule-desc">
+ <title id="counting_rule-title">Four finite-gate decisions verified using the unchanged counter.</title><desc id="counting_rule-desc">Four schematic trajectories: accepted directed crossing, rejected crossing beyond the gate endpoints, rejected line contact without side change, and rejected reverse direction. Eligibility band and t0/t1 centers are visible.</desc><metadata>
+  <rdf:RDF>
+   <ns2:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <ns2:Agent>
+      <dc:title>Matplotlib v3.10.0, https://matplotlib.org/</dc:title>
+     </ns2:Agent>
+    </dc:creator>
+   </ns2:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 1022.4  L 518.4 1022.4  L 518.4 0  L 0 0  z " style="fill: #f2f5f9" />
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 113.4 203.4576  L 369.36 203.4576  L 369.36 231.0624  L 113.4 231.0624  z " clip-path="url(#p75e7083857)" style="fill: #e7f1ee; stroke: #e7f1ee; stroke-linejoin: miter" />
+   </g>
+   <g id="patch_3">
+    <path d="M 241.38 183.375715  Q 241.38 217.26237 241.38 248.912957  " clip-path="url(#p75e7083857)" style="fill: none; stroke: #203149; stroke-width: 2; stroke-linecap: round" />
+    <path d="M 245.38 240.912957  L 241.38 248.912957  L 237.38 240.912957  z " clip-path="url(#p75e7083857)" style="fill: #203149; stroke: #203149; stroke-width: 2; stroke-linecap: round" />
+   </g>
+   <g id="line2d_1">
+    <path d="M 62.208 217.26  L 471.744 217.26  " clip-path="url(#p75e7083857)" style="fill: none; stroke-dasharray: 1,1.65; stroke-dashoffset: 0; stroke: #7a8798" />
+   </g>
+   <g id="line2d_2">
+    <path d="M 138.996 217.26  L 343.764 217.26  " clip-path="url(#p75e7083857)" style="fill: none; stroke: #168f83; stroke-width: 4; stroke-linecap: square" />
+    <defs>
+     <path id="m6e05385d05" d="M 0 2.5  C 0.663008 2.5 1.29895 2.236584 1.767767 1.767767  C 2.236584 1.29895 2.5 0.663008 2.5 0  C 2.5 -0.663008 2.236584 -1.29895 1.767767 -1.767767  C 1.29895 -2.236584 0.663008 -2.5 0 -2.5  C -0.663008 -2.5 -1.29895 -2.236584 -1.767767 -1.767767  C -2.236584 -1.29895 -2.5 -0.663008 -2.5 0  C -2.5 0.663008 -2.236584 1.29895 -1.767767 1.767767  C -1.29895 2.236584 -0.663008 2.5 0 2.5  z " style="stroke: #168f83" />
+    </defs>
+    <g clip-path="url(#p75e7083857)">
+     <use ns4:href="#m6e05385d05" x="138.996" y="217.26" style="fill: #168f83; stroke: #168f83" />
+     <use ns4:href="#m6e05385d05" x="343.764" y="217.26" style="fill: #168f83; stroke: #168f83" />
+    </g>
+   </g>
+   <g id="line2d_3">
+    <defs>
+     <path id="m21d1d29c86" d="M 0 4.5  C 1.193414 4.5 2.338109 4.025852 3.181981 3.181981  C 4.025852 2.338109 4.5 1.193414 4.5 0  C 4.5 -1.193414 4.025852 -2.338109 3.181981 -3.181981  C 2.338109 -4.025852 1.193414 -4.5 0 -4.5  C -1.193414 -4.5 -2.338109 -4.025852 -3.181981 -3.181981  C -4.025852 -2.338109 -4.5 -1.193414 -4.5 0  C -4.5 1.193414 -4.025852 2.338109 -3.181981 3.181981  C -2.338109 4.025852 -1.193414 4.5 0 4.5  z " style="stroke: #3876a2" />
+    </defs>
+    <g clip-path="url(#p75e7083857)">
+     <use ns4:href="#m21d1d29c86" x="241.38" y="181.37376" style="fill: #3876a2; stroke: #3876a2" />
+    </g>
+   </g>
+   <g id="line2d_4">
+    <defs>
+     <path id="ma94134434a" d="M -4.5 4.5  L 4.5 4.5  L 4.5 -4.5  L -4.5 -4.5  z " style="stroke: #c28524; stroke-linejoin: miter" />
+    </defs>
+    <g clip-path="url(#p75e7083857)">
+     <use ns4:href="#ma94134434a" x="241.38" y="253.14624" style="fill: #c28524; stroke: #c28524; stroke-linejoin: miter" />
+    </g>
+   </g>
+   <g id="text_1">
+    <text style="font-size: 17px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #203149" x="256.7376" y="175.8528" transform="rotate(-0 256.7376 175.8528)">t0</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 17px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #203149" x="256.7376" y="262.80792" transform="rotate(-0 256.7376 262.80792)">t1</text>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="patch_4">
+    <path d="M 113.4 423.2736  L 369.36 423.2736  L 369.36 450.8784  L 113.4 450.8784  z " clip-path="url(#p5bb6caeeb5)" style="fill: #e7f1ee; stroke: #e7f1ee; stroke-linejoin: miter" />
+   </g>
+   <g id="patch_5">
+    <path d="M 420.552 403.191715  Q 420.552 437.07837 420.552 468.728957  " clip-path="url(#p5bb6caeeb5)" style="fill: none; stroke: #203149; stroke-width: 2; stroke-linecap: round" />
+    <path d="M 424.552 460.728957  L 420.552 468.728957  L 416.552 460.728957  z " clip-path="url(#p5bb6caeeb5)" style="fill: #203149; stroke: #203149; stroke-width: 2; stroke-linecap: round" />
+   </g>
+   <g id="line2d_5">
+    <path d="M 62.208 437.076  L 471.744 437.076  " clip-path="url(#p5bb6caeeb5)" style="fill: none; stroke-dasharray: 1,1.65; stroke-dashoffset: 0; stroke: #7a8798" />
+   </g>
+   <g id="line2d_6">
+    <path d="M 138.996 437.076  L 343.764 437.076  " clip-path="url(#p5bb6caeeb5)" style="fill: none; stroke: #168f83; stroke-width: 4; stroke-linecap: square" />
+    <g clip-path="url(#p5bb6caeeb5)">
+     <use ns4:href="#m6e05385d05" x="138.996" y="437.076" style="fill: #168f83; stroke: #168f83" />
+     <use ns4:href="#m6e05385d05" x="343.764" y="437.076" style="fill: #168f83; stroke: #168f83" />
+    </g>
+   </g>
+   <g id="line2d_7">
+    <g clip-path="url(#p5bb6caeeb5)">
+     <use ns4:href="#m21d1d29c86" x="420.552" y="401.18976" style="fill: #3876a2; stroke: #3876a2" />
+    </g>
+   </g>
+   <g id="line2d_8">
+    <g clip-path="url(#p5bb6caeeb5)">
+     <use ns4:href="#ma94134434a" x="420.552" y="472.96224" style="fill: #c28524; stroke: #c28524; stroke-linejoin: miter" />
+    </g>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 17px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #203149" x="435.9096" y="395.6688" transform="rotate(-0 435.9096 395.6688)">t0</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 17px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #203149" x="435.9096" y="482.62392" transform="rotate(-0 435.9096 482.62392)">t1</text>
+   </g>
+  </g>
+  <g id="axes_3">
+   <g id="patch_6">
+    <path d="M 113.4 643.0896  L 369.36 643.0896  L 369.36 670.6944  L 113.4 670.6944  z " clip-path="url(#p9fc5f05c34)" style="fill: #e7f1ee; stroke: #e7f1ee; stroke-linejoin: miter" />
+   </g>
+   <g id="patch_7">
+    <path d="M 241.38 623.007715  Q 241.38 638.950949 241.38 652.658116  " clip-path="url(#p9fc5f05c34)" style="fill: none; stroke: #203149; stroke-width: 2; stroke-linecap: round" />
+    <path d="M 245.38 644.658116  L 241.38 652.658116  L 237.38 644.658116  z " clip-path="url(#p9fc5f05c34)" style="fill: #203149; stroke: #203149; stroke-width: 2; stroke-linecap: round" />
+   </g>
+   <g id="line2d_9">
+    <path d="M 62.208 656.892  L 471.744 656.892  " clip-path="url(#p9fc5f05c34)" style="fill: none; stroke-dasharray: 1,1.65; stroke-dashoffset: 0; stroke: #7a8798" />
+   </g>
+   <g id="line2d_10">
+    <path d="M 138.996 656.892  L 343.764 656.892  " clip-path="url(#p9fc5f05c34)" style="fill: none; stroke: #168f83; stroke-width: 4; stroke-linecap: square" />
+    <g clip-path="url(#p9fc5f05c34)">
+     <use ns4:href="#m6e05385d05" x="138.996" y="656.892" style="fill: #168f83; stroke: #168f83" />
+     <use ns4:href="#m6e05385d05" x="343.764" y="656.892" style="fill: #168f83; stroke: #168f83" />
+    </g>
+   </g>
+   <g id="line2d_11">
+    <g clip-path="url(#p9fc5f05c34)">
+     <use ns4:href="#m21d1d29c86" x="241.38" y="621.00576" style="fill: #3876a2; stroke: #3876a2" />
+    </g>
+   </g>
+   <g id="line2d_12">
+    <g clip-path="url(#p9fc5f05c34)">
+     <use ns4:href="#ma94134434a" x="241.38" y="656.892" style="fill: #c28524; stroke: #c28524; stroke-linejoin: miter" />
+    </g>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 17px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #203149" x="256.7376" y="615.4848" transform="rotate(-0 256.7376 615.4848)">t0</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 17px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #203149" x="256.7376" y="666.55368" transform="rotate(-0 256.7376 666.55368)">t1</text>
+   </g>
+  </g>
+  <g id="axes_4">
+   <g id="patch_8">
+    <path d="M 113.4 862.9056  L 369.36 862.9056  L 369.36 890.5104  L 113.4 890.5104  z " clip-path="url(#p9c595ccd52)" style="fill: #e7f1ee; stroke: #e7f1ee; stroke-linejoin: miter" />
+   </g>
+   <g id="patch_9">
+    <path d="M 241.38 910.592285  Q 241.38 876.70563 241.38 845.055043  " clip-path="url(#p9c595ccd52)" style="fill: none; stroke: #203149; stroke-width: 2; stroke-linecap: round" />
+    <path d="M 237.38 853.055043  L 241.38 845.055043  L 245.38 853.055043  z " clip-path="url(#p9c595ccd52)" style="fill: #203149; stroke: #203149; stroke-width: 2; stroke-linecap: round" />
+   </g>
+   <g id="line2d_13">
+    <path d="M 62.208 876.708  L 471.744 876.708  " clip-path="url(#p9c595ccd52)" style="fill: none; stroke-dasharray: 1,1.65; stroke-dashoffset: 0; stroke: #7a8798" />
+   </g>
+   <g id="line2d_14">
+    <path d="M 138.996 876.708  L 343.764 876.708  " clip-path="url(#p9c595ccd52)" style="fill: none; stroke: #168f83; stroke-width: 4; stroke-linecap: square" />
+    <g clip-path="url(#p9c595ccd52)">
+     <use ns4:href="#m6e05385d05" x="138.996" y="876.708" style="fill: #168f83; stroke: #168f83" />
+     <use ns4:href="#m6e05385d05" x="343.764" y="876.708" style="fill: #168f83; stroke: #168f83" />
+    </g>
+   </g>
+   <g id="line2d_15">
+    <g clip-path="url(#p9c595ccd52)">
+     <use ns4:href="#m21d1d29c86" x="241.38" y="912.59424" style="fill: #3876a2; stroke: #3876a2" />
+    </g>
+   </g>
+   <g id="line2d_16">
+    <g clip-path="url(#p9c595ccd52)">
+     <use ns4:href="#ma94134434a" x="241.38" y="840.82176" style="fill: #c28524; stroke: #c28524; stroke-linejoin: miter" />
+    </g>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 17px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #203149" x="256.7376" y="907.07328" transform="rotate(-0 256.7376 907.07328)">t0</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 17px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #203149" x="256.7376" y="850.48344" transform="rotate(-0 256.7376 850.48344)">t1</text>
+   </g>
+  </g>
+  <g id="text_9">
+   <text style="font-weight: 700; font-size: 25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #203149" x="31.104" y="49.668094" transform="rotate(-0 31.104 49.668094)">What produces an event?</text>
+  </g>
+  <g id="text_10">
+   <text style="font-size: 17px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #536274" x="31.104" y="66.456" transform="rotate(-0 31.104 66.456)">Schematic gate: configured − → + means IN</text>
+  </g>
+  <g id="text_11">
+   <text style="font-weight: 700; font-size: 20px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #203149" x="31.104" y="117.576" transform="rotate(-0 31.104 117.576)">✓ Accepted crossing</text>
+  </g>
+  <g id="text_12">
+   <text style="font-size: 15px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #536274" x="31.104" y="303.6528" transform="rotate(-0 31.104 303.6528)">Strict side change; intersection inside gate.</text>
+  </g>
+  <g id="text_13">
+   <text style="font-weight: 700; font-size: 20px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #203149" x="31.104" y="337.392" transform="rotate(-0 31.104 337.392)">× Outside the endpoints</text>
+  </g>
+  <g id="text_14">
+   <text style="font-size: 15px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #536274" x="31.104" y="523.4688" transform="rotate(-0 31.104 523.4688)">Crosses the extension, not the finite gate.</text>
+  </g>
+  <g id="text_15">
+   <text style="font-weight: 700; font-size: 20px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #203149" x="31.104" y="557.208" transform="rotate(-0 31.104 557.208)">× Line contact only</text>
+  </g>
+  <g id="text_16">
+   <text style="font-size: 15px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #536274" x="31.104" y="743.2848" transform="rotate(-0 31.104 743.2848)">Reaching the line is not a strict crossing.</text>
+  </g>
+  <g id="text_17">
+   <text style="font-weight: 700; font-size: 20px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #203149" x="31.104" y="777.024" transform="rotate(-0 31.104 777.024)">× Wrong configured direction</text>
+  </g>
+  <g id="text_18">
+   <text style="font-size: 15px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #536274" x="31.104" y="963.1008" transform="rotate(-0 31.104 963.1008)">Positive → negative is not this gate's IN flow.</text>
+  </g>
+  <g id="text_19">
+   <text style="font-size: 14px; font-family: 'DejaVu Sans'; fill: #536274" transform="translate(31.104 979.118263)">Illustrative coordinates. Actual gate signs</text>
+   <text style="font-size: 14px; font-family: 'DejaVu Sans'; fill: #536274" transform="translate(31.104 994.7952)">and regions are clip-specific.</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p75e7083857">
+   <rect x="62.208" y="148.248" width="409.536" height="138.024" />
+  </clipPath>
+  <clipPath id="p5bb6caeeb5">
+   <rect x="62.208" y="368.064" width="409.536" height="138.024" />
+  </clipPath>
+  <clipPath id="p9fc5f05c34">
+   <rect x="62.208" y="587.88" width="409.536" height="138.024" />
+  </clipPath>
+  <clipPath id="p9c595ccd52">
+   <rect x="62.208" y="807.696" width="409.536" height="138.024" />
+  </clipPath>
+ </defs>
+</svg>

@@ -1,0 +1,51 @@
+{
+  "schematic_only": true,
+  "same_frozen_counter": true,
+  "cases": [
+    {
+      "case": "Accepted crossing",
+      "expected_event": true,
+      "actual_events": 1,
+      "rejections": []
+    },
+    {
+      "case": "Outside the endpoints",
+      "expected_event": false,
+      "actual_events": 0,
+      "rejections": [
+        {
+          "frame": 1,
+          "gate_id": "EXAMPLE_IN",
+          "track_id": 1,
+          "reason": "outside_finite_segment",
+          "crossing_point": null,
+          "candidate_direction": "IN"
+        }
+      ]
+    },
+    {
+      "case": "Line contact only",
+      "expected_event": false,
+      "actual_events": 0,
+      "rejections": []
+    },
+    {
+      "case": "Wrong configured direction",
+      "expected_event": false,
+      "actual_events": 0,
+      "rejections": [
+        {
+          "frame": 1,
+          "gate_id": "EXAMPLE_IN",
+          "track_id": 1,
+          "reason": "opposite_direction",
+          "crossing_point": [
+            70.0,
+            50.0
+          ],
+          "candidate_direction": null
+        }
+      ]
+    }
+  ]
+}

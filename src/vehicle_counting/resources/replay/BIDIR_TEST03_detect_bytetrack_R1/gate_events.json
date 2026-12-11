@@ -1,0 +1,1952 @@
+{
+  "events": [
+    {
+      "frame_before": 7,
+      "frame_after": 8,
+      "time_s": 0.26666666666666666,
+      "gate_id": "NIGHT_IN",
+      "track_id": 4,
+      "direction": "IN",
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.7231737375259399,
+      "crossing_point": [
+        797.9990730758932,
+        760.0
+      ],
+      "observation_gap_frames": 1,
+      "on_line_contact_frames": 0
+    },
+    {
+      "frame_before": 43,
+      "frame_after": 44,
+      "time_s": 1.4666666666666666,
+      "gate_id": "NIGHT_IN",
+      "track_id": 8,
+      "direction": "IN",
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.546440839767456,
+      "crossing_point": [
+        1012.8317084601599,
+        760.0
+      ],
+      "observation_gap_frames": 1,
+      "on_line_contact_frames": 0
+    },
+    {
+      "frame_before": 47,
+      "frame_after": 48,
+      "time_s": 1.6,
+      "gate_id": "NIGHT_IN",
+      "track_id": 6,
+      "direction": "IN",
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.5109619498252869,
+      "crossing_point": [
+        724.5433622265687,
+        760.0
+      ],
+      "observation_gap_frames": 1,
+      "on_line_contact_frames": 0
+    },
+    {
+      "frame_before": 106,
+      "frame_after": 107,
+      "time_s": 3.566666666666667,
+      "gate_id": "NIGHT_IN",
+      "track_id": 111,
+      "direction": "IN",
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.3196578919887543,
+      "crossing_point": [
+        1229.725581375718,
+        760.0
+      ],
+      "observation_gap_frames": 1,
+      "on_line_contact_frames": 0
+    },
+    {
+      "frame_before": 115,
+      "frame_after": 116,
+      "time_s": 3.8666666666666667,
+      "gate_id": "NIGHT_IN",
+      "track_id": 115,
+      "direction": "IN",
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.6463861465454102,
+      "crossing_point": [
+        541.263413667245,
+        760.0
+      ],
+      "observation_gap_frames": 1,
+      "on_line_contact_frames": 0
+    },
+    {
+      "frame_before": 123,
+      "frame_after": 124,
+      "time_s": 4.133333333333334,
+      "gate_id": "NIGHT_OUT",
+      "track_id": 131,
+      "direction": "OUT",
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.43677589297294617,
+      "crossing_point": [
+        1377.1187031204554,
+        590.5762593759089
+      ],
+      "observation_gap_frames": 1,
+      "on_line_contact_frames": 0
+    },
+    {
+      "frame_before": 130,
+      "frame_after": 131,
+      "time_s": 4.366666666666666,
+      "gate_id": "NIGHT_IN",
+      "track_id": 142,
+      "direction": "IN",
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.6556896567344666,
+      "crossing_point": [
+        806.7939728693913,
+        760.0
+      ],
+      "observation_gap_frames": 1,
+      "on_line_contact_frames": 0
+    },
+    {
+      "frame_before": 140,
+      "frame_after": 141,
+      "time_s": 4.7,
+      "gate_id": "NIGHT_IN",
+      "track_id": 189,
+      "direction": "IN",
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.5347980260848999,
+      "crossing_point": [
+        587.3631281952809,
+        760.0
+      ],
+      "observation_gap_frames": 1,
+      "on_line_contact_frames": 0
+    },
+    {
+      "frame_before": 155,
+      "frame_after": 156,
+      "time_s": 5.2,
+      "gate_id": "NIGHT_OUT",
+      "track_id": 171,
+      "direction": "OUT",
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.46093642711639404,
+      "crossing_point": [
+        1346.8765970073866,
+        596.6246805985227
+      ],
+      "observation_gap_frames": 1,
+      "on_line_contact_frames": 0
+    },
+    {
+      "frame_before": 164,
+      "frame_after": 165,
+      "time_s": 5.5,
+      "gate_id": "NIGHT_IN",
+      "track_id": 185,
+      "direction": "IN",
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.7588788270950317,
+      "crossing_point": [
+        990.0473262096411,
+        760.0
+      ],
+      "observation_gap_frames": 1,
+      "on_line_contact_frames": 0
+    },
+    {
+      "frame_before": 177,
+      "frame_after": 178,
+      "time_s": 5.933333333333334,
+      "gate_id": "NIGHT_OUT",
+      "track_id": 204,
+      "direction": "OUT",
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.517639696598053,
+      "crossing_point": [
+        1491.8196251757702,
+        567.636074964846
+      ],
+      "observation_gap_frames": 1,
+      "on_line_contact_frames": 0
+    },
+    {
+      "frame_before": 196,
+      "frame_after": 197,
+      "time_s": 6.566666666666666,
+      "gate_id": "NIGHT_OUT",
+      "track_id": 209,
+      "direction": "OUT",
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.6045305132865906,
+      "crossing_point": [
+        1279.3039849615404,
+        610.1392030076919
+      ],
+      "observation_gap_frames": 1,
+      "on_line_contact_frames": 0
+    },
+    {
+      "frame_before": 226,
+      "frame_after": 227,
+      "time_s": 7.566666666666666,
+      "gate_id": "NIGHT_OUT",
+      "track_id": 229,
+      "direction": "OUT",
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.2098594605922699,
+      "crossing_point": [
+        1248.3755286604373,
+        616.3248942679126
+      ],
+      "observation_gap_frames": 1,
+      "on_line_contact_frames": 0
+    },
+    {
+      "frame_before": 225,
+      "frame_after": 232,
+      "time_s": 7.733333333333333,
+      "gate_id": "NIGHT_OUT",
+      "track_id": 263,
+      "direction": "OUT",
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.33464592695236206,
+      "crossing_point": [
+        1447.4301270807407,
+        576.5139745838518
+      ],
+      "observation_gap_frames": 7,
+      "on_line_contact_frames": 0
+    },
+    {
+      "frame_before": 235,
+      "frame_after": 236,
+      "time_s": 7.866666666666666,
+      "gate_id": "NIGHT_OUT",
+      "track_id": 236,
+      "direction": "OUT",
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.41961729526519775,
+      "crossing_point": [
+        1349.9398517478767,
+        596.0120296504247
+      ],
+      "observation_gap_frames": 1,
+      "on_line_contact_frames": 0
+    },
+    {
+      "frame_before": 246,
+      "frame_after": 247,
+      "time_s": 8.233333333333333,
+      "gate_id": "NIGHT_IN",
+      "track_id": 220,
+      "direction": "IN",
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.7526771426200867,
+      "crossing_point": [
+        1063.6513164649866,
+        760.0
+      ],
+      "observation_gap_frames": 1,
+      "on_line_contact_frames": 0
+    },
+    {
+      "frame_before": 279,
+      "frame_after": 280,
+      "time_s": 9.333333333333334,
+      "gate_id": "NIGHT_OUT",
+      "track_id": 303,
+      "direction": "OUT",
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.4547654092311859,
+      "crossing_point": [
+        1473.1455129674014,
+        571.3708974065197
+      ],
+      "observation_gap_frames": 1,
+      "on_line_contact_frames": 0
+    },
+    {
+      "frame_before": 281,
+      "frame_after": 282,
+      "time_s": 9.4,
+      "gate_id": "NIGHT_IN",
+      "track_id": 261,
+      "direction": "IN",
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.7374359965324402,
+      "crossing_point": [
+        1022.9366276741252,
+        760.0
+      ],
+      "observation_gap_frames": 1,
+      "on_line_contact_frames": 0
+    },
+    {
+      "frame_before": 310,
+      "frame_after": 311,
+      "time_s": 10.366666666666667,
+      "gate_id": "NIGHT_IN",
+      "track_id": 243,
+      "direction": "IN",
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.7194910645484924,
+      "crossing_point": [
+        781.0953100005803,
+        760.0
+      ],
+      "observation_gap_frames": 1,
+      "on_line_contact_frames": 0
+    },
+    {
+      "frame_before": 323,
+      "frame_after": 324,
+      "time_s": 10.8,
+      "gate_id": "NIGHT_IN",
+      "track_id": 324,
+      "direction": "IN",
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.7157810926437378,
+      "crossing_point": [
+        563.674711691675,
+        760.0
+      ],
+      "observation_gap_frames": 1,
+      "on_line_contact_frames": 0
+    },
+    {
+      "frame_before": 323,
+      "frame_after": 324,
+      "time_s": 10.8,
+      "gate_id": "NIGHT_IN",
+      "track_id": 351,
+      "direction": "IN",
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.658201277256012,
+      "crossing_point": [
+        1006.2824920834917,
+        760.0
+      ],
+      "observation_gap_frames": 1,
+      "on_line_contact_frames": 0
+    },
+    {
+      "frame_before": 325,
+      "frame_after": 326,
+      "time_s": 10.866666666666667,
+      "gate_id": "NIGHT_OUT",
+      "track_id": 350,
+      "direction": "OUT",
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.5146692991256714,
+      "crossing_point": [
+        1262.3054091302215,
+        613.5389181739557
+      ],
+      "observation_gap_frames": 1,
+      "on_line_contact_frames": 0
+    },
+    {
+      "frame_before": 334,
+      "frame_after": 335,
+      "time_s": 11.166666666666666,
+      "gate_id": "NIGHT_OUT",
+      "track_id": 362,
+      "direction": "OUT",
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.226456880569458,
+      "crossing_point": [
+        1364.647240587692,
+        593.0705518824616
+      ],
+      "observation_gap_frames": 1,
+      "on_line_contact_frames": 0
+    },
+    {
+      "frame_before": 337,
+      "frame_after": 338,
+      "time_s": 11.266666666666667,
+      "gate_id": "NIGHT_OUT",
+      "track_id": 381,
+      "direction": "OUT",
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.5508878827095032,
+      "crossing_point": [
+        1545.6322081205283,
+        556.8735583758943
+      ],
+      "observation_gap_frames": 1,
+      "on_line_contact_frames": 0
+    },
+    {
+      "frame_before": 350,
+      "frame_after": 351,
+      "time_s": 11.7,
+      "gate_id": "NIGHT_OUT",
+      "track_id": 372,
+      "direction": "OUT",
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.40122857689857483,
+      "crossing_point": [
+        1260.410747931019,
+        613.9178504137961
+      ],
+      "observation_gap_frames": 1,
+      "on_line_contact_frames": 0
+    },
+    {
+      "frame_before": 352,
+      "frame_after": 353,
+      "time_s": 11.766666666666667,
+      "gate_id": "NIGHT_IN",
+      "track_id": 370,
+      "direction": "IN",
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.6572908163070679,
+      "crossing_point": [
+        588.4731799385493,
+        760.0
+      ],
+      "observation_gap_frames": 1,
+      "on_line_contact_frames": 0
+    },
+    {
+      "frame_before": 354,
+      "frame_after": 355,
+      "time_s": 11.833333333333334,
+      "gate_id": "NIGHT_IN",
+      "track_id": 343,
+      "direction": "IN",
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.6816642880439758,
+      "crossing_point": [
+        989.8166987708637,
+        760.0
+      ],
+      "observation_gap_frames": 1,
+      "on_line_contact_frames": 0
+    },
+    {
+      "frame_before": 380,
+      "frame_after": 381,
+      "time_s": 12.7,
+      "gate_id": "NIGHT_OUT",
+      "track_id": 392,
+      "direction": "OUT",
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.23381774127483368,
+      "crossing_point": [
+        1366.2394125006344,
+        592.7521174998731
+      ],
+      "observation_gap_frames": 1,
+      "on_line_contact_frames": 0
+    },
+    {
+      "frame_before": 385,
+      "frame_after": 386,
+      "time_s": 12.866666666666667,
+      "gate_id": "NIGHT_IN",
+      "track_id": 469,
+      "direction": "IN",
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.5521487593650818,
+      "crossing_point": [
+        1226.3178335341397,
+        760.0
+      ],
+      "observation_gap_frames": 1,
+      "on_line_contact_frames": 0
+    },
+    {
+      "frame_before": 391,
+      "frame_after": 394,
+      "time_s": 13.133333333333333,
+      "gate_id": "NIGHT_OUT",
+      "track_id": 416,
+      "direction": "OUT",
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.2742164134979248,
+      "crossing_point": [
+        1283.0722732825332,
+        609.3855453434934
+      ],
+      "observation_gap_frames": 3,
+      "on_line_contact_frames": 0
+    },
+    {
+      "frame_before": 397,
+      "frame_after": 398,
+      "time_s": 13.266666666666667,
+      "gate_id": "NIGHT_OUT",
+      "track_id": 441,
+      "direction": "OUT",
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.4771967828273773,
+      "crossing_point": [
+        1462.7144194696943,
+        573.4571161060611
+      ],
+      "observation_gap_frames": 1,
+      "on_line_contact_frames": 0
+    },
+    {
+      "frame_before": 399,
+      "frame_after": 400,
+      "time_s": 13.333333333333334,
+      "gate_id": "NIGHT_OUT",
+      "track_id": 481,
+      "direction": "OUT",
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.4477146863937378,
+      "crossing_point": [
+        1547.549455755835,
+        556.4901088488331
+      ],
+      "observation_gap_frames": 1,
+      "on_line_contact_frames": 0
+    },
+    {
+      "frame_before": 409,
+      "frame_after": 410,
+      "time_s": 13.666666666666666,
+      "gate_id": "NIGHT_IN",
+      "track_id": 489,
+      "direction": "IN",
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.5488501191139221,
+      "crossing_point": [
+        1281.8493938644426,
+        760.0
+      ],
+      "observation_gap_frames": 1,
+      "on_line_contact_frames": 0
+    },
+    {
+      "frame_before": 418,
+      "frame_after": 419,
+      "time_s": 13.966666666666667,
+      "gate_id": "NIGHT_IN",
+      "track_id": 405,
+      "direction": "IN",
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.6575556397438049,
+      "crossing_point": [
+        765.9113522004786,
+        760.0
+      ],
+      "observation_gap_frames": 1,
+      "on_line_contact_frames": 0
+    },
+    {
+      "frame_before": 436,
+      "frame_after": 437,
+      "time_s": 14.566666666666666,
+      "gate_id": "NIGHT_OUT",
+      "track_id": 494,
+      "direction": "OUT",
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.581304669380188,
+      "crossing_point": [
+        1269.3411954118465,
+        612.1317609176307
+      ],
+      "observation_gap_frames": 1,
+      "on_line_contact_frames": 0
+    },
+    {
+      "frame_before": 457,
+      "frame_after": 458,
+      "time_s": 15.266666666666667,
+      "gate_id": "NIGHT_IN",
+      "track_id": 517,
+      "direction": "IN",
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.724168062210083,
+      "crossing_point": [
+        1256.481143735426,
+        760.0
+      ],
+      "observation_gap_frames": 1,
+      "on_line_contact_frames": 0
+    },
+    {
+      "frame_before": 466,
+      "frame_after": 467,
+      "time_s": 15.566666666666666,
+      "gate_id": "NIGHT_OUT",
+      "track_id": 581,
+      "direction": "OUT",
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.5702107548713684,
+      "crossing_point": [
+        1549.83664246654,
+        556.0326715066919
+      ],
+      "observation_gap_frames": 1,
+      "on_line_contact_frames": 0
+    },
+    {
+      "frame_before": 467,
+      "frame_after": 468,
+      "time_s": 15.6,
+      "gate_id": "NIGHT_IN",
+      "track_id": 497,
+      "direction": "IN",
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.5918370485305786,
+      "crossing_point": [
+        1011.1532160466793,
+        760.0
+      ],
+      "observation_gap_frames": 1,
+      "on_line_contact_frames": 0
+    },
+    {
+      "frame_before": 472,
+      "frame_after": 473,
+      "time_s": 15.766666666666667,
+      "gate_id": "NIGHT_OUT",
+      "track_id": 615,
+      "direction": "OUT",
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.12955407798290253,
+      "crossing_point": [
+        1309.9480745470967,
+        604.0103850905807
+      ],
+      "observation_gap_frames": 1,
+      "on_line_contact_frames": 0
+    },
+    {
+      "frame_before": 469,
+      "frame_after": 473,
+      "time_s": 15.766666666666667,
+      "gate_id": "NIGHT_OUT",
+      "track_id": 556,
+      "direction": "OUT",
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.28695985674858093,
+      "crossing_point": [
+        1279.5506022709988,
+        610.0898795458003
+      ],
+      "observation_gap_frames": 4,
+      "on_line_contact_frames": 0
+    },
+    {
+      "frame_before": 489,
+      "frame_after": 490,
+      "time_s": 16.333333333333332,
+      "gate_id": "NIGHT_IN",
+      "track_id": 515,
+      "direction": "IN",
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.6891883611679077,
+      "crossing_point": [
+        772.2244929044252,
+        760.0
+      ],
+      "observation_gap_frames": 1,
+      "on_line_contact_frames": 0
+    },
+    {
+      "frame_before": 511,
+      "frame_after": 512,
+      "time_s": 17.066666666666666,
+      "gate_id": "NIGHT_IN",
+      "track_id": 585,
+      "direction": "IN",
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.6515355110168457,
+      "crossing_point": [
+        1019.3137818991188,
+        760.0
+      ],
+      "observation_gap_frames": 1,
+      "on_line_contact_frames": 0
+    },
+    {
+      "frame_before": 522,
+      "frame_after": 532,
+      "time_s": 17.733333333333334,
+      "gate_id": "NIGHT_OUT",
+      "track_id": 658,
+      "direction": "OUT",
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.314949631690979,
+      "crossing_point": [
+        1260.7504992947058,
+        613.8499001410588
+      ],
+      "observation_gap_frames": 10,
+      "on_line_contact_frames": 0
+    },
+    {
+      "frame_before": 533,
+      "frame_after": 534,
+      "time_s": 17.8,
+      "gate_id": "NIGHT_IN",
+      "track_id": 598,
+      "direction": "IN",
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.7411693930625916,
+      "crossing_point": [
+        526.1701543632207,
+        760.0
+      ],
+      "observation_gap_frames": 1,
+      "on_line_contact_frames": 0
+    },
+    {
+      "frame_before": 534,
+      "frame_after": 535,
+      "time_s": 17.833333333333332,
+      "gate_id": "NIGHT_OUT",
+      "track_id": 696,
+      "direction": "OUT",
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.39985328912734985,
+      "crossing_point": [
+        1364.5862423982853,
+        593.0827515203429
+      ],
+      "observation_gap_frames": 1,
+      "on_line_contact_frames": 0
+    },
+    {
+      "frame_before": 535,
+      "frame_after": 536,
+      "time_s": 17.866666666666667,
+      "gate_id": "NIGHT_IN",
+      "track_id": 647,
+      "direction": "IN",
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.6530279517173767,
+      "crossing_point": [
+        1046.5425862504042,
+        760.0
+      ],
+      "observation_gap_frames": 1,
+      "on_line_contact_frames": 0
+    },
+    {
+      "frame_before": 537,
+      "frame_after": 538,
+      "time_s": 17.933333333333334,
+      "gate_id": "NIGHT_IN",
+      "track_id": 588,
+      "direction": "IN",
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.7502949833869934,
+      "crossing_point": [
+        792.6830645749,
+        760.0
+      ],
+      "observation_gap_frames": 1,
+      "on_line_contact_frames": 0
+    },
+    {
+      "frame_before": 538,
+      "frame_after": 539,
+      "time_s": 17.966666666666665,
+      "gate_id": "NIGHT_IN",
+      "track_id": 712,
+      "direction": "IN",
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.7094683051109314,
+      "crossing_point": [
+        1281.929183648728,
+        760.0
+      ],
+      "observation_gap_frames": 1,
+      "on_line_contact_frames": 0
+    },
+    {
+      "frame_before": 552,
+      "frame_after": 553,
+      "time_s": 18.433333333333334,
+      "gate_id": "NIGHT_OUT",
+      "track_id": 721,
+      "direction": "OUT",
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.4016534686088562,
+      "crossing_point": [
+        1443.5390002727902,
+        577.292199945442
+      ],
+      "observation_gap_frames": 1,
+      "on_line_contact_frames": 0
+    },
+    {
+      "frame_before": 565,
+      "frame_after": 566,
+      "time_s": 18.866666666666667,
+      "gate_id": "NIGHT_IN",
+      "track_id": 727,
+      "direction": "IN",
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.7093786597251892,
+      "crossing_point": [
+        1000.312348728981,
+        760.0
+      ],
+      "observation_gap_frames": 1,
+      "on_line_contact_frames": 0
+    },
+    {
+      "frame_before": 572,
+      "frame_after": 573,
+      "time_s": 19.1,
+      "gate_id": "NIGHT_OUT",
+      "track_id": 731,
+      "direction": "OUT",
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.3022034168243408,
+      "crossing_point": [
+        1400.5506197096222,
+        585.8898760580755
+      ],
+      "observation_gap_frames": 1,
+      "on_line_contact_frames": 0
+    },
+    {
+      "frame_before": 592,
+      "frame_after": 593,
+      "time_s": 19.766666666666666,
+      "gate_id": "NIGHT_IN",
+      "track_id": 728,
+      "direction": "IN",
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.7177761793136597,
+      "crossing_point": [
+        797.7172092272336,
+        760.0
+      ],
+      "observation_gap_frames": 1,
+      "on_line_contact_frames": 0
+    },
+    {
+      "frame_before": 604,
+      "frame_after": 605,
+      "time_s": 20.166666666666668,
+      "gate_id": "NIGHT_OUT",
+      "track_id": 824,
+      "direction": "OUT",
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.14597782492637634,
+      "crossing_point": [
+        1270.1404469049623,
+        611.9719106190075
+      ],
+      "observation_gap_frames": 1,
+      "on_line_contact_frames": 0
+    },
+    {
+      "frame_before": 612,
+      "frame_after": 613,
+      "time_s": 20.433333333333334,
+      "gate_id": "NIGHT_IN",
+      "track_id": 755,
+      "direction": "IN",
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.6766674518585205,
+      "crossing_point": [
+        527.8014636221537,
+        760.0
+      ],
+      "observation_gap_frames": 1,
+      "on_line_contact_frames": 0
+    },
+    {
+      "frame_before": 613,
+      "frame_after": 614,
+      "time_s": 20.466666666666665,
+      "gate_id": "NIGHT_OUT",
+      "track_id": 838,
+      "direction": "OUT",
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.3143376111984253,
+      "crossing_point": [
+        1451.6420845188113,
+        575.6715830962377
+      ],
+      "observation_gap_frames": 1,
+      "on_line_contact_frames": 0
+    },
+    {
+      "frame_before": 617,
+      "frame_after": 618,
+      "time_s": 20.6,
+      "gate_id": "NIGHT_IN",
+      "track_id": 825,
+      "direction": "IN",
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.5634645223617554,
+      "crossing_point": [
+        1069.05725114026,
+        760.0
+      ],
+      "observation_gap_frames": 1,
+      "on_line_contact_frames": 0
+    },
+    {
+      "frame_before": 638,
+      "frame_after": 639,
+      "time_s": 21.3,
+      "gate_id": "NIGHT_OUT",
+      "track_id": 867,
+      "direction": "OUT",
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.39528006315231323,
+      "crossing_point": [
+        1438.4908070005724,
+        578.3018385998855
+      ],
+      "observation_gap_frames": 1,
+      "on_line_contact_frames": 0
+    },
+    {
+      "frame_before": 656,
+      "frame_after": 657,
+      "time_s": 21.9,
+      "gate_id": "NIGHT_OUT",
+      "track_id": 871,
+      "direction": "OUT",
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.1016065925359726,
+      "crossing_point": [
+        1363.0167064042555,
+        593.396658719149
+      ],
+      "observation_gap_frames": 1,
+      "on_line_contact_frames": 0
+    },
+    {
+      "frame_before": 658,
+      "frame_after": 659,
+      "time_s": 21.966666666666665,
+      "gate_id": "NIGHT_IN",
+      "track_id": 861,
+      "direction": "IN",
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.6747059226036072,
+      "crossing_point": [
+        802.9299330298691,
+        760.0
+      ],
+      "observation_gap_frames": 1,
+      "on_line_contact_frames": 0
+    },
+    {
+      "frame_before": 671,
+      "frame_after": 672,
+      "time_s": 22.4,
+      "gate_id": "NIGHT_IN",
+      "track_id": 849,
+      "direction": "IN",
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.6806539297103882,
+      "crossing_point": [
+        559.9935423758842,
+        760.0
+      ],
+      "observation_gap_frames": 1,
+      "on_line_contact_frames": 0
+    },
+    {
+      "frame_before": 677,
+      "frame_after": 678,
+      "time_s": 22.6,
+      "gate_id": "NIGHT_OUT",
+      "track_id": 918,
+      "direction": "OUT",
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.45171597599983215,
+      "crossing_point": [
+        1265.261956573999,
+        612.9476086852002
+      ],
+      "observation_gap_frames": 1,
+      "on_line_contact_frames": 0
+    },
+    {
+      "frame_before": 681,
+      "frame_after": 682,
+      "time_s": 22.733333333333334,
+      "gate_id": "NIGHT_IN",
+      "track_id": 872,
+      "direction": "IN",
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.6615307331085205,
+      "crossing_point": [
+        1048.3983985026782,
+        760.0
+      ],
+      "observation_gap_frames": 1,
+      "on_line_contact_frames": 0
+    },
+    {
+      "frame_before": 685,
+      "frame_after": 686,
+      "time_s": 22.866666666666667,
+      "gate_id": "NIGHT_OUT",
+      "track_id": 914,
+      "direction": "OUT",
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.5363515615463257,
+      "crossing_point": [
+        1467.3898336072336,
+        572.5220332785533
+      ],
+      "observation_gap_frames": 1,
+      "on_line_contact_frames": 0
+    },
+    {
+      "frame_before": 709,
+      "frame_after": 718,
+      "time_s": 23.933333333333334,
+      "gate_id": "NIGHT_IN",
+      "track_id": 938,
+      "direction": "IN",
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.41974830627441406,
+      "crossing_point": [
+        1242.7537175452007,
+        760.0
+      ],
+      "observation_gap_frames": 9,
+      "on_line_contact_frames": 0
+    },
+    {
+      "frame_before": 718,
+      "frame_after": 719,
+      "time_s": 23.966666666666665,
+      "gate_id": "NIGHT_OUT",
+      "track_id": 976,
+      "direction": "OUT",
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.3460790812969208,
+      "crossing_point": [
+        1444.8888814498007,
+        577.0222237100398
+      ],
+      "observation_gap_frames": 1,
+      "on_line_contact_frames": 0
+    },
+    {
+      "frame_before": 726,
+      "frame_after": 727,
+      "time_s": 24.233333333333334,
+      "gate_id": "NIGHT_IN",
+      "track_id": 892,
+      "direction": "IN",
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.555237889289856,
+      "crossing_point": [
+        1001.0851481845231,
+        760.0
+      ],
+      "observation_gap_frames": 1,
+      "on_line_contact_frames": 0
+    },
+    {
+      "frame_before": 734,
+      "frame_after": 735,
+      "time_s": 24.5,
+      "gate_id": "NIGHT_OUT",
+      "track_id": 992,
+      "direction": "OUT",
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.29781702160835266,
+      "crossing_point": [
+        1268.8759645762984,
+        612.2248070847403
+      ],
+      "observation_gap_frames": 1,
+      "on_line_contact_frames": 0
+    },
+    {
+      "frame_before": 739,
+      "frame_after": 740,
+      "time_s": 24.666666666666668,
+      "gate_id": "NIGHT_OUT",
+      "track_id": 1006,
+      "direction": "OUT",
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.30559349060058594,
+      "crossing_point": [
+        1375.797381432725,
+        590.840523713455
+      ],
+      "observation_gap_frames": 1,
+      "on_line_contact_frames": 0
+    },
+    {
+      "frame_before": 749,
+      "frame_after": 750,
+      "time_s": 25.0,
+      "gate_id": "NIGHT_IN",
+      "track_id": 996,
+      "direction": "IN",
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.6023346185684204,
+      "crossing_point": [
+        590.4404198615047,
+        760.0
+      ],
+      "observation_gap_frames": 1,
+      "on_line_contact_frames": 0
+    },
+    {
+      "frame_before": 760,
+      "frame_after": 761,
+      "time_s": 25.366666666666667,
+      "gate_id": "NIGHT_OUT",
+      "track_id": 1035,
+      "direction": "OUT",
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.13651561737060547,
+      "crossing_point": [
+        1447.7746428865664,
+        576.4450714226867
+      ],
+      "observation_gap_frames": 1,
+      "on_line_contact_frames": 0
+    },
+    {
+      "frame_before": 765,
+      "frame_after": 766,
+      "time_s": 25.533333333333335,
+      "gate_id": "NIGHT_IN",
+      "track_id": 1043,
+      "direction": "IN",
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.6127369999885559,
+      "crossing_point": [
+        1253.2522722733709,
+        760.0
+      ],
+      "observation_gap_frames": 1,
+      "on_line_contact_frames": 0
+    },
+    {
+      "frame_before": 777,
+      "frame_after": 778,
+      "time_s": 25.933333333333334,
+      "gate_id": "NIGHT_OUT",
+      "track_id": 1052,
+      "direction": "OUT",
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.3833734393119812,
+      "crossing_point": [
+        1366.28160847667,
+        592.743678304666
+      ],
+      "observation_gap_frames": 1,
+      "on_line_contact_frames": 0
+    },
+    {
+      "frame_before": 777,
+      "frame_after": 778,
+      "time_s": 25.933333333333334,
+      "gate_id": "NIGHT_OUT",
+      "track_id": 1071,
+      "direction": "OUT",
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.22052697837352753,
+      "crossing_point": [
+        1481.9987956982598,
+        569.600240860348
+      ],
+      "observation_gap_frames": 1,
+      "on_line_contact_frames": 0
+    },
+    {
+      "frame_before": 780,
+      "frame_after": 781,
+      "time_s": 26.033333333333335,
+      "gate_id": "NIGHT_IN",
+      "track_id": 1004,
+      "direction": "IN",
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.6385560035705566,
+      "crossing_point": [
+        1024.4059400902208,
+        760.0
+      ],
+      "observation_gap_frames": 1,
+      "on_line_contact_frames": 0
+    },
+    {
+      "frame_before": 799,
+      "frame_after": 800,
+      "time_s": 26.666666666666668,
+      "gate_id": "NIGHT_IN",
+      "track_id": 1022,
+      "direction": "IN",
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.6919217705726624,
+      "crossing_point": [
+        794.9991210929585,
+        760.0
+      ],
+      "observation_gap_frames": 1,
+      "on_line_contact_frames": 0
+    },
+    {
+      "frame_before": 805,
+      "frame_after": 806,
+      "time_s": 26.866666666666667,
+      "gate_id": "NIGHT_IN",
+      "track_id": 1079,
+      "direction": "IN",
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.6811342835426331,
+      "crossing_point": [
+        1034.7785735980474,
+        760.0
+      ],
+      "observation_gap_frames": 1,
+      "on_line_contact_frames": 0
+    },
+    {
+      "frame_before": 815,
+      "frame_after": 816,
+      "time_s": 27.2,
+      "gate_id": "NIGHT_OUT",
+      "track_id": 1090,
+      "direction": "OUT",
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.5698904991149902,
+      "crossing_point": [
+        1361.8048387108886,
+        593.6390322578222
+      ],
+      "observation_gap_frames": 1,
+      "on_line_contact_frames": 0
+    },
+    {
+      "frame_before": 834,
+      "frame_after": 835,
+      "time_s": 27.833333333333332,
+      "gate_id": "NIGHT_IN",
+      "track_id": 1130,
+      "direction": "IN",
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.7102086544036865,
+      "crossing_point": [
+        774.4383130504115,
+        760.0
+      ],
+      "observation_gap_frames": 1,
+      "on_line_contact_frames": 0
+    },
+    {
+      "frame_before": 836,
+      "frame_after": 837,
+      "time_s": 27.9,
+      "gate_id": "NIGHT_IN",
+      "track_id": 1121,
+      "direction": "IN",
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.5425807237625122,
+      "crossing_point": [
+        1029.3493869982315,
+        760.0
+      ],
+      "observation_gap_frames": 1,
+      "on_line_contact_frames": 0
+    },
+    {
+      "frame_before": 850,
+      "frame_after": 851,
+      "time_s": 28.366666666666667,
+      "gate_id": "NIGHT_IN",
+      "track_id": 1102,
+      "direction": "IN",
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.6038346886634827,
+      "crossing_point": [
+        556.5582243425133,
+        760.0
+      ],
+      "observation_gap_frames": 1,
+      "on_line_contact_frames": 0
+    },
+    {
+      "frame_before": 849,
+      "frame_after": 851,
+      "time_s": 28.366666666666667,
+      "gate_id": "NIGHT_OUT",
+      "track_id": 1159,
+      "direction": "OUT",
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.4148150384426117,
+      "crossing_point": [
+        1370.694577410048,
+        591.8610845179904
+      ],
+      "observation_gap_frames": 2,
+      "on_line_contact_frames": 0
+    },
+    {
+      "frame_before": 863,
+      "frame_after": 864,
+      "time_s": 28.8,
+      "gate_id": "NIGHT_IN",
+      "track_id": 1140,
+      "direction": "IN",
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.6959716081619263,
+      "crossing_point": [
+        788.8607866954754,
+        760.0
+      ],
+      "observation_gap_frames": 1,
+      "on_line_contact_frames": 0
+    },
+    {
+      "frame_before": 884,
+      "frame_after": 885,
+      "time_s": 29.5,
+      "gate_id": "NIGHT_IN",
+      "track_id": 1225,
+      "direction": "IN",
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.5454685091972351,
+      "crossing_point": [
+        1228.2507786734216,
+        760.0
+      ],
+      "observation_gap_frames": 1,
+      "on_line_contact_frames": 0
+    },
+    {
+      "frame_before": 895,
+      "frame_after": 896,
+      "time_s": 29.866666666666667,
+      "gate_id": "NIGHT_OUT",
+      "track_id": 1210,
+      "direction": "OUT",
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.4601280391216278,
+      "crossing_point": [
+        1362.908100983527,
+        593.4183798032947
+      ],
+      "observation_gap_frames": 1,
+      "on_line_contact_frames": 0
+    },
+    {
+      "frame_before": 895,
+      "frame_after": 896,
+      "time_s": 29.866666666666667,
+      "gate_id": "NIGHT_OUT",
+      "track_id": 1240,
+      "direction": "OUT",
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.5382335782051086,
+      "crossing_point": [
+        1252.3375504871535,
+        615.5324899025693
+      ],
+      "observation_gap_frames": 1,
+      "on_line_contact_frames": 0
+    }
+  ],
+  "rejected_candidates": [
+    {
+      "frame": 28,
+      "gate_id": "NIGHT_OUT",
+      "track_id": 8,
+      "reason": "outside_finite_segment",
+      "crossing_point": null,
+      "candidate_direction": null
+    },
+    {
+      "frame": 38,
+      "gate_id": "NIGHT_OUT",
+      "track_id": 6,
+      "reason": "outside_finite_segment",
+      "crossing_point": null,
+      "candidate_direction": null
+    },
+    {
+      "frame": 81,
+      "gate_id": "NIGHT_OUT",
+      "track_id": 111,
+      "reason": "opposite_direction",
+      "crossing_point": [
+        1058.691710712653,
+        654.2616578574693
+      ],
+      "candidate_direction": null
+    },
+    {
+      "frame": 108,
+      "gate_id": "NIGHT_IN",
+      "track_id": 171,
+      "reason": "outside_finite_segment",
+      "crossing_point": null,
+      "candidate_direction": null
+    },
+    {
+      "frame": 116,
+      "gate_id": "NIGHT_OUT",
+      "track_id": 115,
+      "reason": "outside_finite_segment",
+      "crossing_point": null,
+      "candidate_direction": null
+    },
+    {
+      "frame": 120,
+      "gate_id": "NIGHT_OUT",
+      "track_id": 142,
+      "reason": "outside_finite_segment",
+      "crossing_point": null,
+      "candidate_direction": null
+    },
+    {
+      "frame": 139,
+      "gate_id": "NIGHT_OUT",
+      "track_id": 189,
+      "reason": "outside_finite_segment",
+      "crossing_point": null,
+      "candidate_direction": null
+    },
+    {
+      "frame": 145,
+      "gate_id": "NIGHT_IN",
+      "track_id": 196,
+      "reason": "outside_finite_segment",
+      "crossing_point": null,
+      "candidate_direction": null
+    },
+    {
+      "frame": 149,
+      "gate_id": "NIGHT_OUT",
+      "track_id": 185,
+      "reason": "outside_finite_segment",
+      "crossing_point": null,
+      "candidate_direction": null
+    },
+    {
+      "frame": 160,
+      "gate_id": "NIGHT_IN",
+      "track_id": 209,
+      "reason": "outside_finite_segment",
+      "crossing_point": null,
+      "candidate_direction": null
+    },
+    {
+      "frame": 188,
+      "gate_id": "NIGHT_IN",
+      "track_id": 236,
+      "reason": "outside_finite_segment",
+      "crossing_point": null,
+      "candidate_direction": null
+    },
+    {
+      "frame": 191,
+      "gate_id": "NIGHT_IN",
+      "track_id": 229,
+      "reason": "outside_finite_segment",
+      "crossing_point": null,
+      "candidate_direction": null
+    },
+    {
+      "frame": 227,
+      "gate_id": "NIGHT_OUT",
+      "track_id": 220,
+      "reason": "outside_finite_segment",
+      "crossing_point": null,
+      "candidate_direction": null
+    },
+    {
+      "frame": 264,
+      "gate_id": "NIGHT_OUT",
+      "track_id": 261,
+      "reason": "outside_finite_segment",
+      "crossing_point": null,
+      "candidate_direction": null
+    },
+    {
+      "frame": 291,
+      "gate_id": "NIGHT_IN",
+      "track_id": 350,
+      "reason": "outside_finite_segment",
+      "crossing_point": null,
+      "candidate_direction": null
+    },
+    {
+      "frame": 293,
+      "gate_id": "NIGHT_IN",
+      "track_id": 362,
+      "reason": "outside_finite_segment",
+      "crossing_point": null,
+      "candidate_direction": null
+    },
+    {
+      "frame": 300,
+      "gate_id": "NIGHT_OUT",
+      "track_id": 243,
+      "reason": "outside_finite_segment",
+      "crossing_point": null,
+      "candidate_direction": null
+    },
+    {
+      "frame": 307,
+      "gate_id": "NIGHT_OUT",
+      "track_id": 351,
+      "reason": "outside_finite_segment",
+      "crossing_point": null,
+      "candidate_direction": null
+    },
+    {
+      "frame": 315,
+      "gate_id": "NIGHT_IN",
+      "track_id": 372,
+      "reason": "outside_finite_segment",
+      "crossing_point": null,
+      "candidate_direction": null
+    },
+    {
+      "frame": 322,
+      "gate_id": "NIGHT_OUT",
+      "track_id": 324,
+      "reason": "outside_finite_segment",
+      "crossing_point": null,
+      "candidate_direction": null
+    },
+    {
+      "frame": 340,
+      "gate_id": "NIGHT_OUT",
+      "track_id": 343,
+      "reason": "outside_finite_segment",
+      "crossing_point": null,
+      "candidate_direction": null
+    },
+    {
+      "frame": 340,
+      "gate_id": "NIGHT_IN",
+      "track_id": 392,
+      "reason": "outside_finite_segment",
+      "crossing_point": null,
+      "candidate_direction": null
+    },
+    {
+      "frame": 351,
+      "gate_id": "NIGHT_OUT",
+      "track_id": 370,
+      "reason": "outside_finite_segment",
+      "crossing_point": null,
+      "candidate_direction": null
+    },
+    {
+      "frame": 362,
+      "gate_id": "NIGHT_IN",
+      "track_id": 416,
+      "reason": "outside_finite_segment",
+      "crossing_point": null,
+      "candidate_direction": null
+    },
+    {
+      "frame": 401,
+      "gate_id": "NIGHT_IN",
+      "track_id": 494,
+      "reason": "outside_finite_segment",
+      "crossing_point": null,
+      "candidate_direction": null
+    },
+    {
+      "frame": 410,
+      "gate_id": "NIGHT_OUT",
+      "track_id": 405,
+      "reason": "outside_finite_segment",
+      "crossing_point": null,
+      "candidate_direction": null
+    },
+    {
+      "frame": 430,
+      "gate_id": "NIGHT_IN",
+      "track_id": 556,
+      "reason": "outside_finite_segment",
+      "crossing_point": null,
+      "candidate_direction": null
+    },
+    {
+      "frame": 432,
+      "gate_id": "NIGHT_OUT",
+      "track_id": 517,
+      "reason": "opposite_direction",
+      "crossing_point": [
+        1063.8209510266124,
+        653.2358097946775
+      ],
+      "candidate_direction": null
+    },
+    {
+      "frame": 449,
+      "gate_id": "NIGHT_OUT",
+      "track_id": 497,
+      "reason": "outside_finite_segment",
+      "crossing_point": null,
+      "candidate_direction": null
+    },
+    {
+      "frame": 480,
+      "gate_id": "NIGHT_OUT",
+      "track_id": 515,
+      "reason": "outside_finite_segment",
+      "crossing_point": null,
+      "candidate_direction": null
+    },
+    {
+      "frame": 494,
+      "gate_id": "NIGHT_OUT",
+      "track_id": 585,
+      "reason": "outside_finite_segment",
+      "crossing_point": null,
+      "candidate_direction": null
+    },
+    {
+      "frame": 514,
+      "gate_id": "NIGHT_OUT",
+      "track_id": 712,
+      "reason": "opposite_direction",
+      "crossing_point": [
+        1086.8076190162155,
+        648.6384761967569
+      ],
+      "candidate_direction": null
+    },
+    {
+      "frame": 517,
+      "gate_id": "NIGHT_OUT",
+      "track_id": 647,
+      "reason": "outside_finite_segment",
+      "crossing_point": null,
+      "candidate_direction": null
+    },
+    {
+      "frame": 526,
+      "gate_id": "NIGHT_OUT",
+      "track_id": 588,
+      "reason": "outside_finite_segment",
+      "crossing_point": null,
+      "candidate_direction": null
+    },
+    {
+      "frame": 534,
+      "gate_id": "NIGHT_OUT",
+      "track_id": 598,
+      "reason": "outside_finite_segment",
+      "crossing_point": null,
+      "candidate_direction": null
+    },
+    {
+      "frame": 550,
+      "gate_id": "NIGHT_OUT",
+      "track_id": 727,
+      "reason": "outside_finite_segment",
+      "crossing_point": null,
+      "candidate_direction": null
+    },
+    {
+      "frame": 583,
+      "gate_id": "NIGHT_OUT",
+      "track_id": 728,
+      "reason": "outside_finite_segment",
+      "crossing_point": null,
+      "candidate_direction": null
+    },
+    {
+      "frame": 599,
+      "gate_id": "NIGHT_OUT",
+      "track_id": 825,
+      "reason": "outside_finite_segment",
+      "crossing_point": null,
+      "candidate_direction": null
+    },
+    {
+      "frame": 613,
+      "gate_id": "NIGHT_OUT",
+      "track_id": 755,
+      "reason": "outside_finite_segment",
+      "crossing_point": null,
+      "candidate_direction": null
+    },
+    {
+      "frame": 616,
+      "gate_id": "NIGHT_IN",
+      "track_id": 871,
+      "reason": "outside_finite_segment",
+      "crossing_point": null,
+      "candidate_direction": null
+    },
+    {
+      "frame": 648,
+      "gate_id": "NIGHT_OUT",
+      "track_id": 861,
+      "reason": "outside_finite_segment",
+      "crossing_point": null,
+      "candidate_direction": null
+    },
+    {
+      "frame": 664,
+      "gate_id": "NIGHT_OUT",
+      "track_id": 872,
+      "reason": "outside_finite_segment",
+      "crossing_point": null,
+      "candidate_direction": null
+    },
+    {
+      "frame": 671,
+      "gate_id": "NIGHT_OUT",
+      "track_id": 849,
+      "reason": "outside_finite_segment",
+      "crossing_point": null,
+      "candidate_direction": null
+    },
+    {
+      "frame": 693,
+      "gate_id": "NIGHT_OUT",
+      "track_id": 938,
+      "reason": "opposite_direction",
+      "crossing_point": [
+        1064.0971751271725,
+        653.1805649745655
+      ],
+      "candidate_direction": null
+    },
+    {
+      "frame": 701,
+      "gate_id": "NIGHT_IN",
+      "track_id": 992,
+      "reason": "outside_finite_segment",
+      "crossing_point": null,
+      "candidate_direction": null
+    },
+    {
+      "frame": 709,
+      "gate_id": "NIGHT_OUT",
+      "track_id": 892,
+      "reason": "outside_finite_segment",
+      "crossing_point": null,
+      "candidate_direction": null
+    },
+    {
+      "frame": 741,
+      "gate_id": "NIGHT_OUT",
+      "track_id": 1043,
+      "reason": "opposite_direction",
+      "crossing_point": [
+        1065.1874381952287,
+        652.9625123609543
+      ],
+      "candidate_direction": null
+    },
+    {
+      "frame": 747,
+      "gate_id": "NIGHT_OUT",
+      "track_id": 996,
+      "reason": "outside_finite_segment",
+      "crossing_point": null,
+      "candidate_direction": null
+    },
+    {
+      "frame": 762,
+      "gate_id": "NIGHT_OUT",
+      "track_id": 1004,
+      "reason": "outside_finite_segment",
+      "crossing_point": null,
+      "candidate_direction": null
+    },
+    {
+      "frame": 767,
+      "gate_id": "NIGHT_IN",
+      "track_id": 1090,
+      "reason": "outside_finite_segment",
+      "crossing_point": null,
+      "candidate_direction": null
+    },
+    {
+      "frame": 788,
+      "gate_id": "NIGHT_OUT",
+      "track_id": 1079,
+      "reason": "outside_finite_segment",
+      "crossing_point": null,
+      "candidate_direction": null
+    },
+    {
+      "frame": 789,
+      "gate_id": "NIGHT_OUT",
+      "track_id": 1022,
+      "reason": "outside_finite_segment",
+      "crossing_point": null,
+      "candidate_direction": null
+    },
+    {
+      "frame": 819,
+      "gate_id": "NIGHT_OUT",
+      "track_id": 1121,
+      "reason": "outside_finite_segment",
+      "crossing_point": null,
+      "candidate_direction": null
+    },
+    {
+      "frame": 823,
+      "gate_id": "NIGHT_OUT",
+      "track_id": 1130,
+      "reason": "outside_finite_segment",
+      "crossing_point": null,
+      "candidate_direction": null
+    },
+    {
+      "frame": 850,
+      "gate_id": "NIGHT_OUT",
+      "track_id": 1102,
+      "reason": "outside_finite_segment",
+      "crossing_point": null,
+      "candidate_direction": null
+    },
+    {
+      "frame": 850,
+      "gate_id": "NIGHT_IN",
+      "track_id": 1210,
+      "reason": "outside_finite_segment",
+      "crossing_point": null,
+      "candidate_direction": null
+    },
+    {
+      "frame": 853,
+      "gate_id": "NIGHT_OUT",
+      "track_id": 1140,
+      "reason": "outside_finite_segment",
+      "crossing_point": null,
+      "candidate_direction": null
+    },
+    {
+      "frame": 863,
+      "gate_id": "NIGHT_OUT",
+      "track_id": 1225,
+      "reason": "opposite_direction",
+      "crossing_point": [
+        1055.2720977054569,
+        654.9455804589087
+      ],
+      "candidate_direction": null
+    },
+    {
+      "frame": 865,
+      "gate_id": "NIGHT_IN",
+      "track_id": 1240,
+      "reason": "outside_finite_segment",
+      "crossing_point": null,
+      "candidate_direction": null
+    },
+    {
+      "frame": 898,
+      "gate_id": "NIGHT_OUT",
+      "track_id": 1275,
+      "reason": "opposite_direction",
+      "crossing_point": [
+        1094.7130865952058,
+        647.0573826809589
+      ],
+      "candidate_direction": null
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "summaries": [
+    {
+      "source": "outputs/Odev3_Bidirectional/COV09_Final_Handoff_V1/program/replay_data/BIDIR_TEST01_detect_bytetrack_R1/summary.json",
+      "source_sha256": "9d8ed6c07f9ed4f50ce4a8af125f56a49158c83849ad42acf60acf105756fb97",
+      "public_target": "src/vehicle_counting/resources/replay/BIDIR_TEST01_detect_bytetrack_R1/summary.json",
+      "public_sha256": "56f391c607cb42c58cd13371397730e2c793f899c1b62d995f5513f2c31e23c2",
+      "change": "Explicit public summary allowlist; counts, events, classes, frame count and input/model hashes retained; timing/hardware/session/host data omitted."
+    },
+    {
+      "source": "outputs/Odev3_Bidirectional/COV09_Final_Handoff_V1/program/replay_data/BIDIR_TEST01_detect_botsort_R1/summary.json",
+      "source_sha256": "e105fd7c84592516de9112d887eff72476a179e7cfc57d2da39daa4a96d51402",
+      "public_target": "src/vehicle_counting/resources/replay/BIDIR_TEST01_detect_botsort_R1/summary.json",
+      "public_sha256": "24d36c68f514f77b88b0517d11a84fc69dec81270a88cc1e38f1831ab6854338",
+      "change": "Explicit public summary allowlist; counts, events, classes, frame count and input/model hashes retained; timing/hardware/session/host data omitted."
+    },
+    {
+      "source": "outputs/Odev3_Bidirectional/COV09_Final_Handoff_V1/program/replay_data/BIDIR_TEST01_segment_bytetrack_R1/summary.json",
+      "source_sha256": "5fc400ea8ace809d5b0c3212b8ef96a74fef174d52e2444419c19256e4375d6c",
+      "public_target": "src/vehicle_counting/resources/replay/BIDIR_TEST01_segment_bytetrack_R1/summary.json",
+      "public_sha256": "eb9e1cf3e3a0caf6e32e5cc3b038e3bf7ad3ab98f9d9016016a8b8d0f12b4512",
+      "change": "Explicit public summary allowlist; counts, events, classes, frame count and input/model hashes retained; timing/hardware/session/host data omitted."
+    },
+    {
+      "source": "outputs/Odev3_Bidirectional/COV09_Final_Handoff_V1/program/replay_data/BIDIR_TEST02_detect_botsort_R1/summary.json",
+      "source_sha256": "5e8597f0161a51a35fe5c4f87e0d2bbd261ee297a9970da1ea1c50eaf976d151",
+      "public_target": "src/vehicle_counting/resources/replay/BIDIR_TEST02_detect_botsort_R1/summary.json",
+      "public_sha256": "517c63964d62bad29c9d1d54618bc67cbd7eb41deb5c0034674eb3632309a398",
+      "change": "Explicit public summary allowlist; counts, events, classes, frame count and input/model hashes retained; timing/hardware/session/host data omitted."
+    },
+    {
+      "source": "outputs/Odev3_Bidirectional/COV09_Final_Handoff_V1/program/replay_data/BIDIR_TEST02_detect_bytetrack_R1/summary.json",
+      "source_sha256": "433a752f1004e26294399fe719f5d1131f8691685f92275991039365de39a8e6",
+      "public_target": "src/vehicle_counting/resources/replay/BIDIR_TEST02_detect_bytetrack_R1/summary.json",
+      "public_sha256": "5cfd0f8252a8ad165a61e956f58d37122f58f73e7f3a6972bc1031c001429a7f",
+      "change": "Explicit public summary allowlist; counts, events, classes, frame count and input/model hashes retained; timing/hardware/session/host data omitted."
+    },
+    {
+      "source": "outputs/Odev3_Bidirectional/COV09_Final_Handoff_V1/program/replay_data/BIDIR_TEST03_segment_bytetrack_R1/summary.json",
+      "source_sha256": "b3de978200103013273bb4eca2142e3aecd530f022158c2353b0dc6693f50369",
+      "public_target": "src/vehicle_counting/resources/replay/BIDIR_TEST03_segment_bytetrack_R1/summary.json",
+      "public_sha256": "3c9f4b24df5e115ec62f6376ccc3dd99e608530b3f80002b902b230b60553a23",
+      "change": "Explicit public summary allowlist; counts, events, classes, frame count and input/model hashes retained; timing/hardware/session/host data omitted."
+    },
+    {
+      "source": "outputs/Odev3_Bidirectional/COV09_Final_Handoff_V1/program/replay_data/BIDIR_TEST03_detect_bytetrack_R1/summary.json",
+      "source_sha256": "f44840d658395ad2cbc7b905155cf3f377f1fb1c03c6d10b0189d9d66c651954",
+      "public_target": "src/vehicle_counting/resources/replay/BIDIR_TEST03_detect_bytetrack_R1/summary.json",
+      "public_sha256": "e8996e31428acb08c7117193782ba4a6d6bc8f8d52f64268f4f7d7c433f53a4f",
+      "change": "Explicit public summary allowlist; counts, events, classes, frame count and input/model hashes retained; timing/hardware/session/host data omitted."
+    },
+    {
+      "source": "outputs/Odev3_Bidirectional/COV09_Final_Handoff_V1/program/replay_data/BIDIR_TEST03_detect_botsort_R1/summary.json",
+      "source_sha256": "a7c8ce64f16b34c0f567adf5eda15b4a963ecd89d0aa487302af7fa10400acca",
+      "public_target": "src/vehicle_counting/resources/replay/BIDIR_TEST03_detect_botsort_R1/summary.json",
+      "public_sha256": "d362e5022219134b82ab149284e9ce6d7e463e42cfe917e9aac61d697d2a8d4a",
+      "change": "Explicit public summary allowlist; counts, events, classes, frame count and input/model hashes retained; timing/hardware/session/host data omitted."
+    }
+  ],
+  "raw_tracks_and_events_changed": false
+}

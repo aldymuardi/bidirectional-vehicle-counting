@@ -1,0 +1,25 @@
+{
+  "canvas_text_checks": [
+    {
+      "figure": "architecture",
+      "canvas_text_outside": []
+    },
+    {
+      "figure": "counting_rule",
+      "canvas_text_outside": []
+    },
+    {
+      "figure": "count_by_clip",
+      "canvas_text_outside": []
+    },
+    {
+      "figure": "matched_segmentation",
+      "canvas_text_outside": []
+    },
+    {
+      "figure": "runtime_boundaries",
+      "canvas_text_outside": []
+    }
+  ],
+  "not_a_screen_reader_or_WCAG_conformance_certification": true
+}

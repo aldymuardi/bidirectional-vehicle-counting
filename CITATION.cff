@@ -1,0 +1,53 @@
+cff-version: 1.2.0
+message: "If you use this software candidate, cite it and acknowledge its upstream software and original media."
+title: "Bidirectional vehicle counting: finite gates, saved-track replay and offline visualization"
+type: software
+authors:
+  - given-names: Aldy
+    family-names: Muardi
+version: 1.0.0rc1
+license: AGPL-3.0-only
+abstract: >-
+  Unpublished course and research software candidate. Existing Ultralytics YOLO26
+  and tracking implementations are combined with project counting, replay and
+  presentation layers. Archived results cover three short traffic clips and do
+  not establish independent detector, tracker or mask accuracy.
+keywords:
+  - vehicle counting
+  - finite gates
+  - saved-track replay
+  - traffic video
+references:
+  - type: software
+    title: "Ultralytics"
+    authors:
+      - name: "Ultralytics"
+    version: 8.4.227
+    repository-code: "https://github.com/ultralytics/ultralytics"
+    commit: f0974362ffa732a7e4fe705a4e5f82cc95887157
+    license: AGPL-3.0
+  - type: conference-paper
+    title: "ByteTrack: Multi-Object Tracking by Associating Every Detection Box"
+    authors:
+      - {given-names: Yifu, family-names: Zhang}
+      - {given-names: Peize, family-names: Sun}
+      - {given-names: Yi, family-names: Jiang}
+      - {given-names: Dongdong, family-names: Yu}
+      - {given-names: Fucheng, family-names: Weng}
+      - {given-names: Zehuan, family-names: Yuan}
+      - {given-names: Ping, family-names: Luo}
+      - {given-names: Wenyu, family-names: Liu}
+      - {given-names: Xinggang, family-names: Wang}
+    year: 2022
+    doi: 10.1007/978-3-031-20047-2_1
+    collection-title: "Computer Vision – ECCV 2022"
+    start: 1
+    end: 21
+  - type: article
+    title: "BoT-SORT: Robust Associations Multi-Pedestrian Tracking"
+    authors:
+      - {given-names: Nir, family-names: Aharon}
+      - {given-names: Roy, family-names: Orfaig}
+      - {given-names: Ben-Zion, family-names: Bobrovsky}
+    year: 2022
+    url: "https://arxiv.org/abs/2206.14651"

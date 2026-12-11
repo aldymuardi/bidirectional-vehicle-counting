@@ -1,0 +1,5 @@
+# Versions used by the existing Windows CPU environment for GH.02 rendering checks.
+# These are not the frozen Linux/CUDA research environment.
+numpy==2.4.6
+opencv-python==4.14.0.94
+Pillow==11.3.0

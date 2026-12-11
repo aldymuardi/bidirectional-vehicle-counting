@@ -1,0 +1,12 @@
+{
+  "reference_version": "BIDIR_COUNT_REFERENCE_V1",
+  "freeze_manifest_sha256": "6a4623c72807a6a01f02cc41eb334efd7c5ce34a7d0a0b7ef895c185317cb9b6",
+  "reference_type": "aggregate crossing counts with explicit uncertainty",
+  "gate": "passed_after_two_same_assistant_all_frame_gate_crop_passes",
+  "event_exact_matching_ready": false,
+  "K3_uncertain": true,
+  "new_reference_labels_in_runtime": false,
+  "historical_prediction_exposure": true,
+  "human_independent_review": "K1-K4 subset only; K3 unresolved",
+  "CAL01_T4_pilot_readback_audit_sha256": "940ef88173fc800cb84c359adbe0261906ef73f94a3b0dde086c77af0f998d8d"
+}

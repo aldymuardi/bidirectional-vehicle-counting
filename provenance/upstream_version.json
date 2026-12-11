@@ -1,0 +1,8 @@
+{
+  "name": "Ultralytics",
+  "version": "8.4.227",
+  "commit": "f0974362ffa732a7e4fe705a4e5f82cc95887157",
+  "license": "AGPL-3.0 as declared upstream",
+  "source_url": "https://github.com/ultralytics/ultralytics/tree/f0974362ffa732a7e4fe705a4e5f82cc95887157",
+  "source_archive_is_not_complete_library": true
+}

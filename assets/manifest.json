@@ -1,0 +1,330 @@
+{
+  "version": "GH03_ASSETS_V1",
+  "prepared_on": "2026-12-11",
+  "scope": "Exact historical inputs and saved R1 mask observations; replay resources ship with the package.",
+  "public_release_assets_available": false,
+  "project_release_download_url": null,
+  "distribution_note": "Prepared code and mask archives are supplied for internal review. Public release URLs and anonymous-access checks remain pending. No signed/session URLs are stored here.",
+  "assets": [
+    {
+      "id": "CAL01",
+      "path": "inputs/CAL01.mp4",
+      "kind": "prepared_video",
+      "groups": [
+        "research",
+        "calibration"
+      ],
+      "bytes": 7992646,
+      "sha256": "ef3ca4fc751a81a18816bdce12fdf4c03790df13f56607be7954820f7e229db6",
+      "download_url": null,
+      "canonical_source_url": "https://commons.wikimedia.org/wiki/File:E18-Lysaker_(02).ogv",
+      "creator": "Kjetil_r",
+      "license": "Public domain (PD-self)",
+      "license_url": "https://commons.wikimedia.org/wiki/File:E18-Lysaker_(02).ogv",
+      "copyright_notice": null,
+      "source_title": "File:E18-Lysaker (02).ogv",
+      "original_source_sha256": "1e9697382fff732a0335b8a300bb0418461e8e03e490790134a4cc6ce2d4cde7",
+      "changes": "Temporal extraction; CFR 30 FPS conversion; audio removal; H264 encoding.",
+      "acquisition": "Import this exact input from the approved historical runtime ZIP. Re-encoding the original is not guaranteed to produce the same bytes.",
+      "prepared_clip_intervals": [
+        {
+          "clip_id": "CAL01",
+          "source_id": "LYSAKER02",
+          "source_start_s": 18.0,
+          "source_end_s": 28.0,
+          "transformations": "Extract stated interval; CFR 30 FPS resampling; preserve resolution; remove audio; H264 CRF 20"
+        }
+      ]
+    },
+    {
+      "id": "TEST01",
+      "path": "inputs/TEST01.mp4",
+      "kind": "prepared_video",
+      "groups": [
+        "render",
+        "research"
+      ],
+      "bytes": 22488700,
+      "sha256": "7d78efb73be6bd7208da2b681e07dfa35ffcb17bee0d497c7cfd02228e969044",
+      "download_url": null,
+      "canonical_source_url": "https://commons.wikimedia.org/wiki/File:Sendling_Albert_Rosshaupter_Strasse_Harras_01.webmhd.webm",
+      "creator": "J.-H. Janßen",
+      "license": "CC-BY-SA-3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "copyright_notice": null,
+      "source_title": "File:Sendling Albert Rosshaupter Strasse Harras 01.webmhd.webm",
+      "original_source_sha256": "6f972046040b78fa81adf07c8b56ad58ef76bac9504374251a6312149b1ecfd9",
+      "changes": "Temporal extraction; CFR 30 FPS conversion; audio removal; H264 encoding.",
+      "acquisition": "Import this exact input from the approved historical runtime ZIP. Re-encoding the original is not guaranteed to produce the same bytes.",
+      "prepared_clip_intervals": [
+        {
+          "clip_id": "TEST01",
+          "source_id": "HARRAS",
+          "source_start_s": 0.5,
+          "source_end_s": 30.5,
+          "transformations": "Extract stated interval; CFR 30 FPS resampling; preserve resolution; remove audio; H264 CRF 20"
+        }
+      ]
+    },
+    {
+      "id": "TEST02",
+      "path": "inputs/TEST02.mp4",
+      "kind": "prepared_video",
+      "groups": [
+        "render",
+        "research"
+      ],
+      "bytes": 7243233,
+      "sha256": "3306dd8caae45a5091280673a95e96c2cbe99be4520fab5f50424fe087cdf04f",
+      "download_url": null,
+      "canonical_source_url": "https://commons.wikimedia.org/wiki/File:Changing_lanes_in_Gothenburg_ubt.ogv",
+      "creator": "Tomasz Sienicki (tsca)",
+      "license": "CC-BY-3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "copyright_notice": "© 2009 Tomasz Sienicki",
+      "source_title": "File:Changing lanes in Gothenburg ubt.ogv",
+      "original_source_sha256": "55186644070ef8685332660374104acfa678ef258e9833c0f3920905bd68c919",
+      "changes": "Temporal extraction; CFR 30 FPS conversion; audio removal; H264 encoding.",
+      "acquisition": "Import this exact input from the approved historical runtime ZIP. Re-encoding the original is not guaranteed to produce the same bytes.",
+      "prepared_clip_intervals": [
+        {
+          "clip_id": "TEST02",
+          "source_id": "GOTHENBURG",
+          "source_start_s": 2.0,
+          "source_end_s": 32.0,
+          "transformations": "Extract stated interval; CFR 30 FPS resampling; preserve resolution; remove audio; H264 CRF 20"
+        }
+      ]
+    },
+    {
+      "id": "TEST03",
+      "path": "inputs/TEST03.mp4",
+      "kind": "prepared_video",
+      "groups": [
+        "render",
+        "research"
+      ],
+      "bytes": 20852141,
+      "sha256": "75200995969bfcd0ed4cd98f50ec2122c42e38ce49f5a2bc746686882866c186",
+      "download_url": null,
+      "canonical_source_url": "https://commons.wikimedia.org/wiki/File:Cars_driving_at_night.webm",
+      "creator": "Editor",
+      "license": "CC-BY-3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "copyright_notice": null,
+      "source_title": "File:Cars driving at night.webm",
+      "original_source_sha256": "3dfc2c1ae60762e45ea68bc417695cc25a4fde5fcd771d4e3f8e59b0f2f7e9f8",
+      "changes": "Temporal extraction; CFR 30 FPS conversion; audio removal; H264 encoding.",
+      "acquisition": "Import this exact input from the approved historical runtime ZIP. Re-encoding the original is not guaranteed to produce the same bytes.",
+      "prepared_clip_intervals": [
+        {
+          "clip_id": "TEST03",
+          "source_id": "NIGHT",
+          "source_start_s": 2.0,
+          "source_end_s": 32.0,
+          "transformations": "Extract stated interval; CFR 30 FPS resampling; preserve resolution; remove audio; H264 CRF 20"
+        }
+      ]
+    },
+    {
+      "id": "yolo26n-seg.pt",
+      "path": "models/yolo26n-seg.pt",
+      "kind": "model_weights",
+      "groups": [
+        "models",
+        "research"
+      ],
+      "bytes": 6719965,
+      "sha256": "361fbfabab285c3237700b6bb91d7ecfa602cd945fffda8dbe1242829b71e73f",
+      "download_url": "https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26n-seg.pt",
+      "canonical_source_url": "https://github.com/ultralytics/assets/releases/tag/v8.4.0",
+      "creator": "Ultralytics",
+      "license": "Upstream Ultralytics model terms (AGPL-3.0 route)",
+      "license_url": "https://www.ultralytics.com/license",
+      "changes": "None; exact official release bytes verified in GH.01.",
+      "acquisition": "Verified official release download or approved historical runtime ZIP. Model loading requires the separate research environment."
+    },
+    {
+      "id": "yolo26n.pt",
+      "path": "models/yolo26n.pt",
+      "kind": "model_weights",
+      "groups": [
+        "models",
+        "research"
+      ],
+      "bytes": 5544453,
+      "sha256": "9b09cc8bf347f0fc8a5f7657480587f25db09b34bf33b0652110fb03a8ad4fef",
+      "download_url": "https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26n.pt",
+      "canonical_source_url": "https://github.com/ultralytics/assets/releases/tag/v8.4.0",
+      "creator": "Ultralytics",
+      "license": "Upstream Ultralytics model terms (AGPL-3.0 route)",
+      "license_url": "https://www.ultralytics.com/license",
+      "changes": "None; exact official release bytes verified in GH.01.",
+      "acquisition": "Verified official release download or approved historical runtime ZIP. Model loading requires the separate research environment."
+    },
+    {
+      "id": "TEST01_masks",
+      "path": "masks/TEST01_mask_geometry.jsonl.gz",
+      "kind": "saved_mask_observations",
+      "groups": [
+        "masks",
+        "comparison"
+      ],
+      "run_id": "BIDIR_TEST01_segment_bytetrack_R1",
+      "bytes": 447392,
+      "sha256": "43295dd0a8aa811fcdd83eea43cf0862516820734b151ef22cf2ce018bfb0b7e",
+      "download_url": null,
+      "canonical_source_url": "https://commons.wikimedia.org/wiki/File:Sendling_Albert_Rosshaupter_Strasse_Harras_01.webmhd.webm",
+      "creator": "Aldy Muardi project; Ultralytics Masks.xy output",
+      "license": "Project-generated observations: DATA_NOTICE.md applies to project-owned copyright; original media terms remain separate.",
+      "license_url": null,
+      "media_source_license": "CC-BY-SA-3.0",
+      "media_source_license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "changes": "Saved model polygons in source pixels, rounded to 0.01 pixel; not independent pixel ground truth.",
+      "acquisition": "Import the approved GH03_Segmentation_Mask_Logs.zip. No model execution is needed to render saved polygons."
+    },
+    {
+      "id": "TEST03_masks",
+      "path": "masks/TEST03_mask_geometry.jsonl.gz",
+      "kind": "saved_mask_observations",
+      "groups": [
+        "masks",
+        "comparison"
+      ],
+      "run_id": "BIDIR_TEST03_segment_bytetrack_R1",
+      "bytes": 1067842,
+      "sha256": "7f79ba0210d64863fec4d586d646a64e0f41237ee9ad6ac261e84e94e4c5cd9c",
+      "download_url": null,
+      "canonical_source_url": "https://commons.wikimedia.org/wiki/File:Cars_driving_at_night.webm",
+      "creator": "Aldy Muardi project; Ultralytics Masks.xy output",
+      "license": "Project-generated observations: DATA_NOTICE.md applies to project-owned copyright; original media terms remain separate.",
+      "license_url": null,
+      "media_source_license": "CC-BY-3.0",
+      "media_source_license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "changes": "Saved model polygons in source pixels, rounded to 0.01 pixel; not independent pixel ground truth.",
+      "acquisition": "Import the approved GH03_Segmentation_Mask_Logs.zip. No model execution is needed to render saved polygons."
+    }
+  ],
+  "packaged_replay": {
+    "index": "src/vehicle_counting/resources/replay_index.json",
+    "index_sha256": "0c69ba779080e5db6d4e3684247014255aba508e3311dc492f887af3072dbb70",
+    "conditions": 8,
+    "recorded_frames": 7200,
+    "counter_sha256": "b5967149d89fbcff91bdb3fda5e83f6a450ffa037daee5bea5811a7e15afe0cb",
+    "files": {
+      "configs/class_palette.json": {
+        "bytes": 658,
+        "sha256": "53d694379ea1d426aed19802c179ef8b0967e664be4270f2715615174f0eff10"
+      },
+      "configs/geometry.json": {
+        "bytes": 8173,
+        "sha256": "0c8a5f18fa1aec870ed5b1cff6de6b708bb46a34adb760084f24a11205c4f0df"
+      },
+      "configs/trackers/botsort.yaml": {
+        "bytes": 243,
+        "sha256": "9c7e34a8e1914e6524d3d12ef421e795c5e3db53a71316a5cdeb6576fcda866a"
+      },
+      "configs/trackers/bytetrack.yaml": {
+        "bytes": 145,
+        "sha256": "750ac5895f53bea814a5dc3a215ba3d754f026e8bb78890bdcf8563b1193477d"
+      },
+      "replay/BIDIR_TEST01_detect_botsort_R1/gate_events.json": {
+        "bytes": 9662,
+        "sha256": "3c9237dd0d5173cd85581fca665ac2b9fb5e1f7ea58b6fb8410fdf7d0bb0d86f"
+      },
+      "replay/BIDIR_TEST01_detect_botsort_R1/summary.json": {
+        "bytes": 831,
+        "sha256": "24d36c68f514f77b88b0517d11a84fc69dec81270a88cc1e38f1831ab6854338"
+      },
+      "replay/BIDIR_TEST01_detect_botsort_R1/tracked_boxes.jsonl.gz": {
+        "bytes": 145848,
+        "sha256": "af984d03da3be7a20156e7cda855b2a4cca5c9ea7eeaa98af034a80eb9810876"
+      },
+      "replay/BIDIR_TEST01_detect_bytetrack_R1/gate_events.json": {
+        "bytes": 7719,
+        "sha256": "071394b6f908ee9bfcec881fa7072375393cdda644265881524f1ab2b20c916e"
+      },
+      "replay/BIDIR_TEST01_detect_bytetrack_R1/summary.json": {
+        "bytes": 835,
+        "sha256": "56f391c607cb42c58cd13371397730e2c793f899c1b62d995f5513f2c31e23c2"
+      },
+      "replay/BIDIR_TEST01_detect_bytetrack_R1/tracked_boxes.jsonl.gz": {
+        "bytes": 140726,
+        "sha256": "3a15b585b08b6cb923c5c1d8ca5e3571329a6735c44201cb272357fd4eab4284"
+      },
+      "replay/BIDIR_TEST01_segment_bytetrack_R1/gate_events.json": {
+        "bytes": 7011,
+        "sha256": "6318b1bce61062195e35629b6fd73e224894b7696fdff29dd88ac6b7c68e2d10"
+      },
+      "replay/BIDIR_TEST01_segment_bytetrack_R1/summary.json": {
+        "bytes": 840,
+        "sha256": "eb9e1cf3e3a0caf6e32e5cc3b038e3bf7ad3ab98f9d9016016a8b8d0f12b4512"
+      },
+      "replay/BIDIR_TEST01_segment_bytetrack_R1/tracked_boxes.jsonl.gz": {
+        "bytes": 120317,
+        "sha256": "113d00143d78d3f669bb61faafd1feea9fe0653a14ac6b6e89538a760074e5be"
+      },
+      "replay/BIDIR_TEST02_detect_botsort_R1/gate_events.json": {
+        "bytes": 16147,
+        "sha256": "4fbadcd50e99eaeef9f49949ebd0c5cb2c1a71951ba8d0552e4f8fbda926630e"
+      },
+      "replay/BIDIR_TEST02_detect_botsort_R1/summary.json": {
+        "bytes": 842,
+        "sha256": "517c63964d62bad29c9d1d54618bc67cbd7eb41deb5c0034674eb3632309a398"
+      },
+      "replay/BIDIR_TEST02_detect_botsort_R1/tracked_boxes.jsonl.gz": {
+        "bytes": 244176,
+        "sha256": "01a7984ce4b5b39302e1fad52b34513629415a0a2ecf60557572a97e3e598998"
+      },
+      "replay/BIDIR_TEST02_detect_bytetrack_R1/gate_events.json": {
+        "bytes": 16147,
+        "sha256": "b757e7e943c634f4b5b12aaa592aa5eb2cd82e2d1e52f3b4498aeaab24226fd6"
+      },
+      "replay/BIDIR_TEST02_detect_bytetrack_R1/summary.json": {
+        "bytes": 846,
+        "sha256": "5cfd0f8252a8ad165a61e956f58d37122f58f73e7f3a6972bc1031c001429a7f"
+      },
+      "replay/BIDIR_TEST02_detect_bytetrack_R1/tracked_boxes.jsonl.gz": {
+        "bytes": 240314,
+        "sha256": "b78c5acb548960afbd45cade6ce5a9ee284daead823b3672e53923683c0ff6ea"
+      },
+      "replay/BIDIR_TEST03_detect_botsort_R1/gate_events.json": {
+        "bytes": 47600,
+        "sha256": "602dc8d70350b766ff89bda39f09828299040c1f35ae0cb26136a8c1f902fffb"
+      },
+      "replay/BIDIR_TEST03_detect_botsort_R1/summary.json": {
+        "bytes": 786,
+        "sha256": "d362e5022219134b82ab149284e9ce6d7e463e42cfe917e9aac61d697d2a8d4a"
+      },
+      "replay/BIDIR_TEST03_detect_botsort_R1/tracked_boxes.jsonl.gz": {
+        "bytes": 328445,
+        "sha256": "91083a555fc9562f89fd21472405f38b334f8d75aac719d6f81b047c50b83c66"
+      },
+      "replay/BIDIR_TEST03_detect_bytetrack_R1/gate_events.json": {
+        "bytes": 47236,
+        "sha256": "b6b837c65dd1ef1fe5d665801d01752a0c468f976d363e99bc6214e40272c3fc"
+      },
+      "replay/BIDIR_TEST03_detect_bytetrack_R1/summary.json": {
+        "bytes": 790,
+        "sha256": "e8996e31428acb08c7117193782ba4a6d6bc8f8d52f64268f4f7d7c433f53a4f"
+      },
+      "replay/BIDIR_TEST03_detect_bytetrack_R1/tracked_boxes.jsonl.gz": {
+        "bytes": 316812,
+        "sha256": "fc2c78aa942e1ce5bd2a60ea96a2596f8a388f8c5c9058aa600abbda5ba47938"
+      },
+      "replay/BIDIR_TEST03_segment_bytetrack_R1/gate_events.json": {
+        "bytes": 41678,
+        "sha256": "91e15018bee88fd592d030edc36522c45b419f6f71dc37b42f6f732b58487362"
+      },
+      "replay/BIDIR_TEST03_segment_bytetrack_R1/summary.json": {
+        "bytes": 795,
+        "sha256": "3c9f4b24df5e115ec62f6376ccc3dd99e608530b3f80002b902b230b60553a23"
+      },
+      "replay/BIDIR_TEST03_segment_bytetrack_R1/tracked_boxes.jsonl.gz": {
+        "bytes": 251473,
+        "sha256": "b495394b020433c6680aa44935b914661ace7c839fca905e2ce0b29a15dfb5f8"
+      }
+    },
+    "license_status": "Generated records: see DATA_NOTICE.md; source provenance and third-party media terms remain in force."
+  }
+}

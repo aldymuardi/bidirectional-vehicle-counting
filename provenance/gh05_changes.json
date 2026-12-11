@@ -1,0 +1,30 @@
+{
+  "stage": "GH.05",
+  "date": "2026-12-12",
+  "base": "GH.04 reviewed visual candidate",
+  "existing_python_files_unchanged": 28,
+  "model_counter_replay_renderer_changes": false,
+  "modified_existing_files": [
+    "docs/colab.md",
+    "docs/rendering.md",
+    "docs/troubleshooting.md",
+    "README.md"
+  ],
+  "added_checks": [
+    "scripts/check_public_candidate.py",
+    "scripts/run_cpu_checks.py"
+  ],
+  "added_support": [
+    ".gitattributes",
+    ".github/workflows/cpu-checks.yml",
+    "docs/verification.md",
+    "docs/data/verification_snapshot.json",
+    "provenance/public_file_manifest.json",
+    "provenance/gh05_action_pins.json"
+  ],
+  "Git_initialized": false,
+  "repository_created": false,
+  "published": false,
+  "hosted_Actions_run": false,
+  "new_inference": false
+}

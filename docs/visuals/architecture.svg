@@ -1,0 +1,123 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:ns2="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" width="518.4pt" height="885.6pt" viewBox="0 0 518.4 885.6" version="1.1" role="img" aria-labelledby="architecture-title architecture-desc">
+ <title id="architecture-title">From source frame to reproducible saved-result inspection.</title><desc id="architecture-desc">A vertical six-stage flow: exact video, upstream YOLO/tracker, project Results adapter, finite-gate box-center counter, saved observations/events, replay or offline UI. A dashed mask path bypasses the counter.</desc><metadata>
+  <rdf:RDF>
+   <ns2:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <ns2:Agent>
+      <dc:title>Matplotlib v3.10.0, https://matplotlib.org/</dc:title>
+     </ns2:Agent>
+    </dc:creator>
+   </ns2:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 885.6  L 518.4 885.6  L 518.4 0  L 0 0  z " style="fill: #f2f5f9" />
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 41.472 189.5184  L 456.192 189.5184  Q 463.4496 189.5184 463.4496 177.12  L 463.4496 106.272  Q 463.4496 93.8736 456.192 93.8736  L 41.472 93.8736  Q 34.2144 93.8736 34.2144 106.272  L 34.2144 177.12  Q 34.2144 189.5184 41.472 189.5184  z " clip-path="url(#p23c4a0a380)" style="fill: #ffffff; stroke: #3876a2; stroke-width: 2; stroke-linejoin: miter" />
+   </g>
+   <g id="patch_3">
+    <path d="M 41.472 313.5024  L 456.192 313.5024  Q 463.4496 313.5024 463.4496 301.104  L 463.4496 230.256  Q 463.4496 217.8576 456.192 217.8576  L 41.472 217.8576  Q 34.2144 217.8576 34.2144 230.256  L 34.2144 301.104  Q 34.2144 313.5024 41.472 313.5024  z " clip-path="url(#p23c4a0a380)" style="fill: #ffffff; stroke: #3876a2; stroke-width: 2; stroke-linejoin: miter" />
+   </g>
+   <g id="patch_4">
+    <path d="M 41.472 437.4864  L 456.192 437.4864  Q 463.4496 437.4864 463.4496 425.088  L 463.4496 354.24  Q 463.4496 341.8416 456.192 341.8416  L 41.472 341.8416  Q 34.2144 341.8416 34.2144 354.24  L 34.2144 425.088  Q 34.2144 437.4864 41.472 437.4864  z " clip-path="url(#p23c4a0a380)" style="fill: #ffffff; stroke: #168f83; stroke-width: 2; stroke-linejoin: miter" />
+   </g>
+   <g id="patch_5">
+    <path d="M 41.472 561.4704  L 456.192 561.4704  Q 463.4496 561.4704 463.4496 549.072  L 463.4496 478.224  Q 463.4496 465.8256 456.192 465.8256  L 41.472 465.8256  Q 34.2144 465.8256 34.2144 478.224  L 34.2144 549.072  Q 34.2144 561.4704 41.472 561.4704  z " clip-path="url(#p23c4a0a380)" style="fill: #ffffff; stroke: #168f83; stroke-width: 2; stroke-linejoin: miter" />
+   </g>
+   <g id="patch_6">
+    <path d="M 41.472 685.4544  L 456.192 685.4544  Q 463.4496 685.4544 463.4496 673.056  L 463.4496 602.208  Q 463.4496 589.8096 456.192 589.8096  L 41.472 589.8096  Q 34.2144 589.8096 34.2144 602.208  L 34.2144 673.056  Q 34.2144 685.4544 41.472 685.4544  z " clip-path="url(#p23c4a0a380)" style="fill: #ffffff; stroke: #7662ad; stroke-width: 2; stroke-linejoin: miter" />
+   </g>
+   <g id="patch_7">
+    <path d="M 41.472 809.4384  L 456.192 809.4384  Q 463.4496 809.4384 463.4496 797.04  L 463.4496 726.192  Q 463.4496 713.7936 456.192 713.7936  L 41.472 713.7936  Q 34.2144 713.7936 34.2144 726.192  L 34.2144 797.04  Q 34.2144 809.4384 41.472 809.4384  z " clip-path="url(#p23c4a0a380)" style="fill: #ffffff; stroke: #c28524; stroke-width: 2; stroke-linejoin: miter" />
+   </g>
+   <g id="patch_8">
+    <path d="M 248.832 194.175908  Q 248.832 205.90344 248.832 215.842117  " clip-path="url(#p23c4a0a380)" style="fill: none; stroke: #203149; stroke-width: 1.6; stroke-linecap: round" />
+    <path d="M 252.432 208.642117  L 248.832 215.842117  L 245.232 208.642117  z " clip-path="url(#p23c4a0a380)" style="fill: #203149; stroke: #203149; stroke-width: 1.6; stroke-linecap: round" />
+   </g>
+   <g id="patch_9">
+    <path d="M 248.832 318.159908  Q 248.832 329.88744 248.832 339.826117  " clip-path="url(#p23c4a0a380)" style="fill: none; stroke: #203149; stroke-width: 1.6; stroke-linecap: round" />
+    <path d="M 252.432 332.626117  L 248.832 339.826117  L 245.232 332.626117  z " clip-path="url(#p23c4a0a380)" style="fill: #203149; stroke: #203149; stroke-width: 1.6; stroke-linecap: round" />
+   </g>
+   <g id="patch_10">
+    <path d="M 248.832 442.143908  Q 248.832 453.87144 248.832 463.810117  " clip-path="url(#p23c4a0a380)" style="fill: none; stroke: #203149; stroke-width: 1.6; stroke-linecap: round" />
+    <path d="M 252.432 456.610117  L 248.832 463.810117  L 245.232 456.610117  z " clip-path="url(#p23c4a0a380)" style="fill: #203149; stroke: #203149; stroke-width: 1.6; stroke-linecap: round" />
+   </g>
+   <g id="patch_11">
+    <path d="M 248.832 566.127908  Q 248.832 577.85544 248.832 587.794117  " clip-path="url(#p23c4a0a380)" style="fill: none; stroke: #203149; stroke-width: 1.6; stroke-linecap: round" />
+    <path d="M 252.432 580.594117  L 248.832 587.794117  L 245.232 580.594117  z " clip-path="url(#p23c4a0a380)" style="fill: #203149; stroke: #203149; stroke-width: 1.6; stroke-linecap: round" />
+   </g>
+   <g id="patch_12">
+    <path d="M 248.832 690.111908  Q 248.832 701.83944 248.832 711.778117  " clip-path="url(#p23c4a0a380)" style="fill: none; stroke: #203149; stroke-width: 1.6; stroke-linecap: round" />
+    <path d="M 252.432 704.578117  L 248.832 711.778117  L 245.232 704.578117  z " clip-path="url(#p23c4a0a380)" style="fill: #203149; stroke: #203149; stroke-width: 1.6; stroke-linecap: round" />
+   </g>
+   <g id="line2d_1">
+    <path d="M 466.56 389.664  L 489.888 389.664  L 489.888 637.632  L 466.56 637.632  " clip-path="url(#p23c4a0a380)" style="fill: none; stroke-dasharray: 7.4,3.2; stroke-dashoffset: 0; stroke: #7662ad; stroke-width: 2" />
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 26px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #203149" x="31.104" y="50.751937" transform="rotate(-0 31.104 50.751937)">One observation stream</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 16px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #536274" x="31.104" y="80.3487" transform="rotate(-0 31.104 80.3487)">Existing models · project counting · saved UI</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 21px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #203149" x="54.432" y="136.863488" transform="rotate(-0 54.432 136.863488)">Prepared source frame</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 15px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #536274" x="54.432" y="162.661463" transform="rotate(-0 54.432 162.661463)">Exact video; source coordinates</text>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 700; font-size: 21px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #203149" x="54.432" y="260.847488" transform="rotate(-0 54.432 260.847488)">YOLO + selected tracker</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 15px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #536274" x="54.432" y="286.645463" transform="rotate(-0 54.432 286.645463)">Upstream detection or segmentation</text>
+   </g>
+   <g id="text_7">
+    <text style="font-weight: 700; font-size: 21px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #203149" x="54.432" y="384.831487" transform="rotate(-0 54.432 384.831487)">Results adapter</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 15px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #536274" x="54.432" y="410.629462" transform="rotate(-0 54.432 410.629462)">Project: aligned boxes, IDs and classes</text>
+   </g>
+   <g id="text_9">
+    <text style="font-weight: 700; font-size: 21px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #203149" x="54.432" y="508.733456" transform="rotate(-0 54.432 508.733456)">Finite-gate counter</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 15px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #536274" x="54.432" y="534.613463" transform="rotate(-0 54.432 534.613463)">Project: box-center crossing events</text>
+   </g>
+   <g id="text_11">
+    <text style="font-weight: 700; font-size: 21px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #203149" x="54.432" y="632.799487" transform="rotate(-0 54.432 632.799487)">Stored observations + events</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 15px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #536274" x="54.432" y="658.597463" transform="rotate(-0 54.432 658.597463)">Tracks; counts; optional mask polygons</text>
+   </g>
+   <g id="text_13">
+    <text style="font-weight: 700; font-size: 21px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #203149" x="54.432" y="756.701456" transform="rotate(-0 54.432 756.701456)">Replay or offline UI</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 15px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #536274" x="54.432" y="782.581463" transform="rotate(-0 54.432 782.581463)">Verified saved results; PNG / MP4</text>
+   </g>
+   <g id="text_15">
+    <g id="patch_13">
+     <path d="M 486.694875 564.1305  L 486.694875 463.1655  L 467.161125 463.1655  L 467.161125 564.1305  z " style="fill: #f2f5f9; stroke: #f2f5f9; stroke-linejoin: miter" />
+    </g>
+    <text style="font-size: 12px; font-family: 'DejaVu Sans'; fill: #7662ad" transform="translate(480.23925 560.1705) rotate(-90)">Optional masks</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 14px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #536274" x="31.104" y="854.604" transform="rotate(-0 31.104 854.604)">Masks bypass the counter. Replay reuses its box-center rule.</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p23c4a0a380">
+   <rect x="0" y="0" width="518.4" height="885.6" />
+  </clipPath>
+ </defs>
+</svg>

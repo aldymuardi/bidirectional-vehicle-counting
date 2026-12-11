@@ -1,0 +1,38 @@
+{
+  "status": "completed",
+  "run_id": "BIDIR_TEST01_detect_botsort_R1",
+  "clip_id": "TEST01",
+  "model_task": "detect",
+  "tracker": "botsort",
+  "repetition": 1,
+  "frames_processed": 900,
+  "counts": {
+    "IN": 4,
+    "OUT": 4
+  },
+  "classwise": {
+    "car": {
+      "IN": 3,
+      "OUT": 4
+    },
+    "bus": {
+      "IN": 1,
+      "OUT": 0
+    }
+  },
+  "per_gate": {
+    "CITY_IN": {
+      "IN": 4,
+      "OUT": 0
+    },
+    "CITY_OUT": {
+      "IN": 0,
+      "OUT": 4
+    }
+  },
+  "events": 8,
+  "mask_rows_exported": 0,
+  "input_sha256": "7d78efb73be6bd7208da2b681e07dfa35ffcb17bee0d497c7cfd02228e969044",
+  "geometry_sha256": "0c8a5f18fa1aec870ed5b1cff6de6b708bb46a34adb760084f24a11205c4f0df",
+  "weights_sha256": "9b09cc8bf347f0fc8a5f7657480587f25db09b34bf33b0652110fb03a8ad4fef"
+}

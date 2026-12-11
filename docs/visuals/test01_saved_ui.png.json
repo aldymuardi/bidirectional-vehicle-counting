@@ -1,0 +1,68 @@
+{
+  "status": "completed",
+  "output": "test01_saved_ui.png",
+  "source_frame_range_inclusive": [
+    570,
+    570
+  ],
+  "frames_rendered": 1,
+  "playback_fps": 30,
+  "new_inference": false,
+  "benchmark_measurement": false,
+  "counts_include_source_prefix": true,
+  "language": "English",
+  "run_ids": [
+    "BIDIR_TEST01_detect_bytetrack_R1"
+  ],
+  "counts_at_end": {
+    "BIDIR_TEST01_detect_bytetrack_R1": {
+      "IN": 0,
+      "OUT": 2
+    }
+  },
+  "source_hashes": {
+    "BIDIR_TEST01_detect_bytetrack_R1": {
+      "source_video_sha256": "7d78efb73be6bd7208da2b681e07dfa35ffcb17bee0d497c7cfd02228e969044",
+      "original_summary_sha256": "9d8ed6c07f9ed4f50ce4a8af125f56a49158c83849ad42acf60acf105756fb97"
+    }
+  },
+  "output_sha256": "442449b337007110f0397df25104e4791089f2181e1798b89dbdedc59c2cb0ed",
+  "states": [
+    {
+      "source_frame": 570,
+      "runs": {
+        "BIDIR_TEST01_detect_bytetrack_R1": {
+          "frame": 570,
+          "source_time_s": 19.0,
+          "IN": 0,
+          "OUT": 2,
+          "total": 2,
+          "tracked_objects": 6,
+          "accepted_events_this_frame": 0,
+          "gates": [
+            "CITY_IN",
+            "CITY_OUT"
+          ],
+          "classwise": {
+            "car": {
+              "IN": 0,
+              "OUT": 2
+            },
+            "motorcycle": {
+              "IN": 0,
+              "OUT": 0
+            },
+            "bus": {
+              "IN": 0,
+              "OUT": 0
+            },
+            "truck": {
+              "IN": 0,
+              "OUT": 0
+            }
+          }
+        }
+      }
+    }
+  ]
+}

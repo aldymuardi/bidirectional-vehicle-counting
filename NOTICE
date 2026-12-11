@@ -1,0 +1,27 @@
+Bidirectional vehicle counting — release candidate 1.0.0rc1
+Project-added code and authored documentation: Copyright (c) 2026 Aldy Muardi.
+Development used assistant support. No upstream algorithm authorship is claimed.
+
+The project-authored software is offered under GNU Affero General Public License
+version 3 only (SPDX: AGPL-3.0-only). See LICENSE for its complete terms.
+The supporting generated records and tables are addressed in DATA_NOTICE.md.
+This software is provided without warranty as specified in the license.
+
+Ultralytics 8.4.227, pinned commit
+f0974362ffa732a7e4fe705a4e5f82cc95887157, supplies the existing YOLO26,
+ByteTrack, BoT-SORT, Results and Masks implementations used by the research.
+Its upstream AGPL-3.0 text is retained verbatim in licenses/Ultralytics-AGPL-3.0.txt.
+The full library and model weights are not vendored in this source package.
+
+Third-party recording and photographic adaptation terms remain separate.
+HARRAS adaptations and the mixed three-scene demo retain CC BY-SA 3.0.
+Other selected photographic derivatives retain their source CC BY 3.0 terms.
+See MEDIA_ATTRIBUTION.md and docs/visuals/VISUAL_CREDITS.md for creator,
+source, license and modification notices. Source media is not relicensed as code.
+
+The project counter is preserved byte for byte. The original strict research
+runtime retains its frozen hashes and dependency requirements. Packaging,
+path/import adaptations and additions are mapped under provenance/.
+
+This is an unpublished candidate. A local packaging snapshot is not a GitHub
+release, tag, verified personal Git identity, hosted CI result or fresh GPU run.

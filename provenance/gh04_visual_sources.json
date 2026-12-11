@@ -1,0 +1,53 @@
+{
+  "sources": [
+    {
+      "path": "scripts/build_visuals.py",
+      "bytes": 29006,
+      "sha256": "131a4b50c82d244011c7c930f86d59110d563cb219b8b03c33f46d1659bd98c3"
+    },
+    {
+      "path": "src/vehicle_counting/counter.py",
+      "bytes": 10292,
+      "sha256": "b5967149d89fbcff91bdb3fda5e83f6a450ffa037daee5bea5811a7e15afe0cb"
+    },
+    {
+      "path": "src/vehicle_counting/adapter.py",
+      "bytes": 5267,
+      "sha256": "d992623d25fcd270a2ad2e8c18098b10225e8bab5d8ed17cbf23513528cc638d"
+    },
+    {
+      "path": "src/vehicle_counting/rendering/runner.py",
+      "bytes": 6786,
+      "sha256": "9312373e628e47fe6340d02a2886ea9d8d15bb68070f167e1da2c5ea7772ca04"
+    },
+    {
+      "path": "src/vehicle_counting/resources/replay_index.json",
+      "bytes": 8973,
+      "sha256": "0c69ba779080e5db6d4e3684247014255aba508e3311dc492f887af3072dbb70"
+    },
+    {
+      "path": "docs/data/evaluation_snapshot.json",
+      "bytes": 15018,
+      "sha256": "f469035d34326de2a08c3495d52506764353bf70c18f23e5dbf5fa6ed4c39059"
+    },
+    {
+      "path": "docs/visuals/data/T01_Count_By_Clip.csv",
+      "bytes": 596,
+      "sha256": "93e1cc167cab7cd02a7a2fc32744073eb61ac1825658573198aa7703b1f11141"
+    },
+    {
+      "path": "docs/visuals/data/T03_Matched_Segmentation.csv",
+      "bytes": 495,
+      "sha256": "d119030a9462313dffe0c4a4ee5bf234a467d11c7f25ea46d37559945b2c474c"
+    },
+    {
+      "path": "docs/visuals/data/T04_Runtime.csv",
+      "bytes": 1881,
+      "sha256": "b03910cd9c3f1990e944712a78bd8b463567d53f70267d98314f11b9883cd2fe"
+    }
+  ],
+  "large_asset_hashes": "assets/manifest.json",
+  "media_credits": "docs/visuals/VISUAL_CREDITS.md",
+  "no_fabricated_frames_or_model_outputs": true,
+  "new_inference": false
+}

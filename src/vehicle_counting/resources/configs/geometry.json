@@ -1,0 +1,273 @@
+{
+  "version": "BIDIR_GEOMETRY_V2",
+  "status": "frozen_geometry_for_current_clips_reference_not_frozen",
+  "date": "2026-12-10",
+  "counting_rule_version": "BIDIR_CENTER_STRICT_V1",
+  "coordinate_system": "Original source-frame pixels; never preview-resized coordinates.",
+  "direction_definition": "IN approaches the camera; OUT departs. Gate signs map to physical flow per clip.",
+  "roi_definition": "Polygons are local centroid eligibility bands around the gates, not semantic drivable-area masks. Finite endpoints and directed crossings define stream coverage.",
+  "one_stream_policy": "Only one semantic stream per tracker ID within each short clip. Deliberate U-turn/re-entry counting is outside this clip protocol; no such event was identified in the reviewed examples.",
+  "post_hoc_revision": true,
+  "new_reference_status": "provisional_event_inventory_with_unresolved_cases",
+  "new_inference_executed": false,
+  "clips": {
+    "TEST01": {
+      "width": 1920,
+      "height": 1080,
+      "fps": 30.0,
+      "frames": 900,
+      "sha256": "7d78efb73be6bd7208da2b681e07dfa35ffcb17bee0d497c7cfd02228e969044",
+      "one_stream_per_track": true,
+      "gates": [
+        {
+          "gate_id": "CITY_IN",
+          "line_points": [
+            [
+              250,
+              760
+            ],
+            [
+              1000,
+              760
+            ]
+          ],
+          "direction_map": {
+            "negative_to_positive": "IN"
+          },
+          "eligibility_polygons": {
+            "IN": [
+              [
+                [
+                  220,
+                  720
+                ],
+                [
+                  1030,
+                  720
+                ],
+                [
+                  1030,
+                  800
+                ],
+                [
+                  220,
+                  800
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "gate_id": "CITY_OUT",
+          "line_points": [
+            [
+              1400,
+              680
+            ],
+            [
+              1400,
+              800
+            ]
+          ],
+          "direction_map": {
+            "negative_to_positive": "OUT"
+          },
+          "eligibility_polygons": {
+            "OUT": [
+              [
+                [
+                  1340,
+                  660
+                ],
+                [
+                  1460,
+                  660
+                ],
+                [
+                  1460,
+                  820
+                ],
+                [
+                  1340,
+                  820
+                ]
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    "TEST02": {
+      "width": 640,
+      "height": 480,
+      "fps": 30.0,
+      "frames": 900,
+      "sha256": "3306dd8caae45a5091280673a95e96c2cbe99be4520fab5f50424fe087cdf04f",
+      "one_stream_per_track": true,
+      "gates": [
+        {
+          "gate_id": "HIGHWAY_SHARED",
+          "line_points": [
+            [
+              0,
+              200
+            ],
+            [
+              630,
+              200
+            ]
+          ],
+          "direction_map": {
+            "negative_to_positive": "IN",
+            "positive_to_negative": "OUT"
+          },
+          "eligibility_polygons": {
+            "IN": [
+              [
+                [
+                  0,
+                  180
+                ],
+                [
+                  305,
+                  180
+                ],
+                [
+                  305,
+                  220
+                ],
+                [
+                  0,
+                  220
+                ]
+              ]
+            ],
+            "OUT": [
+              [
+                [
+                  325,
+                  180
+                ],
+                [
+                  550,
+                  180
+                ],
+                [
+                  550,
+                  220
+                ],
+                [
+                  310,
+                  220
+                ]
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    "TEST03": {
+      "width": 1920,
+      "height": 1080,
+      "fps": 30.0,
+      "frames": 900,
+      "sha256": "75200995969bfcd0ed4cd98f50ec2122c42e38ce49f5a2bc746686882866c186",
+      "one_stream_per_track": true,
+      "gates": [
+        {
+          "gate_id": "NIGHT_IN",
+          "line_points": [
+            [
+              420,
+              760
+            ],
+            [
+              1360,
+              760
+            ]
+          ],
+          "direction_map": {
+            "negative_to_positive": "IN"
+          },
+          "eligibility_polygons": {
+            "IN": [
+              [
+                [
+                  400,
+                  720
+                ],
+                [
+                  1380,
+                  720
+                ],
+                [
+                  1380,
+                  800
+                ],
+                [
+                  400,
+                  800
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "gate_id": "NIGHT_OUT",
+          "line_points": [
+            [
+              1050,
+              656
+            ],
+            [
+              1919,
+              482.2
+            ]
+          ],
+          "direction_map": {
+            "positive_to_negative": "OUT"
+          },
+          "eligibility_polygons": {
+            "OUT": [
+              [
+                [
+                  1057.8446454055274,
+                  695.2232270276368
+                ],
+                [
+                  1926.8446454055274,
+                  521.4232270276368
+                ],
+                [
+                  1911.1553545944726,
+                  442.97677297236316
+                ],
+                [
+                  1042.1553545944726,
+                  616.7767729723632
+                ]
+              ]
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "changes_from_previous_draft": {
+    "TEST01": "Trim CITY_IN left endpoint to x250 to remove most sidewalk extent while retaining the visible bus path. CITY_OUT remains x1400, with y680..800 across the observed departing-road corridor, plus mandatory direction filtering.",
+    "TEST02": "Retain the original shared line; add direction-specific centroid eligibility bands to exclude median/roadside intersections.",
+    "TEST03": "Extend NIGHT_IN right endpoint from x1300 to x1360 toward the median to retain margin for the rightmost incoming lane. Retain the oblique OUT gate."
+  },
+  "limits": [
+    "Geometry is specific to the three current clips and camera views.",
+    "No independent human lane annotation or new crossing reference is created by this validation.",
+    "The right roadside object partially occludes the outer TEST02 flow; decoding and tracking examples do not remove this visibility limit.",
+    "Boxes above the road plane make these centroid bands different from tire-contact road boundaries.",
+    "The gate changes were made after viewing original test results and are an exploratory scope revision."
+  ],
+  "frozen_on": "2026-12-10",
+  "validation_scope": "All source frames decoded; 27 general raw-frame panels and 20 before/after path panels inspected by the same assistant, plus all six saved R1 track logs replayed. This is not independent human annotation.",
+  "parent_config_sha256": "e8119b793d1e7b793025ffe6965d52b84bb7f7600b9b2cd4d17484b6a3a0c442",
+  "revision_reason": "Raw census exposed an outer-road vehicle at the old finite endpoint and an early untracked OUT event. Move the OUT cross-section 50 pixels upward and extend it to the visible frame edge, then recheck all lanes and temporal boundaries.",
+  "review_limit": "Sampled raw-frame coverage inspection, including offset passes on NIGHT_OUT; no exhaustive all-frame independent review."
+}

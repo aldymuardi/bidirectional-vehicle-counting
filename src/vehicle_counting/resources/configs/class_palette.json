@@ -1,0 +1,25 @@
+{
+  "version": "CLASS_PALETTE_V1",
+  "style": "Muted contemporary colors, dark label backgrounds and dark box outlines for daylight/night legibility.",
+  "classes": {
+    "2": {
+      "class_name": "car",
+      "hex": "#70B8F0"
+    },
+    "3": {
+      "class_name": "motorcycle",
+      "hex": "#69CCB0"
+    },
+    "5": {
+      "class_name": "bus",
+      "hex": "#BAA6EB"
+    },
+    "7": {
+      "class_name": "truck",
+      "hex": "#EDA58E"
+    }
+  },
+  "scope": "All three source clips, all saved tracks, all frames. Color uses logged predicted class, not track identity.",
+  "classes_unchanged": true,
+  "counts_unchanged": true
+}

@@ -1,0 +1,20 @@
+{
+  "bidirectional_counter.py": "b5967149d89fbcff91bdb3fda5e83f6a450ffa037daee5bea5811a7e15afe0cb",
+  "bidirectional_protocol.json": "fd3b851ab573038b7f395ee013edadd308d680b11c9f0ad9216d8ae205727a25",
+  "bidirectional_region_configs_v2.json": "0c8a5f18fa1aec870ed5b1cff6de6b708bb46a34adb760084f24a11205c4f0df",
+  "bootstrap_execution.py": "c66333a9c035d83ceef4452265f15fdb6da2fd8d703c3ad917c245d68b7ef0f9",
+  "configs/botsort.yaml": "9c7e34a8e1914e6524d3d12ef421e795c5e3db53a71316a5cdeb6576fcda866a",
+  "configs/bytetrack.yaml": "750ac5895f53bea814a5dc3a215ba3d754f026e8bb78890bdcf8563b1193477d",
+  "inputs/CAL01.mp4": "ef3ca4fc751a81a18816bdce12fdf4c03790df13f56607be7954820f7e229db6",
+  "inputs/TEST01.mp4": "7d78efb73be6bd7208da2b681e07dfa35ffcb17bee0d497c7cfd02228e969044",
+  "inputs/TEST02.mp4": "3306dd8caae45a5091280673a95e96c2cbe99be4520fab5f50424fe087cdf04f",
+  "inputs/TEST03.mp4": "75200995969bfcd0ed4cd98f50ec2122c42e38ce49f5a2bc746686882866c186",
+  "live_gate_adapter.py": "a000d62cd72dbe9335b528cf692cf4e9f6ffa1e82d5b75f57fb6a03ed9cfca05",
+  "models/yolo26n-seg.pt": "361fbfabab285c3237700b6bb91d7ecfa602cd945fffda8dbe1242829b71e73f",
+  "models/yolo26n.pt": "9b09cc8bf347f0fc8a5f7657480587f25db09b34bf33b0652110fb03a8ad4fef",
+  "PROTOCOL_FROZEN.json": "cc35c296f8b56aa4b6be2123cd54f22c82684d51ac93c550efaf21c646009bb0",
+  "reference_readiness.json": "4c2698cb8bc9afdd4a313fd2651d90a7d0627c8fc01225c8815295d672953c96",
+  "requirements_linux_cuda.lock.txt": "8a4691f9a9e0118ae82712860b80935d14e1513685eef6289328468cf70ad3d5",
+  "run_controlled.py": "b46df063c420da69ec2e45a3295b6c9c923a1cc7d9b58b3d8d5bed9de1a3342a",
+  "UPSTREAM_LICENSE.txt": "0d96a4ff68ad6d4b6f1f30f713b18d5184912ba8dd389f86aa7710db079abcb0"
+}

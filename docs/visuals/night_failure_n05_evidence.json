@@ -1,0 +1,49 @@
+{
+  "case_id": "N05_IN_BYTE_8",
+  "clip_id": "TEST03",
+  "detection_event": {
+    "frame_before": 43,
+    "frame_after": 44,
+    "time_s": 1.4666666666666666,
+    "gate_id": "NIGHT_IN",
+    "track_id": 8,
+    "direction": "IN",
+    "class_id": 2,
+    "class_name": "car",
+    "confidence": 0.546440839767456,
+    "crossing_point": [
+      1012.8317084601599,
+      760.0
+    ],
+    "observation_gap_frames": 1,
+    "on_line_contact_frames": 0
+  },
+  "segmentation_track_first_frame": 49,
+  "segmentation_track_id": 28,
+  "segmentation_first_center": [
+    1047.1264038085938,
+    795.7528381347656
+  ],
+  "gate_y": 760,
+  "segmentation_track_has_event": false,
+  "crop_source_xyxy": [
+    802,
+    567,
+    1257,
+    994
+  ],
+  "displayed_source_frames": [
+    44,
+    49
+  ],
+  "displayed_source_times_s": [
+    1.4666666666666666,
+    1.6333333333333333
+  ],
+  "same_frame_comparison": false,
+  "independent_identity_ground_truth": false,
+  "exhaustive_FN_assignment": false,
+  "model_checkpoints_differ": true,
+  "counting_anchor": "bbox center",
+  "new_inference": false
+}

@@ -1,0 +1,8 @@
+{
+  "status": "frozen",
+  "protocol_sha256": "fd3b851ab573038b7f395ee013edadd308d680b11c9f0ad9216d8ae205727a25",
+  "frozen_at_utc": "2026-12-10T14:08:12.794082+00:00",
+  "reference_manifest_sha256": "6a4623c72807a6a01f02cc41eb334efd7c5ce34a7d0a0b7ef895c185317cb9b6",
+  "geometry_sha256": "0c8a5f18fa1aec870ed5b1cff6de6b708bb46a34adb760084f24a11205c4f0df",
+  "new_TEST_inference_started": false
+}

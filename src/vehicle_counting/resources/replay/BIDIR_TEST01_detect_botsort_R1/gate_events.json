@@ -1,0 +1,426 @@
+{
+  "events": [
+    {
+      "frame_before": 316,
+      "frame_after": 317,
+      "time_s": 10.566666666666666,
+      "gate_id": "CITY_OUT",
+      "track_id": 41,
+      "direction": "OUT",
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.8447020649909973,
+      "crossing_point": [
+        1400.0,
+        727.9567919509618
+      ],
+      "observation_gap_frames": 1,
+      "on_line_contact_frames": 0
+    },
+    {
+      "frame_before": 502,
+      "frame_after": 503,
+      "time_s": 16.766666666666666,
+      "gate_id": "CITY_OUT",
+      "track_id": 60,
+      "direction": "OUT",
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.8763712644577026,
+      "crossing_point": [
+        1400.0,
+        756.963701017222
+      ],
+      "observation_gap_frames": 1,
+      "on_line_contact_frames": 0
+    },
+    {
+      "frame_before": 641,
+      "frame_after": 642,
+      "time_s": 21.4,
+      "gate_id": "CITY_IN",
+      "track_id": 1,
+      "direction": "IN",
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.6373469233512878,
+      "crossing_point": [
+        669.3144909695678,
+        760.0
+      ],
+      "observation_gap_frames": 1,
+      "on_line_contact_frames": 0
+    },
+    {
+      "frame_before": 673,
+      "frame_after": 674,
+      "time_s": 22.466666666666665,
+      "gate_id": "CITY_IN",
+      "track_id": 115,
+      "direction": "IN",
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.4405853748321533,
+      "crossing_point": [
+        626.9270133657574,
+        760.0
+      ],
+      "observation_gap_frames": 1,
+      "on_line_contact_frames": 0
+    },
+    {
+      "frame_before": 768,
+      "frame_after": 769,
+      "time_s": 25.633333333333333,
+      "gate_id": "CITY_OUT",
+      "track_id": 155,
+      "direction": "OUT",
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.8391517400741577,
+      "crossing_point": [
+        1400.0,
+        762.8394374891658
+      ],
+      "observation_gap_frames": 1,
+      "on_line_contact_frames": 0
+    },
+    {
+      "frame_before": 819,
+      "frame_after": 820,
+      "time_s": 27.333333333333332,
+      "gate_id": "CITY_OUT",
+      "track_id": 167,
+      "direction": "OUT",
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.8648273348808289,
+      "crossing_point": [
+        1400.0,
+        740.4596779031021
+      ],
+      "observation_gap_frames": 1,
+      "on_line_contact_frames": 0
+    },
+    {
+      "frame_before": 869,
+      "frame_after": 870,
+      "time_s": 29.0,
+      "gate_id": "CITY_IN",
+      "track_id": 36,
+      "direction": "IN",
+      "class_id": 5,
+      "class_name": "bus",
+      "confidence": 0.8498675227165222,
+      "crossing_point": [
+        321.54890824510795,
+        760.0
+      ],
+      "observation_gap_frames": 1,
+      "on_line_contact_frames": 0
+    },
+    {
+      "frame_before": 869,
+      "frame_after": 870,
+      "time_s": 29.0,
+      "gate_id": "CITY_IN",
+      "track_id": 169,
+      "direction": "IN",
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.7138627171516418,
+      "crossing_point": [
+        489.7997285960746,
+        760.0
+      ],
+      "observation_gap_frames": 1,
+      "on_line_contact_frames": 0
+    }
+  ],
+  "rejected_candidates": [
+    {
+      "frame": 416,
+      "gate_id": "CITY_IN",
+      "track_id": 60,
+      "reason": "outside_finite_segment",
+      "crossing_point": null,
+      "candidate_direction": null
+    },
+    {
+      "frame": 417,
+      "gate_id": "CITY_IN",
+      "track_id": 60,
+      "reason": "outside_finite_segment",
+      "crossing_point": null,
+      "candidate_direction": "IN"
+    },
+    {
+      "frame": 452,
+      "gate_id": "CITY_IN",
+      "track_id": 60,
+      "reason": "outside_finite_segment",
+      "crossing_point": null,
+      "candidate_direction": null
+    },
+    {
+      "frame": 461,
+      "gate_id": "CITY_IN",
+      "track_id": 60,
+      "reason": "outside_finite_segment",
+      "crossing_point": null,
+      "candidate_direction": "IN"
+    },
+    {
+      "frame": 466,
+      "gate_id": "CITY_IN",
+      "track_id": 60,
+      "reason": "outside_finite_segment",
+      "crossing_point": null,
+      "candidate_direction": null
+    },
+    {
+      "frame": 467,
+      "gate_id": "CITY_IN",
+      "track_id": 60,
+      "reason": "outside_finite_segment",
+      "crossing_point": null,
+      "candidate_direction": "IN"
+    },
+    {
+      "frame": 470,
+      "gate_id": "CITY_IN",
+      "track_id": 60,
+      "reason": "outside_finite_segment",
+      "crossing_point": null,
+      "candidate_direction": null
+    },
+    {
+      "frame": 471,
+      "gate_id": "CITY_IN",
+      "track_id": 60,
+      "reason": "outside_finite_segment",
+      "crossing_point": null,
+      "candidate_direction": "IN"
+    },
+    {
+      "frame": 501,
+      "gate_id": "CITY_IN",
+      "track_id": 60,
+      "reason": "outside_finite_segment",
+      "crossing_point": null,
+      "candidate_direction": null
+    },
+    {
+      "frame": 579,
+      "gate_id": "CITY_IN",
+      "track_id": 60,
+      "reason": "outside_finite_segment",
+      "crossing_point": null,
+      "candidate_direction": "IN"
+    },
+    {
+      "frame": 584,
+      "gate_id": "CITY_IN",
+      "track_id": 60,
+      "reason": "outside_finite_segment",
+      "crossing_point": null,
+      "candidate_direction": null
+    },
+    {
+      "frame": 587,
+      "gate_id": "CITY_IN",
+      "track_id": 60,
+      "reason": "outside_finite_segment",
+      "crossing_point": null,
+      "candidate_direction": "IN"
+    },
+    {
+      "frame": 588,
+      "gate_id": "CITY_IN",
+      "track_id": 60,
+      "reason": "outside_finite_segment",
+      "crossing_point": null,
+      "candidate_direction": null
+    },
+    {
+      "frame": 650,
+      "gate_id": "CITY_IN",
+      "track_id": 60,
+      "reason": "outside_finite_segment",
+      "crossing_point": null,
+      "candidate_direction": "IN"
+    },
+    {
+      "frame": 651,
+      "gate_id": "CITY_IN",
+      "track_id": 60,
+      "reason": "outside_finite_segment",
+      "crossing_point": null,
+      "candidate_direction": null
+    },
+    {
+      "frame": 675,
+      "gate_id": "CITY_IN",
+      "track_id": 60,
+      "reason": "stream_conflict",
+      "crossing_point": [
+        979.2579117997121,
+        760.0
+      ],
+      "candidate_direction": "IN"
+    },
+    {
+      "frame": 677,
+      "gate_id": "CITY_IN",
+      "track_id": 60,
+      "reason": "opposite_direction",
+      "crossing_point": [
+        974.7964532228517,
+        760.0
+      ],
+      "candidate_direction": null
+    },
+    {
+      "frame": 680,
+      "gate_id": "CITY_IN",
+      "track_id": 60,
+      "reason": "stream_conflict",
+      "crossing_point": [
+        962.7991428777893,
+        760.0
+      ],
+      "candidate_direction": "IN"
+    },
+    {
+      "frame": 682,
+      "gate_id": "CITY_IN",
+      "track_id": 60,
+      "reason": "opposite_direction",
+      "crossing_point": [
+        956.0130244130802,
+        760.0
+      ],
+      "candidate_direction": null
+    },
+    {
+      "frame": 727,
+      "gate_id": "CITY_OUT",
+      "track_id": 1,
+      "reason": "outside_finite_segment",
+      "crossing_point": null,
+      "candidate_direction": null
+    },
+    {
+      "frame": 773,
+      "gate_id": "CITY_IN",
+      "track_id": 155,
+      "reason": "outside_finite_segment",
+      "crossing_point": null,
+      "candidate_direction": null
+    },
+    {
+      "frame": 798,
+      "gate_id": "CITY_IN",
+      "track_id": 164,
+      "reason": "outside_finite_segment",
+      "crossing_point": null,
+      "candidate_direction": null
+    },
+    {
+      "frame": 806,
+      "gate_id": "CITY_OUT",
+      "track_id": 115,
+      "reason": "outside_finite_segment",
+      "crossing_point": null,
+      "candidate_direction": null
+    },
+    {
+      "frame": 871,
+      "gate_id": "CITY_IN",
+      "track_id": 167,
+      "reason": "stream_conflict",
+      "crossing_point": [
+        837.2110233631607,
+        760.0
+      ],
+      "candidate_direction": "IN"
+    },
+    {
+      "frame": 875,
+      "gate_id": "CITY_IN",
+      "track_id": 167,
+      "reason": "opposite_direction",
+      "crossing_point": [
+        819.3575271369095,
+        760.0
+      ],
+      "candidate_direction": null
+    },
+    {
+      "frame": 877,
+      "gate_id": "CITY_IN",
+      "track_id": 167,
+      "reason": "stream_conflict",
+      "crossing_point": [
+        807.4827937664851,
+        760.0
+      ],
+      "candidate_direction": "IN"
+    },
+    {
+      "frame": 878,
+      "gate_id": "CITY_IN",
+      "track_id": 167,
+      "reason": "opposite_direction",
+      "crossing_point": [
+        805.4849136429225,
+        760.0
+      ],
+      "candidate_direction": null
+    },
+    {
+      "frame": 887,
+      "gate_id": "CITY_IN",
+      "track_id": 167,
+      "reason": "stream_conflict",
+      "crossing_point": [
+        761.5214236817493,
+        760.0
+      ],
+      "candidate_direction": "IN"
+    },
+    {
+      "frame": 890,
+      "gate_id": "CITY_IN",
+      "track_id": 167,
+      "reason": "opposite_direction",
+      "crossing_point": [
+        739.1881145498888,
+        760.0
+      ],
+      "candidate_direction": null
+    },
+    {
+      "frame": 891,
+      "gate_id": "CITY_IN",
+      "track_id": 167,
+      "reason": "stream_conflict",
+      "crossing_point": [
+        738.7146577208881,
+        760.0
+      ],
+      "candidate_direction": "IN"
+    },
+    {
+      "frame": 897,
+      "gate_id": "CITY_IN",
+      "track_id": 167,
+      "reason": "opposite_direction",
+      "crossing_point": [
+        717.0166508112236,
+        760.0
+      ],
+      "candidate_direction": null
+    }
+  ]
+}

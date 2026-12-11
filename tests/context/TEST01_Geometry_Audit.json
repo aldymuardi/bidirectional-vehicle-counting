@@ -1,0 +1,785 @@
+{
+  "status": "exploratory_geometry_comparison_not_final_validation",
+  "date": "2026-12-10",
+  "frame_dimensions": [
+    1920,
+    1080
+  ],
+  "cohort": [
+    {
+      "physical_id": "OUT_A",
+      "description": "Dark MPV entering from the right near 8.3 s",
+      "bytetrack": 66,
+      "botsort": 41
+    },
+    {
+      "physical_id": "OUT_B",
+      "description": "Red sedan entering from the right near 13.1 s",
+      "bytetrack": 87,
+      "botsort": 60
+    },
+    {
+      "physical_id": "OUT_C",
+      "description": "Light estate entering from the right near 24.8 s",
+      "bytetrack": 207,
+      "botsort": 155
+    },
+    {
+      "physical_id": "OUT_D",
+      "description": "Silver MPV partly occluded by an approaching red vehicle near 27 s",
+      "bytetrack": 222,
+      "botsort": 167
+    }
+  ],
+  "cohort_review": "Raw departing-road crops sampled every 15 frames over 30 s, plus before/crossing/after source checks for four model-assisted candidate identities. Same assistant reviewed them; no blinded independent physical-event census.",
+  "sample_unit": "Four reviewed physical vehicles. Both trackers process the same video with the same detector; do not treat them as eight independent observations.",
+  "selection_limit": "Model-assisted selection and existing logs can omit undetected vehicles or other lanes. The subset is not a random sample and was reviewed after inspecting predictions.",
+  "candidate_gates": {
+    "vertical_draft": {
+      "points": [
+        [
+          1400,
+          690
+        ],
+        [
+          1400,
+          920
+        ]
+      ],
+      "out_sign": 1
+    },
+    "horizontal_y750": {
+      "points": [
+        [
+          100,
+          750
+        ],
+        [
+          1900,
+          750
+        ]
+      ],
+      "out_sign": -1
+    },
+    "horizontal_y760": {
+      "points": [
+        [
+          100,
+          760
+        ],
+        [
+          1900,
+          760
+        ]
+      ],
+      "out_sign": -1
+    },
+    "oblique_105deg": {
+      "points": [
+        [
+          1429.7641901867898,
+          693.9185299767571
+        ],
+        [
+          1370.2358098132102,
+          916.0814700232429
+        ]
+      ],
+      "out_sign": 1
+    }
+  },
+  "results": {
+    "bytetrack": [
+      {
+        "physical_id": "OUT_A",
+        "track_id": 66,
+        "observations": 428,
+        "vertical_crossing_y": 728.3024290098114,
+        "local_fit_window_frames": [
+          307,
+          327
+        ],
+        "tracked_box_center_slope_px_per_frame": {
+          "x": -5.265011715579333,
+          "y": -0.24727267971286515
+        },
+        "gate_results": {
+          "vertical_draft": {
+            "intersects": true,
+            "first_event": {
+              "frame": 317,
+              "time_s": 10.566666666666666,
+              "point": [
+                1400.0,
+                728.3024290098114
+              ],
+              "first_crossing_direction": "OUT",
+              "observation_gap_frames": 1
+            },
+            "raw_intersections": 1
+          },
+          "horizontal_y750": {
+            "intersects": true,
+            "first_event": {
+              "frame": 252,
+              "time_s": 8.4,
+              "point": [
+                1873.919099901258,
+                750.0
+              ],
+              "first_crossing_direction": "OUT",
+              "observation_gap_frames": 1
+            },
+            "raw_intersections": 5
+          },
+          "horizontal_y760": {
+            "intersects": false,
+            "first_event": null,
+            "raw_intersections": 0
+          },
+          "oblique_105deg": {
+            "intersects": true,
+            "first_event": {
+              "frame": 313,
+              "time_s": 10.433333333333334,
+              "point": [
+                1420.3579253663152,
+                729.0231881962166
+              ],
+              "first_crossing_direction": "OUT",
+              "observation_gap_frames": 1
+            },
+            "raw_intersections": 1
+          }
+        }
+      },
+      {
+        "physical_id": "OUT_B",
+        "track_id": 87,
+        "observations": 321,
+        "vertical_crossing_y": 757.6284153012909,
+        "local_fit_window_frames": [
+          493,
+          513
+        ],
+        "tracked_box_center_slope_px_per_frame": {
+          "x": -1.231347894049276,
+          "y": -0.9843480890447331
+        },
+        "gate_results": {
+          "vertical_draft": {
+            "intersects": true,
+            "first_event": {
+              "frame": 503,
+              "time_s": 16.766666666666666,
+              "point": [
+                1400.0,
+                757.6284153012909
+              ],
+              "first_crossing_direction": "OUT",
+              "observation_gap_frames": 1
+            },
+            "raw_intersections": 1
+          },
+          "horizontal_y750": {
+            "intersects": true,
+            "first_event": {
+              "frame": 509,
+              "time_s": 16.966666666666665,
+              "point": [
+                1391.320064649097,
+                750.0
+              ],
+              "first_crossing_direction": "OUT",
+              "observation_gap_frames": 1
+            },
+            "raw_intersections": 13
+          },
+          "horizontal_y760": {
+            "intersects": true,
+            "first_event": {
+              "frame": 453,
+              "time_s": 15.1,
+              "point": [
+                1508.5131477781315,
+                760.0
+              ],
+              "first_crossing_direction": "OUT",
+              "observation_gap_frames": 1
+            },
+            "raw_intersections": 11
+          },
+          "oblique_105deg": {
+            "intersects": true,
+            "first_event": {
+              "frame": 495,
+              "time_s": 16.5,
+              "point": [
+                1411.5273761538429,
+                761.9792465159007
+              ],
+              "first_crossing_direction": "OUT",
+              "observation_gap_frames": 1
+            },
+            "raw_intersections": 1
+          }
+        }
+      },
+      {
+        "physical_id": "OUT_C",
+        "track_id": 207,
+        "observations": 134,
+        "vertical_crossing_y": 762.9939712152164,
+        "local_fit_window_frames": [
+          759,
+          779
+        ],
+        "tracked_box_center_slope_px_per_frame": {
+          "x": -22.48678787033286,
+          "y": -0.6253485345221251
+        },
+        "gate_results": {
+          "vertical_draft": {
+            "intersects": true,
+            "first_event": {
+              "frame": 769,
+              "time_s": 25.633333333333333,
+              "point": [
+                1400.0,
+                762.9939712152164
+              ],
+              "first_crossing_direction": "OUT",
+              "observation_gap_frames": 1
+            },
+            "raw_intersections": 1
+          },
+          "horizontal_y750": {
+            "intersects": true,
+            "first_event": {
+              "frame": 786,
+              "time_s": 26.2,
+              "point": [
+                1135.4248385723336,
+                750.0
+              ],
+              "first_crossing_direction": "OUT",
+              "observation_gap_frames": 1
+            },
+            "raw_intersections": 1
+          },
+          "horizontal_y760": {
+            "intersects": true,
+            "first_event": {
+              "frame": 772,
+              "time_s": 25.733333333333334,
+              "point": [
+                1330.5049651117713,
+                760.0
+              ],
+              "first_crossing_direction": "OUT",
+              "observation_gap_frames": 1
+            },
+            "raw_intersections": 1
+          },
+          "oblique_105deg": {
+            "intersects": true,
+            "first_event": {
+              "frame": 768,
+              "time_s": 25.6,
+              "point": [
+                1411.1488487336176,
+                763.3919300802396
+              ],
+              "first_crossing_direction": "OUT",
+              "observation_gap_frames": 1
+            },
+            "raw_intersections": 1
+          }
+        }
+      },
+      {
+        "physical_id": "OUT_D",
+        "track_id": 222,
+        "observations": 84,
+        "vertical_crossing_y": 740.419691129631,
+        "local_fit_window_frames": [
+          816,
+          830
+        ],
+        "tracked_box_center_slope_px_per_frame": {
+          "x": -16.771225629533927,
+          "y": 0.245382690429689
+        },
+        "gate_results": {
+          "vertical_draft": {
+            "intersects": true,
+            "first_event": {
+              "frame": 820,
+              "time_s": 27.333333333333332,
+              "point": [
+                1400.0,
+                740.419691129631
+              ],
+              "first_crossing_direction": "OUT",
+              "observation_gap_frames": 1
+            },
+            "raw_intersections": 1
+          },
+          "horizontal_y750": {
+            "intersects": true,
+            "first_event": {
+              "frame": 849,
+              "time_s": 28.3,
+              "point": [
+                1006.233032959627,
+                750.0
+              ],
+              "first_crossing_direction": "IN",
+              "observation_gap_frames": 1
+            },
+            "raw_intersections": 3
+          },
+          "horizontal_y760": {
+            "intersects": true,
+            "first_event": {
+              "frame": 872,
+              "time_s": 29.066666666666666,
+              "point": [
+                836.1432750424568,
+                760.0
+              ],
+              "first_crossing_direction": "IN",
+              "observation_gap_frames": 1
+            },
+            "raw_intersections": 6
+          },
+          "oblique_105deg": {
+            "intersects": true,
+            "first_event": {
+              "frame": 818,
+              "time_s": 27.266666666666666,
+              "point": [
+                1417.5937357665741,
+                739.3392842242032
+              ],
+              "first_crossing_direction": "OUT",
+              "observation_gap_frames": 1
+            },
+            "raw_intersections": 1
+          }
+        }
+      }
+    ],
+    "botsort": [
+      {
+        "physical_id": "OUT_A",
+        "track_id": 41,
+        "observations": 429,
+        "vertical_crossing_y": 727.9567919509618,
+        "local_fit_window_frames": [
+          307,
+          327
+        ],
+        "tracked_box_center_slope_px_per_frame": {
+          "x": -5.286571710759934,
+          "y": -0.25973316539417934
+        },
+        "gate_results": {
+          "vertical_draft": {
+            "intersects": true,
+            "first_event": {
+              "frame": 317,
+              "time_s": 10.566666666666666,
+              "point": [
+                1400.0,
+                727.9567919509618
+              ],
+              "first_crossing_direction": "OUT",
+              "observation_gap_frames": 1
+            },
+            "raw_intersections": 1
+          },
+          "horizontal_y750": {
+            "intersects": true,
+            "first_event": {
+              "frame": 252,
+              "time_s": 8.4,
+              "point": [
+                1873.9145364763124,
+                750.0
+              ],
+              "first_crossing_direction": "OUT",
+              "observation_gap_frames": 1
+            },
+            "raw_intersections": 7
+          },
+          "horizontal_y760": {
+            "intersects": false,
+            "first_event": null,
+            "raw_intersections": 0
+          },
+          "oblique_105deg": {
+            "intersects": true,
+            "first_event": {
+              "frame": 313,
+              "time_s": 10.433333333333334,
+              "point": [
+                1420.441004947039,
+                728.7131309798839
+              ],
+              "first_crossing_direction": "OUT",
+              "observation_gap_frames": 1
+            },
+            "raw_intersections": 1
+          }
+        }
+      },
+      {
+        "physical_id": "OUT_B",
+        "track_id": 60,
+        "observations": 324,
+        "vertical_crossing_y": 756.963701017222,
+        "local_fit_window_frames": [
+          493,
+          513
+        ],
+        "tracked_box_center_slope_px_per_frame": {
+          "x": -1.1855565455052535,
+          "y": -0.99441540210277
+        },
+        "gate_results": {
+          "vertical_draft": {
+            "intersects": true,
+            "first_event": {
+              "frame": 503,
+              "time_s": 16.766666666666666,
+              "point": [
+                1400.0,
+                756.963701017222
+              ],
+              "first_crossing_direction": "OUT",
+              "observation_gap_frames": 1
+            },
+            "raw_intersections": 1
+          },
+          "horizontal_y750": {
+            "intersects": true,
+            "first_event": {
+              "frame": 509,
+              "time_s": 16.966666666666665,
+              "point": [
+                1391.6510482894034,
+                750.0
+              ],
+              "first_crossing_direction": "OUT",
+              "observation_gap_frames": 1
+            },
+            "raw_intersections": 13
+          },
+          "horizontal_y760": {
+            "intersects": true,
+            "first_event": {
+              "frame": 416,
+              "time_s": 13.866666666666667,
+              "point": [
+                1728.6432201316295,
+                760.0
+              ],
+              "first_crossing_direction": "OUT",
+              "observation_gap_frames": 1
+            },
+            "raw_intersections": 19
+          },
+          "oblique_105deg": {
+            "intersects": true,
+            "first_event": {
+              "frame": 495,
+              "time_s": 16.5,
+              "point": [
+                1411.5112732240416,
+                762.0393434680698
+              ],
+              "first_crossing_direction": "OUT",
+              "observation_gap_frames": 1
+            },
+            "raw_intersections": 1
+          }
+        }
+      },
+      {
+        "physical_id": "OUT_C",
+        "track_id": 155,
+        "observations": 46,
+        "vertical_crossing_y": 762.8394374891658,
+        "local_fit_window_frames": [
+          759,
+          779
+        ],
+        "tracked_box_center_slope_px_per_frame": {
+          "x": -22.470183850573324,
+          "y": -0.6376007476410332
+        },
+        "gate_results": {
+          "vertical_draft": {
+            "intersects": true,
+            "first_event": {
+              "frame": 769,
+              "time_s": 25.633333333333333,
+              "point": [
+                1400.0,
+                762.8394374891658
+              ],
+              "first_crossing_direction": "OUT",
+              "observation_gap_frames": 1
+            },
+            "raw_intersections": 1
+          },
+          "horizontal_y750": {
+            "intersects": true,
+            "first_event": {
+              "frame": 786,
+              "time_s": 26.2,
+              "point": [
+                1136.1706358799256,
+                750.0
+              ],
+              "first_crossing_direction": "OUT",
+              "observation_gap_frames": 1
+            },
+            "raw_intersections": 1
+          },
+          "horizontal_y760": {
+            "intersects": true,
+            "first_event": {
+              "frame": 773,
+              "time_s": 25.766666666666666,
+              "point": [
+                1327.010320249431,
+                760.0
+              ],
+              "first_crossing_direction": "OUT",
+              "observation_gap_frames": 1
+            },
+            "raw_intersections": 1
+          },
+          "oblique_105deg": {
+            "intersects": true,
+            "first_event": {
+              "frame": 768,
+              "time_s": 25.6,
+              "point": [
+                1411.2179394486473,
+                763.1340800214175
+              ],
+              "first_crossing_direction": "OUT",
+              "observation_gap_frames": 1
+            },
+            "raw_intersections": 1
+          }
+        }
+      },
+      {
+        "physical_id": "OUT_D",
+        "track_id": 167,
+        "observations": 84,
+        "vertical_crossing_y": 740.4596779031021,
+        "local_fit_window_frames": [
+          816,
+          830
+        ],
+        "tracked_box_center_slope_px_per_frame": {
+          "x": -16.74963749476829,
+          "y": 0.2677652631487058
+        },
+        "gate_results": {
+          "vertical_draft": {
+            "intersects": true,
+            "first_event": {
+              "frame": 820,
+              "time_s": 27.333333333333332,
+              "point": [
+                1400.0,
+                740.4596779031021
+              ],
+              "first_crossing_direction": "OUT",
+              "observation_gap_frames": 1
+            },
+            "raw_intersections": 1
+          },
+          "horizontal_y750": {
+            "intersects": true,
+            "first_event": {
+              "frame": 848,
+              "time_s": 28.266666666666666,
+              "point": [
+                1011.2879808396755,
+                750.0
+              ],
+              "first_crossing_direction": "IN",
+              "observation_gap_frames": 1
+            },
+            "raw_intersections": 3
+          },
+          "horizontal_y760": {
+            "intersects": true,
+            "first_event": {
+              "frame": 871,
+              "time_s": 29.033333333333335,
+              "point": [
+                837.2110233631607,
+                760.0
+              ],
+              "first_crossing_direction": "IN",
+              "observation_gap_frames": 1
+            },
+            "raw_intersections": 8
+          },
+          "oblique_105deg": {
+            "intersects": true,
+            "first_event": {
+              "frame": 818,
+              "time_s": 27.266666666666666,
+              "point": [
+                1417.5988454635294,
+                739.3202145755552
+              ],
+              "first_crossing_direction": "OUT",
+              "observation_gap_frames": 1
+            },
+            "raw_intersections": 1
+          }
+        }
+      }
+    ]
+  },
+  "summary": {
+    "bytetrack": {
+      "gates": {
+        "vertical_draft": {
+          "reviewed_physical_vehicles": 4,
+          "trajectories_intersecting": 4,
+          "first_crossing_has_expected_out_sign": 4
+        },
+        "horizontal_y750": {
+          "reviewed_physical_vehicles": 4,
+          "trajectories_intersecting": 4,
+          "first_crossing_has_expected_out_sign": 3
+        },
+        "horizontal_y760": {
+          "reviewed_physical_vehicles": 4,
+          "trajectories_intersecting": 3,
+          "first_crossing_has_expected_out_sign": 2
+        },
+        "oblique_105deg": {
+          "reviewed_physical_vehicles": 4,
+          "trajectories_intersecting": 4,
+          "first_crossing_has_expected_out_sign": 4
+        }
+      },
+      "reviewed_in_vehicles_also_intersecting_vertical": [
+        {
+          "track_id": 1,
+          "event": {
+            "frame": 727,
+            "time_s": 24.233333333333334,
+            "point": [
+              1400.0,
+              815.6664451819855
+            ],
+            "first_crossing_direction": "IN",
+            "observation_gap_frames": 1
+          }
+        },
+        {
+          "track_id": 164,
+          "event": {
+            "frame": 806,
+            "time_s": 26.866666666666667,
+            "point": [
+              1400.0,
+              821.80232091042
+            ],
+            "first_crossing_direction": "IN",
+            "observation_gap_frames": 1
+          }
+        }
+      ]
+    },
+    "botsort": {
+      "gates": {
+        "vertical_draft": {
+          "reviewed_physical_vehicles": 4,
+          "trajectories_intersecting": 4,
+          "first_crossing_has_expected_out_sign": 4
+        },
+        "horizontal_y750": {
+          "reviewed_physical_vehicles": 4,
+          "trajectories_intersecting": 4,
+          "first_crossing_has_expected_out_sign": 3
+        },
+        "horizontal_y760": {
+          "reviewed_physical_vehicles": 4,
+          "trajectories_intersecting": 3,
+          "first_crossing_has_expected_out_sign": 2
+        },
+        "oblique_105deg": {
+          "reviewed_physical_vehicles": 4,
+          "trajectories_intersecting": 4,
+          "first_crossing_has_expected_out_sign": 4
+        }
+      },
+      "reviewed_in_vehicles_also_intersecting_vertical": [
+        {
+          "track_id": 1,
+          "event": {
+            "frame": 727,
+            "time_s": 24.233333333333334,
+            "point": [
+              1400.0,
+              816.1092021881167
+            ],
+            "first_crossing_direction": "IN",
+            "observation_gap_frames": 1
+          }
+        },
+        {
+          "track_id": 115,
+          "event": {
+            "frame": 806,
+            "time_s": 26.866666666666667,
+            "point": [
+              1400.0,
+              821.5319512243412
+            ],
+            "first_crossing_direction": "IN",
+            "observation_gap_frames": 1
+          }
+        }
+      ]
+    }
+  },
+  "fairness_limits": "Candidates differ in position and length. Horizontal y750/y760 are concrete alternatives, not an exhaustive optimization of all horizontal gates. An oblique example does not establish an optimal angle.",
+  "probability_claim": null,
+  "interpretation": "A near-vertical line is a reasonable candidate for this right-to-left stream. Vertical and the oblique example both intersect the four reviewed OUT tracks; horizontal y750 also intersects all four, but its first crossing sign is inconsistent for one physical OUT vehicle under the tested normal-based mapping. The vertical draft also intersects two known IN vehicles and therefore needs validated semantic direction and/or eligibility filtering.",
+  "pending": [
+    "Full-lane geometry and ROI validation",
+    "Independent reference for the revised scope",
+    "Robustness against localization jitter and track loss",
+    "Held-out or independent traffic observations before general success-probability claims"
+  ],
+  "source_hashes": {
+    "raw_video": "7d78efb73be6bd7208da2b681e07dfa35ffcb17bee0d497c7cfd02228e969044",
+    "outputs\\Odev3_P4_Formal\\verified_formal\\results\\TEST01_bytetrack_R1\\tracks.jsonl": "4afc00265d6cdde8282c2061073b654b38a0b36e2a30afa469410bfe55d5baea",
+    "outputs\\Odev3_P4_Formal\\verified_formal\\results\\TEST01_botsort_R1\\tracks.jsonl": "1aa5731f58acf166dedecb15954d38152094c9e389aec60b9280b226726a41b7"
+  },
+  "chart": "TEST01_Gate_Geometry_Comparison.png",
+  "chart_sha256": "24131459409a4fc2bfb50ee7cded86dae2811d0acbc54540371f3f79957c0e12",
+  "protected_files_unchanged": {
+    "outputs\\Odev3_P3_Data\\region_configs.json": "2732f12bcedaa6a63814b3b3cce47050d67cd8bd426f29003dfd5ee01f2d2bae",
+    "outputs\\Odev3_P3_Data\\dataset_freeze_manifest.json": "e8101cd88eaff0e7f0a9b271333039abcb3d9212ddf0b56bfbf844caff802ecd",
+    "outputs\\Odev3_P4_Formal\\formal_protocol.json": "8a7653ccf1d2ddc0204380a0157568cf44fd34545213a348de64dec5c9cc6f07"
+  },
+  "geometry_changed": false,
+  "new_reference_created": false,
+  "model_inference_executed": false
+}

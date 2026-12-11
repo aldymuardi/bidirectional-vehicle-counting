@@ -1,0 +1,7 @@
+# Preserve exact bytes of frozen code/data, including intentional mixed LF/CRLF files.
+* -text
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gz binary
+*.mp4 binary

@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bidirectional-vehicle-counting"
+version = "1.0.0rc1"
+description = "Bidirectional vehicle counting with finite gates, verified archived-track replay and offline visualization"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "AGPL-3.0-only"
+license-files = ["LICENSE", "NOTICE", "THIRD_PARTY_NOTICES.md", "DATA_NOTICE.md", "MEDIA_ATTRIBUTION.md", "licenses/*"]
+authors = [{name = "Aldy Muardi"}]
+dependencies = []
+
+[project.optional-dependencies]
+render = ["numpy>=1.23", "opencv-python>=4.7", "Pillow>=10.1"]
+analysis = ["numpy>=1.23", "matplotlib>=3.3"]
+
+[project.scripts]
+vehicle-counting = "vehicle_counting.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+namespaces = false
+
+[tool.setuptools.package-data]
+vehicle_counting = ["resources/*.json", "resources/configs/*.json", "resources/configs/trackers/*.yaml", "resources/replay/*/*.json", "resources/replay/*/*.gz"]

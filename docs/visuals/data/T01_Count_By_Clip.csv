@@ -1,0 +1,9 @@
+﻿clip_id,model_task,tracker,IN_reference,IN_prediction,IN_signed_error,OUT_reference,OUT_prediction,OUT_signed_error,sum_absolute_error,reference_total,WAPE_pct
+TEST01,detect,botsort,4,4,0,4,4,0,0,8,0.0
+TEST01,detect,bytetrack,4,4,0,4,4,0,0,8,0.0
+TEST01,segment,bytetrack,4,4,0,4,4,0,0,8,0.0
+TEST02,detect,botsort,23,23,0,17,16,-1,1,40,2.5
+TEST02,detect,bytetrack,23,23,0,17,16,-1,1,40,2.5
+TEST03,detect,botsort,45,44,-1,46,41,-5,6,91,6.593406593406593
+TEST03,detect,bytetrack,45,45,0,46,40,-6,6,91,6.593406593406593
+TEST03,segment,bytetrack,45,39,-6,46,39,-7,13,91,14.285714285714286
