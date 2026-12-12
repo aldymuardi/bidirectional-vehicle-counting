@@ -12,8 +12,8 @@ at 10 animation FPS from the unchanged credited MP4. It keeps the source elapsed
 the loop and scene cuts reset the displayed source context. [Encoding and source states](visuals/readme_demo_recipe.json)
 identify the actual sampled frames. The full MP4 retains more visual detail.
 
-Two compact main-mode figures summarize [counts](visuals/readme_counting_overview.svg)
-and [runtime](visuals/readme_runtime_overview.svg). Their [data record](visuals/readme_results_data.json)
+Two compact main-mode figures summarize [counts](visuals/readme_counting_overview_v2.svg)
+and [runtime](visuals/readme_runtime_overview_v2.svg). Their [data record](visuals/readme_results_data.json)
 and [plot source](../scripts/build_readme_overviews.py) preserve the numerical inputs.
 The detailed multi-tracker, segmentation and timing figures below retain their full scope.
 

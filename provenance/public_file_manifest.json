@@ -1,7 +1,7 @@
 {
-  "version": "README_PRESENTATION_INTEGRITY_V1",
+  "version": "README_CHART_STYLE_INTEGRITY_V2",
   "date": "2026-12-12",
-  "scope": "Exact current-main bytes, self excluded. Original scientific sources unchanged; new plot helper and presentation assets only.",
+  "scope": "Exact main-branch files; self excluded. Chart styling and plot helper updated, original scientific code/data and GIF unchanged.",
   "files": {
     ".gitattributes": {
       "bytes": 173,
@@ -20,8 +20,8 @@
       "sha256": "775c4609f5137770f44fd9d85b56094afc4a36d63fb06f846885e88a517d3258"
     },
     "CHANGELOG.md": {
-      "bytes": 2360,
-      "sha256": "cb60d2855660838464de254feedff81e01ff38037803ea16ba5937f9f32fdc5c"
+      "bytes": 2499,
+      "sha256": "e285a28147953b345d00d4faab2ca1aa22d835cb84c616c629620054181934da"
     },
     "CITATION.cff": {
       "bytes": 2140,
@@ -104,8 +104,8 @@
       "sha256": "47538966ba230ddee1a2ea990ea51254819c7ff0d1c9d8ce656a899884ea08ae"
     },
     "docs/visual_gallery.md": {
-      "bytes": 7997,
-      "sha256": "3b9243420b921733970e54b5decba28c1194b9ba34cac0e74fb8c73ef599c2a1"
+      "bytes": 8003,
+      "sha256": "389958d0bfa4f8c0972abde69c4a24a8262235365216f42a5a0dc8bc38fbadc8"
     },
     "docs/visuals/architecture.png": {
       "bytes": 240915,
@@ -116,8 +116,8 @@
       "sha256": "7f799af792b8e19101bad7d1b2c485d94141a8d3d6d3fa46c548ea36fa9d8dff"
     },
     "docs/visuals/asset_registry.json": {
-      "bytes": 24819,
-      "sha256": "ed771fdd95ba9b5fb63d8ab1bbd13bb5edf04c1b91b80d7f64bfee720c415c94"
+      "bytes": 29176,
+      "sha256": "c69431d0a2ca7fada92feb447e742948403af52ad09729dad1d65eafc33f7804"
     },
     "docs/visuals/count_by_clip.png": {
       "bytes": 144647,
@@ -191,6 +191,14 @@
       "bytes": 13432,
       "sha256": "b7b893f27b647a14f6e8a051992429f81aadbffa96fa7c96036b66f78d0044c1"
     },
+    "docs/visuals/readme_counting_overview_v2.png": {
+      "bytes": 127204,
+      "sha256": "ee0dd3e1137d8a1a9389c836660c233e00a2173cbe1c07488fb09a0ee1829f4b"
+    },
+    "docs/visuals/readme_counting_overview_v2.svg": {
+      "bytes": 17959,
+      "sha256": "a1dd3edd5508ff5cac68f74be3503e51344bad9ec38abd5bdee1c79a5b801e69"
+    },
     "docs/visuals/readme_demo.gif": {
       "bytes": 5300475,
       "sha256": "087c5aad89c47406220125a54d2ada0debc287c69b8f1b50e695e06d21521615"
@@ -214,6 +222,14 @@
     "docs/visuals/readme_runtime_overview.svg": {
       "bytes": 15540,
       "sha256": "f67ccb9c63e834d08ae6a242d379a99e5a6f3d3f164431ecdaf1f1ed02fb61e5"
+    },
+    "docs/visuals/readme_runtime_overview_v2.png": {
+      "bytes": 103582,
+      "sha256": "e59490d066d86cebea975a90ca197dd23496ac3ef7c97d658b550ec332111b5f"
+    },
+    "docs/visuals/readme_runtime_overview_v2.svg": {
+      "bytes": 16822,
+      "sha256": "f4e2a4b81ba0f13234d496dfc57b97a7bf726d436cfd8f9482f13fe68c74ee98"
     },
     "docs/visuals/runtime_boundaries.png": {
       "bytes": 341200,
@@ -260,8 +276,8 @@
       "sha256": "7a9ca39a95cc38cb50ff1eff33aa6a5d7117035dc3247a1329eab14d51c72628"
     },
     "docs/visuals/VISUAL_CREDITS.md": {
-      "bytes": 4274,
-      "sha256": "682bf6ea0c59bd193217ebfd152fb97042e9e4b3ee7929acea3487f4d1750291"
+      "bytes": 4775,
+      "sha256": "4f7d22ae2ad1e18ec2c9fe3669b278b2d95f690bd5d23646e281dbc32ecf2fa9"
     },
     "LICENSE": {
       "bytes": 34523,
@@ -316,8 +332,8 @@
       "sha256": "01a37c62367a034fe7cbaaae9ffe2e0bfbd4c39c8da68ecc30a6a61f9e84f0a8"
     },
     "provenance/release_code_hashes.json": {
-      "bytes": 4113,
-      "sha256": "657a3b00bfe9c84b2a7ebf719423f7e56cd5f3175f53f0435d0b62cdb9a2747a"
+      "bytes": 4122,
+      "sha256": "6c0719810f9232390d9e3e8d8bead99e7eb1963bb3cbf96b8123e15d4fa7c8bf"
     },
     "provenance/source_to_public_map.csv": {
       "bytes": 7407,
@@ -336,8 +352,8 @@
       "sha256": "94cfef7ede49a5731abeb608494f81e1b78e2a0d78ff1e926c934fb31ff67118"
     },
     "README.md": {
-      "bytes": 11234,
-      "sha256": "67ca7cfef47233d3c0d26a7d4729615af323f2dd0b89a1ad5c5c60df06d7ca8f"
+      "bytes": 11246,
+      "sha256": "99340dc9e5954d2b975bc5bd3a2d9289fb8fe04dc2415b562624b814266bd732"
     },
     "requirements/render-tested-windows.txt": {
       "bytes": 197,
@@ -404,8 +420,8 @@
       "sha256": "1e49efbbc3e6384c54414b5a84e6f5c97ece47f28553c94703aac818563c957a"
     },
     "scripts/build_readme_overviews.py": {
-      "bytes": 8954,
-      "sha256": "6ec8f2785b10716924da7c59a73679478b77fd25c47ef46b327e86533028a864"
+      "bytes": 11252,
+      "sha256": "9e143c7dab37b8421f0d0190d4ef5d51d3276bc0c5c4c25518ba4268edbf7d9c"
     },
     "scripts/build_visuals.py": {
       "bytes": 29006,

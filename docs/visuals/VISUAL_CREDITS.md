@@ -60,3 +60,12 @@ plotting source is `scripts/build_readme_overviews.py`. Segmentation/tracker com
 remain in the full gallery. `readme_demo_recipe.json` records GIF encoding and source
 frame/counter correspondence. All three recording credits above apply to the GIF,
 which retains CC BY-SA 3.0 adaptation terms.
+
+## Soft analytics overview style
+
+The current README uses `readme_counting_overview_v2.png/.svg` and
+`readme_runtime_overview_v2.png/.svg`: rounded white panels, soft teal/blue/lavender/sand
+fills, dark text and summary cards. The counting values, reference uncertainty,
+FPS means and sample-SD error bars are unchanged. Version-one figures are retained
+for traceability. The same `scripts/build_readme_overviews.py` now rebuilds the
+current version-two styling from the unchanged CSV rows.

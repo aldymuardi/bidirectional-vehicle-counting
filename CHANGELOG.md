@@ -2,6 +2,8 @@
 
 ## Unreleased presentation update on main
 
+- Refresh README figures with a soft analytics palette, rounded panels and counting summary cards; keep all numerical inputs unchanged.
+
 - Add a looping 12-second, 960×540 recorded GIF preview with complete media credits.
 - Place compact counting and runtime overviews before the quick start, linked to verified CSVs.
 - Add a portable plotting helper and record GIF source frames, timing and compression.

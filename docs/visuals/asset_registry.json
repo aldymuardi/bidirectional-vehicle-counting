@@ -1,5 +1,5 @@
 {
-  "version": "GH_README_VISUAL_ASSETS_V1",
+  "version": "README_CHART_STYLE_V2",
   "date": "2026-12-12",
   "source_execution": "20261210_153541_178be1",
   "counting_anchor": "bbox center in both model tasks",
@@ -463,7 +463,76 @@
       "audio": false,
       "adaptation_license": "CC-BY-SA-3.0; retain all component credits.",
       "media_license_policy": "See VISUAL_CREDITS.md; all component credits also embedded in GIF comment."
+    },
+    {
+      "id": "README_COUNTING_OVERVIEW_V2",
+      "file": "readme_counting_overview_v2.png",
+      "bytes": 127204,
+      "sha256": "ee0dd3e1137d8a1a9389c836660c233e00a2173cbe1c07488fb09a0ee1829f4b",
+      "caption_EN": "Counting by direction: main application",
+      "alt_text_EN": "Detection + ByteTrack only, three 30-second clips. IN reference/prediction: TEST01 4/4, TEST02 23/23, TEST03 45/45. OUT: TEST01 4/4, TEST02 17/16, TEST03 46/40. Confirmed total 139 reference versus 132 predicted; absolute count error 7, WAPE 5.04%. K3 alternative changes the reference to 140 and WAPE to 5.71%. Reference is limited and not independent annotation.",
+      "sources": [
+        "data/T01_Count_By_Clip.csv",
+        "readme_results_data.json"
+      ],
+      "media_source_ids": [],
+      "publication_status": "main_branch_presentation_update",
+      "style_version": "SOFT_ANALYTICS_V2",
+      "new_inference": false,
+      "license_status": "Project-authored figure: AGPL-3.0-only; factual values are subject to DATA_NOTICE.md."
+    },
+    {
+      "id": "README_COUNTING_OVERVIEW_V2",
+      "file": "readme_counting_overview_v2.svg",
+      "bytes": 17959,
+      "sha256": "a1dd3edd5508ff5cac68f74be3503e51344bad9ec38abd5bdee1c79a5b801e69",
+      "caption_EN": "Counting by direction: main application",
+      "alt_text_EN": "Detection + ByteTrack only, three 30-second clips. IN reference/prediction: TEST01 4/4, TEST02 23/23, TEST03 45/45. OUT: TEST01 4/4, TEST02 17/16, TEST03 46/40. Confirmed total 139 reference versus 132 predicted; absolute count error 7, WAPE 5.04%. K3 alternative changes the reference to 140 and WAPE to 5.71%. Reference is limited and not independent annotation.",
+      "sources": [
+        "data/T01_Count_By_Clip.csv",
+        "readme_results_data.json"
+      ],
+      "media_source_ids": [],
+      "publication_status": "main_branch_presentation_update",
+      "style_version": "SOFT_ANALYTICS_V2",
+      "new_inference": false,
+      "license_status": "Project-authored figure: AGPL-3.0-only; factual values are subject to DATA_NOTICE.md."
+    },
+    {
+      "id": "README_RUNTIME_OVERVIEW_V2",
+      "file": "readme_runtime_overview_v2.png",
+      "bytes": 103582,
+      "sha256": "e59490d066d86cebea975a90ca197dd23496ac3ef7c97d658b550ec332111b5f",
+      "caption_EN": "Recorded runtime of the main application",
+      "alt_text_EN": "Detection + ByteTrack on TEST01, TEST02 and TEST03. Bars show mean FPS and sample SD across three repeats in one T4 session. Pipeline includes model.track, adaptation, counting and basic view; I/O loop adds recorded I/O/export; delivered output also includes H.264 encoding. Later light-UI rendering and 30 FPS playback are separate. Different source resolutions and tensor shapes are retained in the data.",
+      "sources": [
+        "data/T04_Runtime.csv",
+        "readme_results_data.json"
+      ],
+      "media_source_ids": [],
+      "publication_status": "main_branch_presentation_update",
+      "style_version": "SOFT_ANALYTICS_V2",
+      "new_inference": false,
+      "license_status": "Project-authored figure: AGPL-3.0-only; factual values are subject to DATA_NOTICE.md."
+    },
+    {
+      "id": "README_RUNTIME_OVERVIEW_V2",
+      "file": "readme_runtime_overview_v2.svg",
+      "bytes": 16822,
+      "sha256": "f4e2a4b81ba0f13234d496dfc57b97a7bf726d436cfd8f9482f13fe68c74ee98",
+      "caption_EN": "Recorded runtime of the main application",
+      "alt_text_EN": "Detection + ByteTrack on TEST01, TEST02 and TEST03. Bars show mean FPS and sample SD across three repeats in one T4 session. Pipeline includes model.track, adaptation, counting and basic view; I/O loop adds recorded I/O/export; delivered output also includes H.264 encoding. Later light-UI rendering and 30 FPS playback are separate. Different source resolutions and tensor shapes are retained in the data.",
+      "sources": [
+        "data/T04_Runtime.csv",
+        "readme_results_data.json"
+      ],
+      "media_source_ids": [],
+      "publication_status": "main_branch_presentation_update",
+      "style_version": "SOFT_ANALYTICS_V2",
+      "new_inference": false,
+      "license_status": "Project-authored figure: AGPL-3.0-only; factual values are subject to DATA_NOTICE.md."
     }
   ],
-  "publication_scope": "Original assets in v1.0.0rc1; README additions tracked in the subsequent main-branch update."
+  "publication_scope": "Original assets in v1.0.0rc1; README additions tracked in the subsequent main-branch update.",
+  "current_overview_style": "SOFT_ANALYTICS_V2"
 }

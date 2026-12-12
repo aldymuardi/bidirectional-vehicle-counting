@@ -39,23 +39,23 @@ in one T4 session. Calibration checks are separate; repeats do not add independe
 
 ### Counting compared with the reference
 
-![Main-application counts by direction. IN reference/prediction: TEST01 4/4, TEST02 23/23, TEST03 45/45. OUT: TEST01 4/4, TEST02 17/16, TEST03 46/40. Total reference 139, prediction 132, WAPE 5.04%.](docs/visuals/readme_counting_overview.svg)
+![Main-application counts by direction. IN reference/prediction: TEST01 4/4, TEST02 23/23, TEST03 45/45. OUT: TEST01 4/4, TEST02 17/16, TEST03 46/40. Total reference 139, prediction 132, WAPE 5.04%.](docs/visuals/readme_counting_overview_v2.svg)
 
 The confirmed reference has **139 crossings**, versus **132 predicted**: **5.04% WAPE**.
 The uncertain K3 OUT case changes the reference to 140 and WAPE to 5.71%, with the same
 predictions. The counting reference is limited and is not independent annotation.
-[Source CSV](docs/visuals/data/T01_Count_By_Clip.csv) · [PNG](docs/visuals/readme_counting_overview.png)
+[Source CSV](docs/visuals/data/T01_Count_By_Clip.csv) · [PNG](docs/visuals/readme_counting_overview_v2.png)
 · [Evaluation and K3](docs/evaluation.md)
 
 ### Performance depends on the timer boundary
 
-![Recorded mean FPS of detection plus ByteTrack on TEST01, TEST02 and TEST03, with sample-SD error bars over three repeats per clip. Pipeline, I/O loop and delivered H.264 output measure different work; later light-UI rendering and GIF playback are separate.](docs/visuals/readme_runtime_overview.svg)
+![Recorded mean FPS of detection plus ByteTrack on TEST01, TEST02 and TEST03, with sample-SD error bars over three repeats per clip. Pipeline, I/O loop and delivered H.264 output measure different work; later light-UI rendering and GIF playback are separate.](docs/visuals/readme_runtime_overview_v2.svg)
 
 Bars show **mean ± sample SD over three repeats per clip** in one Tesla T4 session.
 Pipeline includes model tracking, adaptation, counting and basic view; the I/O loop
 and delivered H.264 output add further work. Source resolutions and tensor shapes differ.
 The polished light UI and this GIF were rendered later and are separate from these timings.
-[Source CSV](docs/visuals/data/T04_Runtime.csv) · [PNG](docs/visuals/readme_runtime_overview.png)
+[Source CSV](docs/visuals/data/T04_Runtime.csv) · [PNG](docs/visuals/readme_runtime_overview_v2.png)
 · [Timer definitions](docs/evaluation.md)
 
 Tracker comparisons, segmentation results and detailed figures are in the
