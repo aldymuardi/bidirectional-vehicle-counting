@@ -1,10 +1,10 @@
 {
-  "version": "GH04_VISUAL_ASSETS_V1",
+  "version": "GH_README_VISUAL_ASSETS_V1",
   "date": "2026-12-12",
   "source_execution": "20261210_153541_178be1",
   "counting_anchor": "bbox center in both model tasks",
   "new_inference": false,
-  "published": false,
+  "published": true,
   "assets": [
     {
       "id": "VIS02",
@@ -20,7 +20,7 @@
       "media_source_ids": [
         "HARRAS"
       ],
-      "publication_status": "prepared_not_published",
+      "publication_status": "published_in_v1.0.0rc1",
       "new_inference": false,
       "media_license_policy": "Retain per-source attribution and applicable adaptation terms in VISUAL_CREDITS.md.",
       "clip_id": "TEST01",
@@ -45,7 +45,7 @@
       "media_source_ids": [
         "HARRAS"
       ],
-      "publication_status": "prepared_not_published",
+      "publication_status": "published_in_v1.0.0rc1",
       "new_inference": false,
       "media_license_policy": "Retain per-source attribution and applicable adaptation terms in VISUAL_CREDITS.md.",
       "mobile_summary": true,
@@ -67,7 +67,7 @@
       "media_source_ids": [
         "HARRAS"
       ],
-      "publication_status": "prepared_not_published",
+      "publication_status": "published_in_v1.0.0rc1",
       "new_inference": false,
       "media_license_policy": "Retain per-source attribution and applicable adaptation terms in VISUAL_CREDITS.md.",
       "source_frame": 570,
@@ -90,7 +90,7 @@
       "media_source_ids": [
         "GOTHENBURG"
       ],
-      "publication_status": "prepared_not_published",
+      "publication_status": "published_in_v1.0.0rc1",
       "new_inference": false,
       "media_license_policy": "Retain per-source attribution and applicable adaptation terms in VISUAL_CREDITS.md.",
       "clip_id": "TEST02",
@@ -115,7 +115,7 @@
       "media_source_ids": [
         "GOTHENBURG"
       ],
-      "publication_status": "prepared_not_published",
+      "publication_status": "published_in_v1.0.0rc1",
       "new_inference": false,
       "media_license_policy": "Retain per-source attribution and applicable adaptation terms in VISUAL_CREDITS.md.",
       "mobile_summary": true,
@@ -138,7 +138,7 @@
       "media_source_ids": [
         "NIGHT"
       ],
-      "publication_status": "prepared_not_published",
+      "publication_status": "published_in_v1.0.0rc1",
       "new_inference": false,
       "media_license_policy": "Retain per-source attribution and applicable adaptation terms in VISUAL_CREDITS.md.",
       "clip_id": "TEST03",
@@ -163,7 +163,7 @@
       "media_source_ids": [
         "NIGHT"
       ],
-      "publication_status": "prepared_not_published",
+      "publication_status": "published_in_v1.0.0rc1",
       "new_inference": false,
       "media_license_policy": "Retain per-source attribution and applicable adaptation terms in VISUAL_CREDITS.md.",
       "mobile_summary": true,
@@ -188,7 +188,7 @@
         "GOTHENBURG",
         "NIGHT"
       ],
-      "publication_status": "prepared_not_published",
+      "publication_status": "published_in_v1.0.0rc1",
       "new_inference": false,
       "media_license_policy": "Retain per-source attribution and applicable adaptation terms in VISUAL_CREDITS.md.",
       "duration_s": 12,
@@ -210,7 +210,7 @@
         "src/vehicle_counting/replay.py"
       ],
       "media_source_ids": [],
-      "publication_status": "prepared_not_published",
+      "publication_status": "published_in_v1.0.0rc1",
       "new_inference": false,
       "license_status": "Project-authored figure: AGPL-3.0-only; factual values are subject to DATA_NOTICE.md. No third-party footage in this diagram/chart."
     },
@@ -227,7 +227,7 @@
         "src/vehicle_counting/replay.py"
       ],
       "media_source_ids": [],
-      "publication_status": "prepared_not_published",
+      "publication_status": "published_in_v1.0.0rc1",
       "new_inference": false,
       "license_status": "Project-authored figure: AGPL-3.0-only; factual values are subject to DATA_NOTICE.md. No third-party footage in this diagram/chart."
     },
@@ -243,7 +243,7 @@
         "counting_rule_checks.json"
       ],
       "media_source_ids": [],
-      "publication_status": "prepared_not_published",
+      "publication_status": "published_in_v1.0.0rc1",
       "new_inference": false,
       "license_status": "Project-authored figure: AGPL-3.0-only; factual values are subject to DATA_NOTICE.md. No third-party footage in this diagram/chart."
     },
@@ -259,7 +259,7 @@
         "counting_rule_checks.json"
       ],
       "media_source_ids": [],
-      "publication_status": "prepared_not_published",
+      "publication_status": "published_in_v1.0.0rc1",
       "new_inference": false,
       "license_status": "Project-authored figure: AGPL-3.0-only; factual values are subject to DATA_NOTICE.md. No third-party footage in this diagram/chart."
     },
@@ -275,7 +275,7 @@
         "count_by_clip_plot_data.json"
       ],
       "media_source_ids": [],
-      "publication_status": "prepared_not_published",
+      "publication_status": "published_in_v1.0.0rc1",
       "new_inference": false,
       "license_status": "Project-authored figure: AGPL-3.0-only; factual values are subject to DATA_NOTICE.md. No third-party footage in this diagram/chart."
     },
@@ -291,7 +291,7 @@
         "count_by_clip_plot_data.json"
       ],
       "media_source_ids": [],
-      "publication_status": "prepared_not_published",
+      "publication_status": "published_in_v1.0.0rc1",
       "new_inference": false,
       "license_status": "Project-authored figure: AGPL-3.0-only; factual values are subject to DATA_NOTICE.md. No third-party footage in this diagram/chart."
     },
@@ -306,7 +306,7 @@
         "data/T03_Matched_Segmentation.csv"
       ],
       "media_source_ids": [],
-      "publication_status": "prepared_not_published",
+      "publication_status": "published_in_v1.0.0rc1",
       "new_inference": false,
       "license_status": "Project-authored figure: AGPL-3.0-only; factual values are subject to DATA_NOTICE.md. No third-party footage in this diagram/chart."
     },
@@ -321,7 +321,7 @@
         "data/T03_Matched_Segmentation.csv"
       ],
       "media_source_ids": [],
-      "publication_status": "prepared_not_published",
+      "publication_status": "published_in_v1.0.0rc1",
       "new_inference": false,
       "license_status": "Project-authored figure: AGPL-3.0-only; factual values are subject to DATA_NOTICE.md. No third-party footage in this diagram/chart."
     },
@@ -336,7 +336,7 @@
         "data/T04_Runtime.csv"
       ],
       "media_source_ids": [],
-      "publication_status": "prepared_not_published",
+      "publication_status": "published_in_v1.0.0rc1",
       "new_inference": false,
       "license_status": "Project-authored figure: AGPL-3.0-only; factual values are subject to DATA_NOTICE.md. No third-party footage in this diagram/chart."
     },
@@ -351,7 +351,7 @@
         "data/T04_Runtime.csv"
       ],
       "media_source_ids": [],
-      "publication_status": "prepared_not_published",
+      "publication_status": "published_in_v1.0.0rc1",
       "new_inference": false,
       "license_status": "Project-authored figure: AGPL-3.0-only; factual values are subject to DATA_NOTICE.md. No third-party footage in this diagram/chart."
     },
@@ -370,9 +370,100 @@
       "media_source_ids": [
         "NIGHT"
       ],
-      "publication_status": "prepared_not_published",
+      "publication_status": "published_in_v1.0.0rc1",
       "new_inference": false,
       "media_license_policy": "Retain per-source attribution and applicable adaptation terms in VISUAL_CREDITS.md."
+    },
+    {
+      "id": "README_COUNTING_OVERVIEW",
+      "file": "readme_counting_overview.png",
+      "bytes": 87455,
+      "sha256": "aad3755b7524ad435837174c54785386ab2346e2be992d90ef9b0355ee0056b1",
+      "caption_EN": "Counting by direction: main application",
+      "alt_text_EN": "Detection + ByteTrack only, three 30-second clips. IN reference/prediction: TEST01 4/4, TEST02 23/23, TEST03 45/45. OUT: TEST01 4/4, TEST02 17/16, TEST03 46/40. Confirmed total 139 reference versus 132 predicted; absolute count error 7, WAPE 5.04%. K3 alternative changes the reference to 140 and WAPE to 5.71%. Reference is limited and not independent annotation.",
+      "sources": [
+        "data/T01_Count_By_Clip.csv",
+        "readme_results_data.json"
+      ],
+      "media_source_ids": [],
+      "publication_status": "main_branch_presentation_update",
+      "new_inference": false,
+      "license_status": "Project-authored figure: AGPL-3.0-only; factual values are subject to DATA_NOTICE.md."
+    },
+    {
+      "id": "README_COUNTING_OVERVIEW",
+      "file": "readme_counting_overview.svg",
+      "bytes": 13432,
+      "sha256": "b7b893f27b647a14f6e8a051992429f81aadbffa96fa7c96036b66f78d0044c1",
+      "caption_EN": "Counting by direction: main application",
+      "alt_text_EN": "Detection + ByteTrack only, three 30-second clips. IN reference/prediction: TEST01 4/4, TEST02 23/23, TEST03 45/45. OUT: TEST01 4/4, TEST02 17/16, TEST03 46/40. Confirmed total 139 reference versus 132 predicted; absolute count error 7, WAPE 5.04%. K3 alternative changes the reference to 140 and WAPE to 5.71%. Reference is limited and not independent annotation.",
+      "sources": [
+        "data/T01_Count_By_Clip.csv",
+        "readme_results_data.json"
+      ],
+      "media_source_ids": [],
+      "publication_status": "main_branch_presentation_update",
+      "new_inference": false,
+      "license_status": "Project-authored figure: AGPL-3.0-only; factual values are subject to DATA_NOTICE.md."
+    },
+    {
+      "id": "README_RUNTIME_OVERVIEW",
+      "file": "readme_runtime_overview.png",
+      "bytes": 84210,
+      "sha256": "a0f71bc19299fd12d793dba8f41e1c2307d91fb80633030e9e7cf5fb736767b4",
+      "caption_EN": "Recorded runtime of the main application",
+      "alt_text_EN": "Detection + ByteTrack on TEST01, TEST02 and TEST03. Bars show mean FPS and sample SD across three repeats in one T4 session. Pipeline includes model.track, adaptation, counting and basic view; I/O loop adds recorded I/O/export; delivered output also includes H.264 encoding. Later light-UI rendering and 30 FPS playback are separate. Different source resolutions and tensor shapes are retained in the data.",
+      "sources": [
+        "data/T04_Runtime.csv",
+        "readme_results_data.json"
+      ],
+      "media_source_ids": [],
+      "publication_status": "main_branch_presentation_update",
+      "new_inference": false,
+      "license_status": "Project-authored figure: AGPL-3.0-only; factual values are subject to DATA_NOTICE.md."
+    },
+    {
+      "id": "README_RUNTIME_OVERVIEW",
+      "file": "readme_runtime_overview.svg",
+      "bytes": 15540,
+      "sha256": "f67ccb9c63e834d08ae6a242d379a99e5a6f3d3f164431ecdaf1f1ed02fb61e5",
+      "caption_EN": "Recorded runtime of the main application",
+      "alt_text_EN": "Detection + ByteTrack on TEST01, TEST02 and TEST03. Bars show mean FPS and sample SD across three repeats in one T4 session. Pipeline includes model.track, adaptation, counting and basic view; I/O loop adds recorded I/O/export; delivered output also includes H.264 encoding. Later light-UI rendering and 30 FPS playback are separate. Different source resolutions and tensor shapes are retained in the data.",
+      "sources": [
+        "data/T04_Runtime.csv",
+        "readme_results_data.json"
+      ],
+      "media_source_ids": [],
+      "publication_status": "main_branch_presentation_update",
+      "new_inference": false,
+      "license_status": "Project-authored figure: AGPL-3.0-only; factual values are subject to DATA_NOTICE.md."
+    },
+    {
+      "id": "README_GIF",
+      "file": "readme_demo.gif",
+      "bytes": 5300475,
+      "sha256": "087c5aad89c47406220125a54d2ada0debc287c69b8f1b50e695e06d21521615",
+      "caption_EN": "Twelve-second recorded application preview: three four-second traffic scenes at original elapsed speed, sampled to 10 animation FPS.",
+      "alt_text_EN": "A looping three-scene UI montage showing saved class-colored boxes, finite IN/OUT gates and per-scene prefix counters. Source context changes at 4 and 8 seconds and resets after 12 seconds; this is not live inference.",
+      "sources": [
+        "demo_preview.mp4",
+        "demo_preview_timeline.json",
+        "readme_demo_recipe.json"
+      ],
+      "media_source_ids": [
+        "HARRAS",
+        "GOTHENBURG",
+        "NIGHT"
+      ],
+      "publication_status": "main_branch_presentation_update",
+      "new_inference": false,
+      "duration_s": 12,
+      "frames": 120,
+      "playback_fps": 10,
+      "audio": false,
+      "adaptation_license": "CC-BY-SA-3.0; retain all component credits.",
+      "media_license_policy": "See VISUAL_CREDITS.md; all component credits also embedded in GIF comment."
     }
-  ]
+  ],
+  "publication_scope": "Original assets in v1.0.0rc1; README additions tracked in the subsequent main-branch update."
 }

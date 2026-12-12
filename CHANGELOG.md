@@ -1,5 +1,12 @@
 # Changelog
 
+## Unreleased presentation update on main
+
+- Add a looping 12-second, 960×540 recorded GIF preview with complete media credits.
+- Place compact counting and runtime overviews before the quick start, linked to verified CSVs.
+- Add a portable plotting helper and record GIF source frames, timing and compression.
+- Preserve every original Python file and frozen input/result; v1.0.0rc1 remains immutable.
+
 ## 1.0.0rc1 — prepared 2026-12-12
 
 This is the first assembled release candidate. Preparation dates are not publication

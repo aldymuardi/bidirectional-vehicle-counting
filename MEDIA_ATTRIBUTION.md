@@ -36,8 +36,8 @@ Retain creator/copyright credit, source, license link and modification notice wi
 ## Saved observations and mixed views
 
 Replay and mask logs are model-generated project observations, not independent human
-labels or copies of a licensed model implementation. Their final public data declaration
-remains a release task. Source-media attribution is retained separately. A mixed-view
+labels or copies of a licensed model implementation. Project-owned data rights are addressed in DATA_NOTICE.md, with no new exclusive
+rights asserted over bare facts or unprotectable model output. Source-media attribution is retained separately. A mixed-view
 video or image must credit every recording component and preserve applicable adaptation
 terms, including the Harras ShareAlike terms.
 
@@ -48,3 +48,11 @@ model weight sources and upstream terms are recorded in the asset manifest.
 ## GH.04 distributed visual files
 
 [Per-asset visual credits and modification notices](docs/visuals/VISUAL_CREDITS.md) identify the actual distributed derivatives. The mixed demo retains CC BY-SA 3.0 adaptation terms with all recording components credited.
+
+## README animation
+
+`docs/visuals/readme_demo.gif` is a resized, frame-sampled, palette-reduced and lossy
+compressed adaptation of the credited three-scene MP4. It preserves the original
+12-second montage duration, uses 10 animation FPS, and retains CC BY-SA 3.0 with
+HARRAS, GOTHENBURG and NIGHT credits. All component credits are embedded in a GIF
+comment and listed in the visual credits. No additional inference is performed.

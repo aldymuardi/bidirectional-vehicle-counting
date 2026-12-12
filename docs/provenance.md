@@ -69,3 +69,9 @@ Use [evaluation](evaluation.md) for what the archived experiment supports and
 [research reproduction](research_reproduction.md) for the stricter new-execution route.
 This keeps source understanding, numerical consistency and actual model execution
 as three explicit parts of the analysis.
+
+## Post-release README presentation update
+
+The main branch adds `scripts/build_readme_overviews.py`, a plot-only helper. All 30
+Python files in v1.0.0rc1 remain byte-identical. The current hash manifest includes
+the added helper; archived release payloads and source identity remain unchanged.

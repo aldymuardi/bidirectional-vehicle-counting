@@ -1,0 +1,108 @@
+{
+  "scope": "README overview: detection + ByteTrack on TEST01/TEST02/TEST03 only. Segmentation/tracker comparisons remain in the full gallery.",
+  "source_files": {
+    "T01_Count_By_Clip.csv": "93e1cc167cab7cd02a7a2fc32744073eb61ac1825658573198aa7703b1f11141",
+    "T04_Runtime.csv": "b03910cd9c3f1990e944712a78bd8b463567d53f70267d98314f11b9883cd2fe"
+  },
+  "count_rows": [
+    {
+      "clip_id": "TEST01",
+      "model_task": "detect",
+      "tracker": "bytetrack",
+      "IN_reference": "4",
+      "IN_prediction": "4",
+      "IN_signed_error": "0",
+      "OUT_reference": "4",
+      "OUT_prediction": "4",
+      "OUT_signed_error": "0",
+      "sum_absolute_error": "0",
+      "reference_total": "8",
+      "WAPE_pct": "0.0"
+    },
+    {
+      "clip_id": "TEST02",
+      "model_task": "detect",
+      "tracker": "bytetrack",
+      "IN_reference": "23",
+      "IN_prediction": "23",
+      "IN_signed_error": "0",
+      "OUT_reference": "17",
+      "OUT_prediction": "16",
+      "OUT_signed_error": "-1",
+      "sum_absolute_error": "1",
+      "reference_total": "40",
+      "WAPE_pct": "2.5"
+    },
+    {
+      "clip_id": "TEST03",
+      "model_task": "detect",
+      "tracker": "bytetrack",
+      "IN_reference": "45",
+      "IN_prediction": "45",
+      "IN_signed_error": "0",
+      "OUT_reference": "46",
+      "OUT_prediction": "40",
+      "OUT_signed_error": "-6",
+      "sum_absolute_error": "6",
+      "reference_total": "91",
+      "WAPE_pct": "6.593406593406593"
+    }
+  ],
+  "runtime_rows": [
+    {
+      "clip_id": "TEST01",
+      "model_task": "detect",
+      "tracker": "bytetrack",
+      "repetitions_n": "3",
+      "actual_input_tensor_shape": "1x3x384x640",
+      "pipeline_fps_mean": "38.14973368231722",
+      "pipeline_fps_sample_sd": "0.5525503384639016",
+      "loop_fps_mean": "20.66530080421336",
+      "loop_fps_sample_sd": "0.21699690308025119",
+      "delivery_fps_mean": "5.453618751586686",
+      "delivery_fps_sample_sd": "0.09564778030468635",
+      "p95_frame_pipeline_ms_mean": "42.7918168",
+      "h264_share_of_delivery_pct_mean": "73.60998478555824",
+      "GPU_peak_allocated_MiB_mean": "67.673828125"
+    },
+    {
+      "clip_id": "TEST02",
+      "model_task": "detect",
+      "tracker": "bytetrack",
+      "repetitions_n": "3",
+      "actual_input_tensor_shape": "1x3x480x640",
+      "pipeline_fps_mean": "52.12580525962746",
+      "pipeline_fps_sample_sd": "1.8769870236125266",
+      "loop_fps_mean": "43.7054743730479",
+      "loop_fps_sample_sd": "1.706843159305856",
+      "delivery_fps_mean": "21.862776451714122",
+      "delivery_fps_sample_sd": "0.20264499907867575",
+      "p95_frame_pipeline_ms_mean": "28.20821349999999",
+      "h264_share_of_delivery_pct_mean": "49.91831626931645",
+      "GPU_peak_allocated_MiB_mean": "72.57568359375"
+    },
+    {
+      "clip_id": "TEST03",
+      "model_task": "detect",
+      "tracker": "bytetrack",
+      "repetitions_n": "3",
+      "actual_input_tensor_shape": "1x3x384x640",
+      "pipeline_fps_mean": "34.53565222438791",
+      "pipeline_fps_sample_sd": "0.28341437039296674",
+      "loop_fps_mean": "20.153674947494256",
+      "loop_fps_sample_sd": "0.13189385882360752",
+      "delivery_fps_mean": "6.254430095370492",
+      "delivery_fps_sample_sd": "0.05268615785403181",
+      "p95_frame_pipeline_ms_mean": "44.49073993333334",
+      "h264_share_of_delivery_pct_mean": "68.96518658900942",
+      "GPU_peak_allocated_MiB_mean": "67.673828125"
+    }
+  ],
+  "confirmed_reference_total": 139,
+  "predicted_total": 132,
+  "sum_absolute_count_error": 7,
+  "WAPE_pct": 5.0359712230215825,
+  "K3_alternative_reference_total": 140,
+  "K3_alternative_WAPE_pct": 5.714285714285714,
+  "new_inference": false
+}

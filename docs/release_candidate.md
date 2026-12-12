@@ -19,7 +19,8 @@ The public source has no `.git` directory, environment, checkpoint, full input v
 font file or FFmpeg executable. `SHA256SUMS.txt` records complete downloadable
 artifact digests, excluding itself. [The file manifest](../provenance/public_file_manifest.json)
 excludes its own self-reference. [Current code hashes](../provenance/release_code_hashes.json)
-cover all 30 Python sources, unchanged from GH.06. Historical preparation records
+cover the original 30 Python sources, unchanged from GH.06, plus the later plot-only
+README helper on main. The immutable tag retains the original 30-file baseline. Historical preparation records
 remain historical records rather than being rewritten as publication evidence.
 
 The separate `GH06_Render_Assets_1.0.0rc1.zip` contains exact TEST01/02/03 videos

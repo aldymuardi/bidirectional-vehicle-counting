@@ -24,7 +24,7 @@ saved-result operations. See [the asset guide](assets.md) for the public bundle,
 3. Run setup. With no source path entered, its upload widget asks for one source ZIP.
    Select `GH07_Source_1.0.0rc1.zip`; wait for upload to finish. While it is
    waiting for your selection, the cell is intentionally waiting for input.
-4. Source extraction verifies the 30 current release-candidate Python source hashes. Installation
+4. Source extraction verifies the current source-package Python hashes (30 in the tag, 31 in the updated main branch). Installation
    uses the notebook's current Python. The base package has no runtime dependencies.
 5. Continue through replay and regression cells. Expect eight conditions, 7,200 frame
    rows, 15 regression tests and a list of 27 frozen conditions. Listing is not execution.

@@ -1,6 +1,6 @@
 {
   "version": "1.0.0rc1",
-  "role": "Current release-candidate Python baseline; notebook bootstrap verifies every entry. Historical GH.02 baseline is retained separately.",
+  "role": "Current main-branch Python baseline, including the post-release README plot helper. The immutable v1.0.0rc1 tag retains its original 30-file baseline.",
   "python_change_from_GH05": "Only __version__ changes from 0.1.0.dev0 to 1.0.0rc1; 29 other Python files remain exact.",
   "files": {
     "research/frozen_runtime/bidirectional_counter.py": "b5967149d89fbcff91bdb3fda5e83f6a450ffa037daee5bea5811a7e15afe0cb",
@@ -32,6 +32,8 @@
     "src/vehicle_counting/research_tools/present_cov06_analysis.py": "721fb52a6f5e044814ba4e8e094f052e3d45d6968abc70d5ecb7bd6ddeb12bb4",
     "src/vehicle_counting/research_tools/verify_cov06_analysis.py": "2da165101bbac24bb7800cc2c49bc717e348217a7ccdb91ad1b045a71a6150c7",
     "src/vehicle_counting/support.py": "b6f293efc8940c4318c29d890241f8f5dd36e0c01da38140973c27e3714a34c7",
-    "tests/test_counter.py": "1d2e85e225fd48e04f20f0ae15507d4543bda2b5fbd864c8cdd89daffe49066b"
-  }
+    "tests/test_counter.py": "1d2e85e225fd48e04f20f0ae15507d4543bda2b5fbd864c8cdd89daffe49066b",
+    "scripts/build_readme_overviews.py": "6ec8f2785b10716924da7c59a73679478b77fd25c47ef46b327e86533028a864"
+  },
+  "post_release_addition": "scripts/build_readme_overviews.py builds presentation-only plots; all 30 previous Python sources remain exact."
 }

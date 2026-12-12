@@ -1,25 +1,66 @@
 # Bidirectional vehicle counting
 
-A Python research application for counting cars, motorcycles, buses and trucks
-across finite IN/OUT gates in traffic video. It combines existing Ultralytics
-YOLO26 and tracking implementations with a project counting layer, audited saved
-observations and an offline video interface.
-
-**Main mode:** YOLO26n + ByteTrack. **Optional comparison:** YOLO26n-seg + ByteTrack.
-Both modes count **bounding-box centers**; segmentation masks are used for inspection
-and presentation. The project does not introduce a new detector or tracker.
-
-This is release candidate **1.0.0rc1**, prepared on 2026-12-12.
-The [pre-release page](https://github.com/aldymuardi/bidirectional-vehicle-counting/releases/tag/v1.0.0rc1) records downloadable artifacts and the source identity. The course report is complete; the final
-narrated submission video is still a separate task. Development used assistant support.
-
-
-![Light application UI showing urban daylight, consistent class-colored boxes, active IN/OUT gate geometry and prefix counters 0 IN, 2 OUT. This is a re-render of saved observations, not live inference.](docs/visuals/readme_hero.png)
-
-TEST01: Urban daylight; saved detection/ByteTrack R1 at zero-based frame 570 (19.00 s), 0 IN / 2 OUT accumulated from the source prefix. [Three-scene gallery, diagrams and charts](docs/visual_gallery.md) · [12-second recorded preview](docs/visuals/demo_preview.mp4) · [Media credits](docs/visuals/VISUAL_CREDITS.md)
+A research application that counts vehicles crossing finite IN/OUT gates in traffic
+video. Existing Ultralytics models and trackers are combined with a project counting
+layer, verified saved-track replay and an offline light UI.
 
 [![CPU consistency checks](https://github.com/aldymuardi/bidirectional-vehicle-counting/actions/workflows/cpu-checks.yml/badge.svg)](https://github.com/aldymuardi/bidirectional-vehicle-counting/actions/workflows/cpu-checks.yml)
-[Open the notebook in Colab](https://colab.research.google.com/github/aldymuardi/bidirectional-vehicle-counting/blob/main/notebooks/vehicle_counting_quickstart.ipynb)
+[Open in Colab](https://colab.research.google.com/github/aldymuardi/bidirectional-vehicle-counting/blob/main/notebooks/vehicle_counting_quickstart.ipynb)
+· [v1.0.0rc1 downloads](https://github.com/aldymuardi/bidirectional-vehicle-counting/releases/tag/v1.0.0rc1)
+
+![Animated recorded UI: four seconds each of urban daylight, divided-road daylight and night traffic. Class-colored boxes, active IN/OUT gates and per-scene saved counters are visible. The 12-second GIF loops; it does not perform live inference.](docs/visuals/readme_demo.gif)
+
+**Recorded application preview.** Three four-second excerpts, shown at their original
+elapsed speed and sampled to 10 animation FPS. Counters belong to each source scene
+and reset with the montage loop. Animation/playback FPS is separate from model throughput.
+
+[Full-quality MP4](docs/visuals/demo_preview.mp4) · [Full-resolution still](docs/visuals/readme_hero.png)
+· [Three-scene gallery](docs/visual_gallery.md) · [Media credits](docs/visuals/VISUAL_CREDITS.md)
+
+## At a glance
+
+| Feature | Included |
+|---|---|
+| Main application | YOLO26n + ByteTrack, class-colored boxes and finite IN/OUT counting gates |
+| Optional comparison | YOLO26n-seg + ByteTrack, with masks for inspection and presentation |
+| Counting rule | Bounding-box centers in both model tasks |
+| CPU replay | Eight saved R1 conditions and 7,200 rows; no GPU, weights or video required |
+| Outputs | Saved events/counts, inspected tracks and an offline PNG/MP4 interface |
+
+The detector/tracker algorithms remain upstream work. Development used assistant
+support. This README includes presentation updates after the fixed `v1.0.0rc1`
+snapshot; the release page records its exact source identity.
+
+## Key results
+
+The overview focuses on **YOLO26n + ByteTrack** across three 30-second clips.
+The full experiment contains 24 TEST runs: eight conditions repeated three times
+in one T4 session. Calibration checks are separate; repeats do not add independent scenes.
+
+### Counting compared with the reference
+
+![Main-application counts by direction. IN reference/prediction: TEST01 4/4, TEST02 23/23, TEST03 45/45. OUT: TEST01 4/4, TEST02 17/16, TEST03 46/40. Total reference 139, prediction 132, WAPE 5.04%.](docs/visuals/readme_counting_overview.svg)
+
+The confirmed reference has **139 crossings**, versus **132 predicted**: **5.04% WAPE**.
+The uncertain K3 OUT case changes the reference to 140 and WAPE to 5.71%, with the same
+predictions. The counting reference is limited and is not independent annotation.
+[Source CSV](docs/visuals/data/T01_Count_By_Clip.csv) · [PNG](docs/visuals/readme_counting_overview.png)
+· [Evaluation and K3](docs/evaluation.md)
+
+### Performance depends on the timer boundary
+
+![Recorded mean FPS of detection plus ByteTrack on TEST01, TEST02 and TEST03, with sample-SD error bars over three repeats per clip. Pipeline, I/O loop and delivered H.264 output measure different work; later light-UI rendering and GIF playback are separate.](docs/visuals/readme_runtime_overview.svg)
+
+Bars show **mean ± sample SD over three repeats per clip** in one Tesla T4 session.
+Pipeline includes model tracking, adaptation, counting and basic view; the I/O loop
+and delivered H.264 output add further work. Source resolutions and tensor shapes differ.
+The polished light UI and this GIF were rendered later and are separate from these timings.
+[Source CSV](docs/visuals/data/T04_Runtime.csv) · [PNG](docs/visuals/readme_runtime_overview.png)
+· [Timer definitions](docs/evaluation.md)
+
+Tracker comparisons, segmentation results and detailed figures are in the
+[full gallery](docs/visual_gallery.md). To rebuild these overviews, install the analysis
+extra and run `python scripts/build_readme_overviews.py --output-root regenerated_readme`.
 
 ## Start with replay
 

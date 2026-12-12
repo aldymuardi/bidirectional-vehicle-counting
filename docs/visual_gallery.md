@@ -5,6 +5,18 @@ accumulated at the selected source frame, not the full-clip total. The primary m
 YOLO26n + ByteTrack; box centers drive the counter. Original clips and event references
 remain unchanged. [All visual credits](visuals/VISUAL_CREDITS.md) apply when reusing media.
 
+## README animation and compact results
+
+The [README](../README.md) opens with a [12-second GIF](visuals/readme_demo.gif) sampled
+at 10 animation FPS from the unchanged credited MP4. It keeps the source elapsed time;
+the loop and scene cuts reset the displayed source context. [Encoding and source states](visuals/readme_demo_recipe.json)
+identify the actual sampled frames. The full MP4 retains more visual detail.
+
+Two compact main-mode figures summarize [counts](visuals/readme_counting_overview.svg)
+and [runtime](visuals/readme_runtime_overview.svg). Their [data record](visuals/readme_results_data.json)
+and [plot source](../scripts/build_readme_overviews.py) preserve the numerical inputs.
+The detailed multi-tracker, segmentation and timing figures below retain their full scope.
+
 ## Three traffic conditions
 
 The mobile cards retain the source viewport and restate its verified prefix counters.
